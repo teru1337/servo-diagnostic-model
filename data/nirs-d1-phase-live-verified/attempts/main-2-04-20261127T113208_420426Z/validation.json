@@ -1,0 +1,296 @@
+{
+  "window_count": 30,
+  "warnings": {
+    "F": 0,
+    "V": 0,
+    "I": 3
+  },
+  "events": [
+    {
+      "command": 1,
+      "issue_ns": 2172397082781,
+      "target_rpm": 300,
+      "phase_ms": 1225.118023,
+      "done_phase_ms": 1226.84305,
+      "slow_subphase_ms": 38.398177,
+      "phase_ok": true,
+      "rev_window": {
+        "start_cycle": 121,
+        "output": {
+          "F": {
+            "label": "REV",
+            "warning": false,
+            "warning_diagnostic_without_bit12": false
+          },
+          "V": {
+            "label": "REV",
+            "warning": false,
+            "warning_diagnostic_without_bit12": false
+          },
+          "I": {
+            "label": "REV",
+            "warning": false,
+            "warning_diagnostic_without_bit12": false
+          }
+        }
+      },
+      "sdo_high_reads": 0,
+      "pdo_pulses": [
+        {
+          "start_lower_ns": 2173379550079,
+          "first_high_ready_ns": 2173381747087,
+          "last_high_send_ns": 2173448015036,
+          "end_upper_ns": 2173450278935,
+          "duration_min_ms": 66.267949,
+          "duration_max_ms": 70.728856
+        }
+      ],
+      "frames": 951,
+      "max_blind_gap_ms": 16.820545,
+      "coverage_ok": true,
+      "state": "between_sdo_reads",
+      "motion_ok": true,
+      "before_median_rpm": -300.0,
+      "after_median_rpm": 300.0,
+      "closest_to_zero_rpm": 14.5,
+      "closest_to_zero_after_command_ms": 1074.736852
+    },
+    {
+      "command": 2,
+      "issue_ns": 2182398727832,
+      "target_rpm": -300,
+      "phase_ms": 1225.091248,
+      "done_phase_ms": 1226.17372,
+      "slow_subphase_ms": 39.981026,
+      "phase_ok": true,
+      "rev_window": {
+        "start_cycle": 221,
+        "output": {
+          "F": {
+            "label": "REV",
+            "warning": false,
+            "warning_diagnostic_without_bit12": false
+          },
+          "V": {
+            "label": "REV",
+            "warning": false,
+            "warning_diagnostic_without_bit12": false
+          },
+          "I": {
+            "label": "CCW",
+            "warning": true,
+            "warning_diagnostic_without_bit12": true
+          }
+        }
+      },
+      "sdo_high_reads": 0,
+      "pdo_pulses": [
+        {
+          "start_lower_ns": 2183380569327,
+          "first_high_ready_ns": 2183382799498,
+          "last_high_send_ns": 2183450603279,
+          "end_upper_ns": 2183452870394,
+          "duration_min_ms": 67.803781,
+          "duration_max_ms": 72.301067
+        }
+      ],
+      "frames": 953,
+      "max_blind_gap_ms": 16.322311,
+      "coverage_ok": true,
+      "state": "between_sdo_reads",
+      "motion_ok": true,
+      "before_median_rpm": 300.0,
+      "after_median_rpm": -300.0,
+      "closest_to_zero_rpm": -14.5,
+      "closest_to_zero_after_command_ms": 1073.970318
+    },
+    {
+      "command": 3,
+      "issue_ns": 2192397188255,
+      "target_rpm": 300,
+      "phase_ms": 1225.273084,
+      "done_phase_ms": 1226.672248,
+      "slow_subphase_ms": 38.422955,
+      "phase_ok": true,
+      "rev_window": {
+        "start_cycle": 321,
+        "output": {
+          "F": {
+            "label": "REV",
+            "warning": false,
+            "warning_diagnostic_without_bit12": false
+          },
+          "V": {
+            "label": "REV",
+            "warning": false,
+            "warning_diagnostic_without_bit12": false
+          },
+          "I": {
+            "label": "REV",
+            "warning": false,
+            "warning_diagnostic_without_bit12": false
+          }
+        }
+      },
+      "sdo_high_reads": 0,
+      "pdo_pulses": [
+        {
+          "start_lower_ns": 2193381707473,
+          "first_high_ready_ns": 2193383890563,
+          "last_high_send_ns": 2193450054145,
+          "end_upper_ns": 2193452320167,
+          "duration_min_ms": 66.163582,
+          "duration_max_ms": 70.612694
+        }
+      ],
+      "frames": 953,
+      "max_blind_gap_ms": 17.326571,
+      "coverage_ok": true,
+      "state": "between_sdo_reads",
+      "motion_ok": true,
+      "before_median_rpm": -300.0,
+      "after_median_rpm": 300.0,
+      "closest_to_zero_rpm": -14.8,
+      "closest_to_zero_after_command_ms": 975.747261
+    },
+    {
+      "command": 4,
+      "issue_ns": 2202397795525,
+      "target_rpm": -300,
+      "phase_ms": 1225.123131,
+      "done_phase_ms": 1226.162924,
+      "slow_subphase_ms": 39.001078,
+      "phase_ok": true,
+      "rev_window": {
+        "start_cycle": 421,
+        "output": {
+          "F": {
+            "label": "REV",
+            "warning": false,
+            "warning_diagnostic_without_bit12": false
+          },
+          "V": {
+            "label": "REV",
+            "warning": false,
+            "warning_diagnostic_without_bit12": false
+          },
+          "I": {
+            "label": "CCW",
+            "warning": true,
+            "warning_diagnostic_without_bit12": true
+          }
+        }
+      },
+      "sdo_high_reads": 0,
+      "pdo_pulses": [
+        {
+          "start_lower_ns": 2203381030702,
+          "first_high_ready_ns": 2203383260881,
+          "last_high_send_ns": 2203449665622,
+          "end_upper_ns": 2203451991337,
+          "duration_min_ms": 66.404741,
+          "duration_max_ms": 70.960635
+        }
+      ],
+      "frames": 957,
+      "max_blind_gap_ms": 16.918304,
+      "coverage_ok": true,
+      "state": "between_sdo_reads",
+      "motion_ok": true,
+      "before_median_rpm": 300.0,
+      "after_median_rpm": -300.0,
+      "closest_to_zero_rpm": -14.8,
+      "closest_to_zero_after_command_ms": 1074.934466
+    },
+    {
+      "command": 5,
+      "issue_ns": 2212397085664,
+      "target_rpm": 300,
+      "phase_ms": 1225.310798,
+      "done_phase_ms": 1227.118153,
+      "slow_subphase_ms": 38.264437,
+      "phase_ok": true,
+      "rev_window": {
+        "start_cycle": 521,
+        "output": {
+          "F": {
+            "label": "REV",
+            "warning": false,
+            "warning_diagnostic_without_bit12": false
+          },
+          "V": {
+            "label": "REV",
+            "warning": false,
+            "warning_diagnostic_without_bit12": false
+          },
+          "I": {
+            "label": "REV",
+            "warning": true,
+            "warning_diagnostic_without_bit12": true
+          }
+        }
+      },
+      "sdo_high_reads": 0,
+      "pdo_pulses": [
+        {
+          "start_lower_ns": 2213381665261,
+          "first_high_ready_ns": 2213383852519,
+          "last_high_send_ns": 2213450084708,
+          "end_upper_ns": 2213452309617,
+          "duration_min_ms": 66.232189,
+          "duration_max_ms": 70.644356
+        }
+      ],
+      "frames": 956,
+      "max_blind_gap_ms": 16.302975,
+      "coverage_ok": true,
+      "state": "between_sdo_reads",
+      "motion_ok": true,
+      "before_median_rpm": -300.0,
+      "after_median_rpm": 299.9,
+      "closest_to_zero_rpm": 14.6,
+      "closest_to_zero_after_command_ms": 1074.660675
+    }
+  ],
+  "stream": {
+    "2": {
+      "targets": 5,
+      "hits": 5,
+      "missed": 0,
+      "extra": 0,
+      "outside_interval": 0,
+      "duplicates": 0,
+      "wrong_direction": 0,
+      "recall": 1.0,
+      "precision": 1.0,
+      "median_ms": 1274.9549850000008,
+      "p95_ms": 1275.7526624000034,
+      "cw_targets": 3,
+      "cw_hits": 3,
+      "ccw_targets": 2,
+      "ccw_hits": 2,
+      "unscored_targets": 0,
+      "incomplete_sessions": []
+    },
+    "3": {
+      "targets": 5,
+      "hits": 5,
+      "missed": 0,
+      "extra": 0,
+      "outside_interval": 0,
+      "duplicates": 0,
+      "wrong_direction": 0,
+      "recall": 1.0,
+      "precision": 1.0,
+      "median_ms": 1274.9549850000008,
+      "p95_ms": 1275.7526624000034,
+      "cw_targets": 3,
+      "cw_hits": 3,
+      "ccw_targets": 2,
+      "ccw_hits": 2,
+      "unscored_targets": 0,
+      "incomplete_sessions": []
+    }
+  },
+  "qualified": true
+}
