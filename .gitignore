@@ -27,9 +27,11 @@ Thumbs.db
 
 *.docx
 
-/data/
+/data/nirs-stand-confirmation-2026-11-23/numpy-2.3.5/
+!/data/**/*.sqlite3
+!/data/**/*.zip
 
 # Local project guidance
 /AGENTS.md
-/.agents/skills/
+/.agents/
 /PROJECT_ARCHITECTURE_FOR_ARTICLE.md
