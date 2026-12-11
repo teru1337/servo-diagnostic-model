@@ -1,0 +1,17 @@
+{
+  "core/ethercat_driver.py": "8d004120264ba313e8017cabbef7ceefe75b2dd11f234cd40f0db9d1406f742e",
+  "core/servo_commands.py": "75fe75f78d6886ddf4c495c4dda1fb9e36362fce268def93f8f0de168f19517d",
+  "core/telemetry.py": "1def706c45658ce079cbe6ca190aee2fa98080149ed728821ca4658715c40f23",
+  "core/nirs_commands.py": "426b1d3ae97bae13f6827e6c9808b5cc8c608243f72a0999a175218b4046872b",
+  "core/nirs_telemetry.py": "c6192fd4f45321c47d363a6b23b889940e79753597e82efe94bcc0f87efc2608",
+  "core/csv_schema.py": "3571a671022fd1c421c0b9cfacd45fea609aa43e808c690eaaa268c5a7753ef2",
+  "core/lab_export.py": "e28eee66466eb21de6d51a483acbf1a89d6929343c3de498ece3b73e9cc9caa3",
+  "core/lab_session.py": "999eebccc1facb0c75ac2e18e0d18a06d63bc14e93667c6970897b3460b3a7c2",
+  "utils/config.py": "cdfea5ea5452941bac6a20c386a573fb9e415f15abac83054d619264b015c1fc",
+  "tools/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "tools/collect_nirs_sessions.py": "f7a59049366e56c70e1c2dbf7d88b19e0fc50c540e21350119069b26eb5ef58b",
+  "tools/run_nirs_series.py": "d4fd50ef05db2289411f118eda07f155c713e703d93406caec547f8ec0e497ce",
+  "tools/validate_lab_csv.py": "1e24e32ab5819776304db651fbbef5a2f381f5b7d5b6ba9ad2b44e7af637181d",
+  "tests/test_nirs_collection.py": "23fb2bcd7ae02aaa370a6da07fa7327778a2e34882b8820c13549cc42d19408e",
+  "protocols/NIRS_STAGE5.txt": "0c604167cd658e5212992952eae8d3a2cb4a03b9d42dc841d20bb072b58c62ea"
+}
