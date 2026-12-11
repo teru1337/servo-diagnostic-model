@@ -1,0 +1,7 @@
+ts,event,target_rpm
+6750.543138739,velocity_command,300
+6760.543212435,velocity_command,-300
+6770.543218047,velocity_command,300
+6780.543246954,velocity_command,-300
+6790.543240498,velocity_command,300
+6800.543254911,velocity_command,-300
