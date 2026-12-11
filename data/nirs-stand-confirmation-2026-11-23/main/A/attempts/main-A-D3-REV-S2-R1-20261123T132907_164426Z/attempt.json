@@ -1,0 +1,19 @@
+{
+  "trial": {
+    "trial_id": "main-A-D3-REV-S2-R1",
+    "phase": "main",
+    "series": "A",
+    "drive": "D3",
+    "port": "eth3",
+    "scenario": "REV_300",
+    "shift": "shift-2",
+    "profile": "F9",
+    "planned_cycles": 600,
+    "target_rpm": -300,
+    "matched_group": "main-A-D3-REV-S2-R1",
+    "order": 1
+  },
+  "setup_id": "setup-b3bc11b3c2330b95",
+  "operator": "Оператор стенда",
+  "started_utc": "20261123T132907_164426Z"
+}
