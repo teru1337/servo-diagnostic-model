@@ -1,0 +1,14 @@
+{
+  "trial_id": "D3-02",
+  "block": "1",
+  "drive": "D3",
+  "scenario": "HOLD_ON",
+  "start_rpm": "0",
+  "phase_ms": "",
+  "profile": "F9",
+  "period_ms": "100",
+  "planned_cycles": "600",
+  "shift": "block-1",
+  "started_utc": "20261201T092806_034941Z",
+  "setup_id": "2a1cb51cf820243b"
+}
