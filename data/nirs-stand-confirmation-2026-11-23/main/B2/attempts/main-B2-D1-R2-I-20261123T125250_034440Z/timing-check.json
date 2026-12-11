@@ -1,0 +1,54 @@
+{
+  "run_id": "main-B2-D1-R2-I",
+  "matched_group": "main-D1-hold-2",
+  "comparison": "profiles",
+  "profile": "I",
+  "order": 1,
+  "drive": "D1",
+  "scenario": "HOLD_ON",
+  "setup_id": "setup-94c3f1cf7de3dfa9",
+  "pdo_policy": "stock-pp-pv-pdo-2ms-shared-master-lock",
+  "period_ns": 100000000,
+  "planned_cycles": 600,
+  "mode": "live",
+  "complete": true,
+  "coverage": {
+    "planned_cycles": 600,
+    "received_cycles": 600,
+    "missing_cycles": 0,
+    "bad_cycles": 0,
+    "windows_expected": 30,
+    "windows_complete": 30
+  },
+  "sdo": [
+    "statusword",
+    "current"
+  ],
+  "read_ms": {
+    "n": 600,
+    "p50": 2.6685879999999997,
+    "p95": 3.6756126499999993
+  },
+  "decision_ms": {
+    "accumulation": {
+      "n": 30,
+      "p50": 1902.660423,
+      "p95": 1903.6356726499998
+    },
+    "before_analysis": {
+      "n": 30,
+      "p50": 0.077931,
+      "p95": 0.1747289
+    },
+    "calculation": {
+      "n": 30,
+      "p50": 0.6106609999999999,
+      "p95": 1.27034115
+    },
+    "total": {
+      "n": 30,
+      "p50": 1903.801888,
+      "p95": 1904.62382485
+    }
+  }
+}
