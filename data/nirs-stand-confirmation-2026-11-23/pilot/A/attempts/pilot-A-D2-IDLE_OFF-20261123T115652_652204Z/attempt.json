@@ -1,0 +1,19 @@
+{
+  "trial": {
+    "trial_id": "pilot-A-D2-IDLE_OFF",
+    "phase": "pilot",
+    "series": "A",
+    "drive": "D2",
+    "port": "eth1",
+    "scenario": "IDLE_OFF",
+    "shift": "pilot",
+    "profile": "F9",
+    "planned_cycles": 100,
+    "target_rpm": 0,
+    "matched_group": "pilot-A-D2-IDLE_OFF",
+    "order": 1
+  },
+  "setup_id": "setup-f8d10aedbcc3c7d6",
+  "operator": "Оператор стенда",
+  "started_utc": "20261123T115652_652204Z"
+}

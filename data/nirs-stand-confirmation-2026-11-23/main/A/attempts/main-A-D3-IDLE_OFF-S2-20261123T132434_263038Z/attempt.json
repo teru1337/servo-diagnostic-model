@@ -1,0 +1,19 @@
+{
+  "trial": {
+    "trial_id": "main-A-D3-IDLE_OFF-S2",
+    "phase": "main",
+    "series": "A",
+    "drive": "D3",
+    "port": "eth3",
+    "scenario": "IDLE_OFF",
+    "shift": "shift-2",
+    "profile": "F9",
+    "planned_cycles": 600,
+    "target_rpm": 0,
+    "matched_group": "main-A-D3-IDLE_OFF-S2",
+    "order": 1
+  },
+  "setup_id": "setup-b3bc11b3c2330b95",
+  "operator": "Оператор стенда",
+  "started_utc": "20261123T132434_263038Z"
+}

@@ -1,0 +1,25 @@
+test_cutoff_is_inclusive (test_250.Deadline250Tests.test_cutoff_is_inclusive) ... ok
+test_late_confirmation_preserves_early_but_cannot_rewrite_window (test_250.Deadline250Tests.test_late_confirmation_preserves_early_but_cannot_rewrite_window) ... ok
+test_missing_slot_is_not_an_accepted_window (test_250.Deadline250Tests.test_missing_slot_is_not_an_accepted_window) ... ok
+test_timer_published_window_is_immutable (test_250.Deadline250Tests.test_timer_published_window_is_immutable) ... ok
+test_inclusive_boundary_and_queue_concurrency (test_consumer_deadline.ConsumerDeadlineTests.test_inclusive_boundary_and_queue_concurrency) ... ok
+test_missing_and_duplicate_results (test_consumer_deadline.ConsumerDeadlineTests.test_missing_and_duplicate_results) ... ok
+test_wrong_payload_or_replay_is_rejected (test_consumer_deadline.ConsumerDeadlineTests.test_wrong_payload_or_replay_is_rejected) ... ok
+test_failed_application_is_not_acknowledged (test_integration.IntegratedTests.test_failed_application_is_not_acknowledged) ... ok
+test_inclusive_150_ms_for_every_origin (test_integration.IntegratedTests.test_inclusive_150_ms_for_every_origin) ... ok
+test_late_application_and_missing_result (test_integration.IntegratedTests.test_late_application_and_missing_result) ... ok
+test_missing_slot_and_duplicate_are_logged (test_integration.IntegratedTests.test_missing_slot_and_duplicate_are_logged) ... ok
+test_queue_application_timestamp_is_after_state_update (test_integration.IntegratedTests.test_queue_application_timestamp_is_after_state_update) ... ok
+test_cancelled_wait_does_not_publish_unobserved_window (test_pilot.PilotTests.test_cancelled_wait_does_not_publish_unobserved_window) ... ok
+test_early_callback_precedes_closing_window_model (test_pilot.PilotTests.test_early_callback_precedes_closing_window_model) ... ok
+test_full_four_cell_replay (test_pilot.PilotTests.test_full_four_cell_replay) ... ok
+test_inclusive_detection_deadline_and_extras (test_pilot.PilotTests.test_inclusive_detection_deadline_and_extras) ... ok
+test_native_timer_publishes_after_deadline_on_same_thread (test_pilot.PilotTests.test_native_timer_publishes_after_deadline_on_same_thread) ... ok
+test_phase_coverage_and_optional_budget (test_pilot.PilotTests.test_phase_coverage_and_optional_budget) ... ok
+test_publications_are_validated_against_observations (test_pilot.PilotTests.test_publications_are_validated_against_observations) ... ok
+test_replay_cannot_be_reported_as_physical_pilot (test_pilot.PilotTests.test_replay_cannot_be_reported_as_physical_pilot) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 1.068s
+
+OK

@@ -1,0 +1,19 @@
+{
+  "trial": {
+    "trial_id": "main-B2-D3-R1-F9",
+    "phase": "main",
+    "series": "B2",
+    "drive": "D3",
+    "port": "eth3",
+    "scenario": "HOLD_ON",
+    "shift": "timing",
+    "profile": "F9",
+    "planned_cycles": 600,
+    "target_rpm": 0,
+    "matched_group": "main-D3-hold-1",
+    "order": 2
+  },
+  "setup_id": "setup-94c3f1cf7de3dfa9",
+  "operator": "Оператор стенда",
+  "started_utc": "20261123T125907_548255Z"
+}

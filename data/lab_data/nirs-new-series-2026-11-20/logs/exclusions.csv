@@ -1,0 +1,5 @@
+session_id,reason,replacement_session_id
+D1_IDLE_OFF_NEW_R01_20261120_153606_393277,WkcError during setup before samples; reviewed diagnosis shows PREOP and SDO healthy on all ports; added explicit PREOP wait,D1_IDLE_OFF_NEW_R01_20261120_153802_425878
+D2_IDLE_OFF_NEW_R02_20261120_154046_804340,SDO 0x200A WkcError; preserved raw SQLite and cycle log; all collection stopped,D2_IDLE_OFF_NEW_R02_20261120_154831_768091
+D1_IDLE_OFF_NEW_R03_20261120_154046_764985,interrupted during cleanup when other drive failed; raw preserved; missing final export/events/journal,D1_IDLE_OFF_NEW_R03_20261120_154957_447824
+D3_IDLE_OFF_NEW_R02_20261120_154046_783475,interrupted during cleanup when other drive failed; raw preserved; missing final export/events/journal,D3_IDLE_OFF_NEW_R02_20261120_154957_449896

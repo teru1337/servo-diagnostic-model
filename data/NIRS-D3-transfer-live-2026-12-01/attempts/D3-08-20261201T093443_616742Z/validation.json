@@ -1,0 +1,43 @@
+{
+  "coverage": {
+    "planned_cycles": 600,
+    "received_cycles": 600,
+    "missing_cycles": 0,
+    "bad_rows": 0,
+    "fault_rows": 0,
+    "long_time_gaps": 0,
+    "single_slot_losses": 0,
+    "missing_bursts": 0,
+    "max_consecutive_missing": 0,
+    "short_event_tail": 0
+  },
+  "windows": 29,
+  "scheduled_reversals": [
+    {
+      "seq": 1,
+      "before_rpm": -300.0,
+      "after_rpm": 300.0
+    },
+    {
+      "seq": 2,
+      "before_rpm": 300.0,
+      "after_rpm": -300.0
+    },
+    {
+      "seq": 3,
+      "before_rpm": -300.0,
+      "after_rpm": 300.0
+    },
+    {
+      "seq": 4,
+      "before_rpm": 300.0,
+      "after_rpm": -300.0
+    },
+    {
+      "seq": 5,
+      "before_rpm": -300.0,
+      "after_rpm": 300.0
+    }
+  ],
+  "rev_windows": 5
+}

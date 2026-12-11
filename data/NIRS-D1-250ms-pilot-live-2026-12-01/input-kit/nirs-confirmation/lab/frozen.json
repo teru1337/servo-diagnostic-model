@@ -1,0 +1,277 @@
+{
+  "schema": "nirs-lab-confirmation-v1",
+  "numpy": "2.3.5",
+  "labels": [
+    "OFF",
+    "HOLD",
+    "CW",
+    "CCW",
+    "REV"
+  ],
+  "window": {
+    "samples": 20,
+    "stride": 20,
+    "rev_overlap_s": 1.0,
+    "rev_interval_s": 2.0,
+    "label_version": "spec-v1-original-grid"
+  },
+  "tolerances_pp": {
+    "BA_drop": 2,
+    "warning_increase": 2,
+    "HOLD_drop": 2,
+    "REV_drop": 2
+  },
+  "event": {
+    "primary_deadline_s": 2,
+    "additional_deadline_s": 3
+  },
+  "detector": {
+    "speed_threshold_rpm": 10.0,
+    "confirmations": 3,
+    "stop_threshold_rpm": 1.0,
+    "stop_confirmations": 3,
+    "confirmation_gap_s": 0.15,
+    "reset_gap_s": 0.35,
+    "max_change_s": 2.0
+  },
+  "variants": {
+    "F": "full_bits",
+    "V": "status_velocity_bits",
+    "I": "current_status_bits"
+  },
+  "benchmark_profiles": {
+    "F9": {
+      "variant": "F",
+      "sdo": [
+        "statusword",
+        "mode_display",
+        "error_code",
+        "position",
+        "velocity",
+        "current",
+        "torque",
+        "dc_bus_voltage",
+        "drive_temp"
+      ]
+    },
+    "V": {
+      "variant": "V",
+      "sdo": [
+        "statusword",
+        "velocity"
+      ]
+    },
+    "I": {
+      "variant": "I",
+      "sdo": [
+        "statusword",
+        "current"
+      ]
+    },
+    "F12": {
+      "variant": "F",
+      "sdo": [
+        "statusword",
+        "mode_display",
+        "error_code",
+        "position",
+        "velocity",
+        "current",
+        "torque",
+        "dc_bus_voltage",
+        "drive_temp",
+        "rated_current",
+        "rated_torque",
+        "max_motor_speed"
+      ]
+    }
+  },
+  "model_blocks": {
+    "repeat-R03": {
+      "full_bits": {
+        "path": "models/repeat-R03-full_bits.json",
+        "channels": [
+          "statusword",
+          "mode_display",
+          "error_code",
+          "position",
+          "velocity",
+          "current",
+          "torque",
+          "dc_bus_voltage",
+          "drive_temp"
+        ],
+        "depth": 6,
+        "quantile": 0.99,
+        "threshold": 0.6429025079919537
+      },
+      "status_velocity_bits": {
+        "path": "models/repeat-R03-status_velocity_bits.json",
+        "channels": [
+          "statusword",
+          "velocity"
+        ],
+        "depth": 6,
+        "quantile": 0.99,
+        "threshold": 0.7203069513547317
+      },
+      "current_status_bits": {
+        "path": "models/repeat-R03-current_status_bits.json",
+        "channels": [
+          "statusword",
+          "current"
+        ],
+        "depth": 6,
+        "quantile": 0.99,
+        "threshold": 0.6996208986033562
+      }
+    },
+    "drive-1": {
+      "full_bits": {
+        "path": "models/drive-1-full_bits.json",
+        "channels": [
+          "statusword",
+          "mode_display",
+          "error_code",
+          "position",
+          "velocity",
+          "current",
+          "torque",
+          "dc_bus_voltage",
+          "drive_temp"
+        ],
+        "depth": 6,
+        "quantile": 0.99,
+        "threshold": 0.661731378685593
+      },
+      "status_velocity_bits": {
+        "path": "models/drive-1-status_velocity_bits.json",
+        "channels": [
+          "statusword",
+          "velocity"
+        ],
+        "depth": 6,
+        "quantile": 0.99,
+        "threshold": 0.7171657103282344
+      },
+      "current_status_bits": {
+        "path": "models/drive-1-current_status_bits.json",
+        "channels": [
+          "statusword",
+          "current"
+        ],
+        "depth": 6,
+        "quantile": 0.99,
+        "threshold": 0.6834339490827371
+      }
+    },
+    "drive-2": {
+      "full_bits": {
+        "path": "models/drive-2-full_bits.json",
+        "channels": [
+          "statusword",
+          "mode_display",
+          "error_code",
+          "position",
+          "velocity",
+          "current",
+          "torque",
+          "dc_bus_voltage",
+          "drive_temp"
+        ],
+        "depth": 6,
+        "quantile": 0.99,
+        "threshold": 0.6382386635294897
+      },
+      "status_velocity_bits": {
+        "path": "models/drive-2-status_velocity_bits.json",
+        "channels": [
+          "statusword",
+          "velocity"
+        ],
+        "depth": 6,
+        "quantile": 0.99,
+        "threshold": 0.7260744606270205
+      },
+      "current_status_bits": {
+        "path": "models/drive-2-current_status_bits.json",
+        "channels": [
+          "statusword",
+          "current"
+        ],
+        "depth": 6,
+        "quantile": 0.99,
+        "threshold": 0.7036515848549598
+      }
+    },
+    "drive-3": {
+      "full_bits": {
+        "path": "models/drive-3-full_bits.json",
+        "channels": [
+          "statusword",
+          "mode_display",
+          "error_code",
+          "position",
+          "velocity",
+          "current",
+          "torque",
+          "dc_bus_voltage",
+          "drive_temp"
+        ],
+        "depth": 6,
+        "quantile": 0.99,
+        "threshold": 0.6378138967766197
+      },
+      "status_velocity_bits": {
+        "path": "models/drive-3-status_velocity_bits.json",
+        "channels": [
+          "statusword",
+          "velocity"
+        ],
+        "depth": 10,
+        "quantile": 0.99,
+        "threshold": 0.7492770174168479
+      },
+      "current_status_bits": {
+        "path": "models/drive-3-current_status_bits.json",
+        "channels": [
+          "statusword",
+          "current"
+        ],
+        "depth": 6,
+        "quantile": 0.99,
+        "threshold": 0.7456462997727406
+      }
+    }
+  },
+  "source_sha256": {
+    "nirs-minimality/results/minimality.json": "e1e84343ccc2f9afa85f682fc1c5ef133af37abbc6ff4e437d5b2d2287c6818b",
+    "nirs-streaming/results/audit.json": "75cd1da184898f28de733e2e940a7e75d16f1e7c0e8b22c76e3afeffc75b6aab",
+    "nirs-baseline/run-wahqb3bo/build_data.py": "31c70c97b20601a7762cadfe92892f5da1f9fe5ef88c8cf606fe67a1f9a63bf4",
+    "nirs-baseline/run-wahqb3bo/models.py": "a0b91e2c3763f57bba2652bc7f54726b287f7b599dd4666ad7799ee4853f3284",
+    "nirs-stage4/data.py": "8f83841a98ef964cf061cd20cf42d72cb529f972cae368c8232616a526d87124",
+    "nirs-stage4/nested.py": "95c9a1b1f0432d3d001c06fef3d647cd85e32fa510000d6bd5da336b743cb9d2",
+    "nirs-stage4/audit.py": "6211568df107a4cffdca711bcf9fd5cda6b51073ecbaa8172eb6c6df96e18b64",
+    "nirs-streaming/detector.py": "c7fddfe51e9ef45fe31ba5d89a5e9c57a4585fb533c20c12fe4dc445317174a3",
+    "nirs-streaming/event_metrics.py": "a2eff2e75c31b9c545ac97d301a6c713867ed778f89c4136487d8314e674ae52",
+    "nirs-spec/SPEC.md": "c8f342016684c8ad42a364be832069fe8124ad433049055238fce73aeef317ab"
+  },
+  "files": {
+    "canonical.py": "3d3f5bd9ed842a6e27d418fe0ea130aa5350dec97003a14ba97896da0ab60095",
+    "detector.py": "c7fddfe51e9ef45fe31ba5d89a5e9c57a4585fb533c20c12fe4dc445317174a3",
+    "event_metrics.py": "a2eff2e75c31b9c545ac97d301a6c713867ed778f89c4136487d8314e674ae52",
+    "models.py": "a0b91e2c3763f57bba2652bc7f54726b287f7b599dd4666ad7799ee4853f3284",
+    "models/drive-1-current_status_bits.json": "e9fdba5bcc420fcbecc97a4698e2fc371445b56058d4e35426b43164c02067fc",
+    "models/drive-1-full_bits.json": "783d5aa1fa3a0df302a63c0d9c74b55c80208c1257ca5f6cd56599be1b26918d",
+    "models/drive-1-status_velocity_bits.json": "039fabba23d817ac8a5d205ec556cda96d108b7d6ea72842df898fccb4eef83e",
+    "models/drive-2-current_status_bits.json": "826126a3f5dab93d54f614e79ddd2545764e646bb75eae7950261e931bfda937",
+    "models/drive-2-full_bits.json": "b3f724af9fdbb1abbd0204bf7aff05dec30af8518a4e5b641d6891535c6268c0",
+    "models/drive-2-status_velocity_bits.json": "766fcf4a6e30dc3567479760ed8cdad7aa8e6848a12e193d23f5e407d0278639",
+    "models/drive-3-current_status_bits.json": "eef017acf925a1dd698ba0bcb2111c8dfe77b4daf318d74d6fa6b2d6126651ef",
+    "models/drive-3-full_bits.json": "9b33032c3f9422b4b043fa8629482772366badb32f151e9695a27260e3c1dc2a",
+    "models/drive-3-status_velocity_bits.json": "493eebf302ccf19fa8f21b3542ec1b2aa302a81aa504e4f73c0f47e9088048d9",
+    "models/repeat-R03-current_status_bits.json": "b3802dca00387bc0a82275bb977796a46a4a72ac787fcfd9385dd61951e4a018",
+    "models/repeat-R03-full_bits.json": "3c860914744a68e840cf579c2b1c04b8d755859ef80c770e4e719fee416e5b74",
+    "models/repeat-R03-status_velocity_bits.json": "06c4dc67b9c6fca6c77efe27b1d21684320e94be03b12d3582a3f97498220fb1"
+  }
+}

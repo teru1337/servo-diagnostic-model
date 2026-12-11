@@ -1,0 +1,48 @@
+{
+  "archive_sha256": "720c3d57a2393f34e015e7a02274141b5225b1f2ccca54db5c4e1db1a7cebc62",
+  "frozen_json_sha256": "c2c02351f01169bcc2aab21e619ef4ec15adebed8a103cff3e310ac52a3b69fa",
+  "external_expected_checksums_supplied": false,
+  "archive_crc_ok": true,
+  "stand_matches_attachment": true,
+  "project": "/home/test/Desktop/servo-combined",
+  "source_changes_sha256": {
+    "core/nirs_stand_sampling.py": "2314144df82757ab79223abfb7968a0d3b048fc4406565ecafcf51e762f66f47",
+    "core/nirs_telemetry.py": "c0dbc55a24d68f8944954a7ed0714c9420501ffe043472b19e88e960cc9f88c5",
+    "tests/test_nirs_stand_integration.py": "b87c83b689f2876a2fe0d64e50a7f55ace454b0c1688dcc20ffdfb0564733182",
+    "tools/collect_nirs_sessions.py": "6abe2dc3520a3c38566bb6bf6c6daad42aa371055a20b7d097f90e06388f6709",
+    "tools/run_nirs_stand.py": "a658ff32ceab0d24016f8f93365813e2b3c83accb27ce0c33884583c78b76835"
+  },
+  "plan_counts": [
+    {
+      "phase": "main",
+      "series": "A",
+      "blocks": 54
+    },
+    {
+      "phase": "main",
+      "series": "B1",
+      "blocks": 6
+    },
+    {
+      "phase": "main",
+      "series": "B2",
+      "blocks": 18
+    },
+    {
+      "phase": "pilot",
+      "series": "A",
+      "blocks": 5
+    },
+    {
+      "phase": "pilot",
+      "series": "B1",
+      "blocks": 1
+    },
+    {
+      "phase": "pilot",
+      "series": "B2",
+      "blocks": 3
+    }
+  ],
+  "no_live_recordings_at_installation": true
+}

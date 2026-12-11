@@ -1,0 +1,394 @@
+{
+  "schema": "nirs-timing-report-v1",
+  "manifest_sha256": "c2c02351f01169bcc2aab21e619ef4ec15adebed8a103cff3e310ac52a3b69fa",
+  "runs": [
+    {
+      "run_id": "pilot-B1-D2-CW",
+      "matched_group": "pilot-B1-D2-CW",
+      "comparison": "events",
+      "profile": "V",
+      "order": 1,
+      "drive": "D2",
+      "scenario": "REV_300",
+      "setup_id": "setup-e6e706eed21513d6",
+      "pdo_policy": "stock-pp-pv-pdo-2ms-shared-master-lock",
+      "period_ns": 100000000,
+      "planned_cycles": 600,
+      "mode": "live",
+      "complete": true,
+      "coverage": {
+        "planned_cycles": 600,
+        "received_cycles": 600,
+        "missing_cycles": 0,
+        "bad_cycles": 0,
+        "windows_expected": 30,
+        "windows_complete": 30
+      },
+      "sdo": [
+        "statusword",
+        "velocity"
+      ],
+      "read_ms": {
+        "n": 600,
+        "p50": 3.386349,
+        "p95": 3.5355669500000007
+      },
+      "decision_ms": {
+        "accumulation": {
+          "n": 30,
+          "p50": 1903.3982959999998,
+          "p95": 1903.53845425
+        },
+        "before_analysis": {
+          "n": 30,
+          "p50": 0.092051,
+          "p95": 0.26130075
+        },
+        "calculation": {
+          "n": 30,
+          "p50": 0.589313,
+          "p95": 1.2677705000000001
+        },
+        "total": {
+          "n": 30,
+          "p50": 1904.1400715,
+          "p95": 1904.9666959
+        }
+      },
+      "events": {
+        "2": {
+          "streaming": {
+            "targets": 5,
+            "hits": 5,
+            "missed": 0,
+            "extra": 0,
+            "outside_interval": 0,
+            "duplicates": 0,
+            "wrong_direction": 0,
+            "recall": 1.0,
+            "precision": 1.0,
+            "median_ms": 1324.97886,
+            "p95_ms": 1325.036884,
+            "cw_targets": 2,
+            "cw_hits": 2,
+            "ccw_targets": 3,
+            "ccw_hits": 3
+          },
+          "window": {
+            "targets": 5,
+            "hits": 5,
+            "missed": 0,
+            "extra": 0,
+            "outside_interval": 0,
+            "duplicates": 0,
+            "wrong_direction": 0,
+            "recall": 1.0,
+            "precision": 1.0,
+            "median_ms": 1925.646829,
+            "p95_ms": 1926.8029746,
+            "cw_targets": 2,
+            "cw_hits": 2,
+            "ccw_targets": 3,
+            "ccw_hits": 3
+          },
+          "gain_ms": {
+            "n": 5,
+            "p50": 600.667969,
+            "p95": 601.7684522
+          },
+          "commands": [
+            {
+              "command_ns": 2677890426479,
+              "direction": -1,
+              "streaming_ms": 1325.049294,
+              "window_ms": 1926.935162
+            },
+            {
+              "command_ns": 2687890428892,
+              "direction": 1,
+              "streaming_ms": 1324.987244,
+              "window_ms": 1925.487566
+            },
+            {
+              "command_ns": 2697890433851,
+              "direction": -1,
+              "streaming_ms": 1324.97886,
+              "window_ms": 1925.646829
+            },
+            {
+              "command_ns": 2707890429844,
+              "direction": 1,
+              "streaming_ms": 1324.879761,
+              "window_ms": 1925.449346
+            },
+            {
+              "command_ns": 2717890464513,
+              "direction": -1,
+              "streaming_ms": 1324.975436,
+              "window_ms": 1926.274225
+            }
+          ]
+        },
+        "3": {
+          "streaming": {
+            "targets": 5,
+            "hits": 5,
+            "missed": 0,
+            "extra": 0,
+            "outside_interval": 0,
+            "duplicates": 0,
+            "wrong_direction": 0,
+            "recall": 1.0,
+            "precision": 1.0,
+            "median_ms": 1324.97886,
+            "p95_ms": 1325.036884,
+            "cw_targets": 2,
+            "cw_hits": 2,
+            "ccw_targets": 3,
+            "ccw_hits": 3
+          },
+          "window": {
+            "targets": 5,
+            "hits": 5,
+            "missed": 0,
+            "extra": 0,
+            "outside_interval": 0,
+            "duplicates": 0,
+            "wrong_direction": 0,
+            "recall": 1.0,
+            "precision": 1.0,
+            "median_ms": 1925.646829,
+            "p95_ms": 1926.8029746,
+            "cw_targets": 2,
+            "cw_hits": 2,
+            "ccw_targets": 3,
+            "ccw_hits": 3
+          },
+          "gain_ms": {
+            "n": 5,
+            "p50": 600.667969,
+            "p95": 601.7684522
+          },
+          "commands": [
+            {
+              "command_ns": 2677890426479,
+              "direction": -1,
+              "streaming_ms": 1325.049294,
+              "window_ms": 1926.935162
+            },
+            {
+              "command_ns": 2687890428892,
+              "direction": 1,
+              "streaming_ms": 1324.987244,
+              "window_ms": 1925.487566
+            },
+            {
+              "command_ns": 2697890433851,
+              "direction": -1,
+              "streaming_ms": 1324.97886,
+              "window_ms": 1925.646829
+            },
+            {
+              "command_ns": 2707890429844,
+              "direction": 1,
+              "streaming_ms": 1324.879761,
+              "window_ms": 1925.449346
+            },
+            {
+              "command_ns": 2717890464513,
+              "direction": -1,
+              "streaming_ms": 1324.975436,
+              "window_ms": 1926.274225
+            }
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "pilot-B2-D2-V",
+      "matched_group": "pilot-hold",
+      "comparison": "profiles",
+      "profile": "V",
+      "order": 1,
+      "drive": "D2",
+      "scenario": "HOLD_ON",
+      "setup_id": "setup-e6e706eed21513d6",
+      "pdo_policy": "stock-pp-pv-pdo-2ms-shared-master-lock",
+      "period_ns": 100000000,
+      "planned_cycles": 600,
+      "mode": "live",
+      "complete": true,
+      "coverage": {
+        "planned_cycles": 600,
+        "received_cycles": 600,
+        "missing_cycles": 0,
+        "bad_cycles": 0,
+        "windows_expected": 30,
+        "windows_complete": 30
+      },
+      "sdo": [
+        "statusword",
+        "velocity"
+      ],
+      "read_ms": {
+        "n": 600,
+        "p50": 3.0433445,
+        "p95": 3.9873034000000005
+      },
+      "decision_ms": {
+        "accumulation": {
+          "n": 30,
+          "p50": 1903.1340795,
+          "p95": 1904.0296581000002
+        },
+        "before_analysis": {
+          "n": 30,
+          "p50": 0.086417,
+          "p95": 0.2992381
+        },
+        "calculation": {
+          "n": 30,
+          "p50": 0.5765994999999999,
+          "p95": 1.19101815
+        },
+        "total": {
+          "n": 30,
+          "p50": 1903.9625935,
+          "p95": 1905.5347814000002
+        }
+      }
+    },
+    {
+      "run_id": "pilot-B2-D2-I",
+      "matched_group": "pilot-hold",
+      "comparison": "profiles",
+      "profile": "I",
+      "order": 2,
+      "drive": "D2",
+      "scenario": "HOLD_ON",
+      "setup_id": "setup-e6e706eed21513d6",
+      "pdo_policy": "stock-pp-pv-pdo-2ms-shared-master-lock",
+      "period_ns": 100000000,
+      "planned_cycles": 600,
+      "mode": "live",
+      "complete": true,
+      "coverage": {
+        "planned_cycles": 600,
+        "received_cycles": 600,
+        "missing_cycles": 0,
+        "bad_cycles": 0,
+        "windows_expected": 30,
+        "windows_complete": 30
+      },
+      "sdo": [
+        "statusword",
+        "current"
+      ],
+      "read_ms": {
+        "n": 600,
+        "p50": 3.3979220000000003,
+        "p95": 3.6430942
+      },
+      "decision_ms": {
+        "accumulation": {
+          "n": 30,
+          "p50": 1903.4251104999998,
+          "p95": 1903.6232532499998
+        },
+        "before_analysis": {
+          "n": 30,
+          "p50": 0.08970500000000001,
+          "p95": 0.18137035
+        },
+        "calculation": {
+          "n": 30,
+          "p50": 0.6081559999999999,
+          "p95": 1.25380435
+        },
+        "total": {
+          "n": 30,
+          "p50": 1904.1537785,
+          "p95": 1905.0136131
+        }
+      }
+    }
+  ],
+  "matched_profiles": [],
+  "profile_deltas_by_drive": [],
+  "paired_events_by_drive": [
+    {
+      "mode": "live",
+      "drive": "D2",
+      "setup_id": "setup-e6e706eed21513d6",
+      "pdo_policy": "stock-pp-pv-pdo-2ms-shared-master-lock",
+      "period_ns": 100000000,
+      "complete": true,
+      "runs": 1,
+      "deadlines": {
+        "2": {
+          "streaming": {
+            "targets": 5,
+            "hits": 5,
+            "rate": 1.0,
+            "extra": 0,
+            "delay_ms": {
+              "n": 5,
+              "p50": 1324.97886,
+              "p95": 1325.0368839999999
+            }
+          },
+          "window": {
+            "targets": 5,
+            "hits": 5,
+            "rate": 1.0,
+            "extra": 0,
+            "delay_ms": {
+              "n": 5,
+              "p50": 1925.646829,
+              "p95": 1926.8029746
+            }
+          },
+          "paired_gain_ms": {
+            "n": 5,
+            "p50": 600.6679690000001,
+            "p95": 601.7684522000001
+          }
+        },
+        "3": {
+          "streaming": {
+            "targets": 5,
+            "hits": 5,
+            "rate": 1.0,
+            "extra": 0,
+            "delay_ms": {
+              "n": 5,
+              "p50": 1324.97886,
+              "p95": 1325.0368839999999
+            }
+          },
+          "window": {
+            "targets": 5,
+            "hits": 5,
+            "rate": 1.0,
+            "extra": 0,
+            "delay_ms": {
+              "n": 5,
+              "p50": 1925.646829,
+              "p95": 1926.8029746
+            }
+          },
+          "paired_gain_ms": {
+            "n": 5,
+            "p50": 600.6679690000001,
+            "p95": 601.7684522000001
+          }
+        }
+      }
+    }
+  ],
+  "input_sha256": {
+    "pilot/B1/attempts/pilot-B1-D2-CW-20261123T120447_236379Z/timing.json": "d63d91a0db5c1c6025ed3b2942f0f88e52cbd3f356d4a02d8c2d0fe4d5a46e08",
+    "pilot/B2/attempts/pilot-B2-D2-V-20261123T120548_792099Z/timing.json": "fa561fe35104cb3de1cec8c944e08eb015f07b4fe62d4d5a171d9b36488e7f2e",
+    "pilot/B2/attempts/pilot-B2-D2-I-20261123T120652_300429Z/timing.json": "adc72e96f44ef03f3b9a5a4928e0f8541ca1ecb8b2e93096ac4312cd2d83cb79"
+  }
+}

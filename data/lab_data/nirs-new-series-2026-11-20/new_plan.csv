@@ -1,0 +1,46 @@
+case_id,drive_number,interface,repeat,dataset_split,scenario,regime_label,risk_label,duration_s,settle_s,target_rpm,acceleration,deceleration,half_period_s,load_type,direction,operator_note
+D1_IDLE_OFF_NEW_R01,1,eth0,1,test,IDLE_OFF,idle,normal,60.0,0.0,0,300,300,10.0,same_stand_unquantified,none,"Servo OFF, вал неподвижен"
+D1_IDLE_OFF_NEW_R02,1,eth0,2,test,IDLE_OFF,idle,normal,60.0,0.0,0,300,300,10.0,same_stand_unquantified,none,"Servo OFF, вал неподвижен"
+D1_IDLE_OFF_NEW_R03,1,eth0,3,test,IDLE_OFF,idle,normal,60.0,0.0,0,300,300,10.0,same_stand_unquantified,none,"Servo OFF, вал неподвижен"
+D1_HOLD_ON_NEW_R01,1,eth0,1,test,HOLD_ON,holding,normal,60.0,3.0,0,300,300,10.0,same_stand_unquantified,none,"Servo ON, удержание текущей позиции"
+D1_HOLD_ON_NEW_R02,1,eth0,2,test,HOLD_ON,holding,normal,60.0,3.0,0,300,300,10.0,same_stand_unquantified,none,"Servo ON, удержание текущей позиции"
+D1_HOLD_ON_NEW_R03,1,eth0,3,test,HOLD_ON,holding,normal,60.0,3.0,0,300,300,10.0,same_stand_unquantified,none,"Servo ON, удержание текущей позиции"
+D1_CW_300_NEW_R01,1,eth0,1,test,CW_300,constant_speed,normal,60.0,10.0,300,300,300,10.0,same_stand_unquantified,cw,Установившееся вращение по часовой стрелке
+D1_CW_300_NEW_R02,1,eth0,2,test,CW_300,constant_speed,normal,60.0,10.0,300,300,300,10.0,same_stand_unquantified,cw,Установившееся вращение по часовой стрелке
+D1_CW_300_NEW_R03,1,eth0,3,test,CW_300,constant_speed,normal,60.0,10.0,300,300,300,10.0,same_stand_unquantified,cw,Установившееся вращение по часовой стрелке
+D1_CCW_300_NEW_R01,1,eth0,1,test,CCW_300,constant_speed,normal,60.0,10.0,-300,300,300,10.0,same_stand_unquantified,ccw,Установившееся вращение против часовой стрелки
+D1_CCW_300_NEW_R02,1,eth0,2,test,CCW_300,constant_speed,normal,60.0,10.0,-300,300,300,10.0,same_stand_unquantified,ccw,Установившееся вращение против часовой стрелки
+D1_CCW_300_NEW_R03,1,eth0,3,test,CCW_300,constant_speed,normal,60.0,10.0,-300,300,300,10.0,same_stand_unquantified,ccw,Установившееся вращение против часовой стрелки
+D1_NEW_REV_300_NEW_R01,1,eth0,1,test,REV_300,reversal,transition,60.0,0.0,300,300,300,10.0,same_stand_unquantified,both,Реверс каждые 10 с; переходный режим
+D1_NEW_REV_300_NEW_R02,1,eth0,2,test,REV_300,reversal,transition,60.0,0.0,300,300,300,10.0,same_stand_unquantified,both,Реверс каждые 10 с; переходный режим
+D1_NEW_REV_300_NEW_R03,1,eth0,3,test,REV_300,reversal,transition,60.0,0.0,300,300,300,10.0,same_stand_unquantified,both,Реверс каждые 10 с; переходный режим
+D2_IDLE_OFF_NEW_R01,2,eth1,1,test,IDLE_OFF,idle,normal,60.0,0.0,0,300,300,10.0,same_stand_unquantified,none,"Servo OFF, вал неподвижен"
+D2_IDLE_OFF_NEW_R02,2,eth1,2,test,IDLE_OFF,idle,normal,60.0,0.0,0,300,300,10.0,same_stand_unquantified,none,"Servo OFF, вал неподвижен"
+D2_IDLE_OFF_NEW_R03,2,eth1,3,test,IDLE_OFF,idle,normal,60.0,0.0,0,300,300,10.0,same_stand_unquantified,none,"Servo OFF, вал неподвижен"
+D2_HOLD_ON_NEW_R01,2,eth1,1,test,HOLD_ON,holding,normal,60.0,3.0,0,300,300,10.0,same_stand_unquantified,none,"Servo ON, удержание текущей позиции"
+D2_HOLD_ON_NEW_R02,2,eth1,2,test,HOLD_ON,holding,normal,60.0,3.0,0,300,300,10.0,same_stand_unquantified,none,"Servo ON, удержание текущей позиции"
+D2_HOLD_ON_NEW_R03,2,eth1,3,test,HOLD_ON,holding,normal,60.0,3.0,0,300,300,10.0,same_stand_unquantified,none,"Servo ON, удержание текущей позиции"
+D2_CW_300_NEW_R01,2,eth1,1,test,CW_300,constant_speed,normal,60.0,10.0,300,300,300,10.0,same_stand_unquantified,cw,Установившееся вращение по часовой стрелке
+D2_CW_300_NEW_R02,2,eth1,2,test,CW_300,constant_speed,normal,60.0,10.0,300,300,300,10.0,same_stand_unquantified,cw,Установившееся вращение по часовой стрелке
+D2_CW_300_NEW_R03,2,eth1,3,test,CW_300,constant_speed,normal,60.0,10.0,300,300,300,10.0,same_stand_unquantified,cw,Установившееся вращение по часовой стрелке
+D2_CCW_300_NEW_R01,2,eth1,1,test,CCW_300,constant_speed,normal,60.0,10.0,-300,300,300,10.0,same_stand_unquantified,ccw,Установившееся вращение против часовой стрелки
+D2_CCW_300_NEW_R02,2,eth1,2,test,CCW_300,constant_speed,normal,60.0,10.0,-300,300,300,10.0,same_stand_unquantified,ccw,Установившееся вращение против часовой стрелки
+D2_CCW_300_NEW_R03,2,eth1,3,test,CCW_300,constant_speed,normal,60.0,10.0,-300,300,300,10.0,same_stand_unquantified,ccw,Установившееся вращение против часовой стрелки
+D2_NEW_REV_300_NEW_R01,2,eth1,1,test,REV_300,reversal,transition,60.0,0.0,300,300,300,10.0,same_stand_unquantified,both,Реверс каждые 10 с; переходный режим
+D2_NEW_REV_300_NEW_R02,2,eth1,2,test,REV_300,reversal,transition,60.0,0.0,300,300,300,10.0,same_stand_unquantified,both,Реверс каждые 10 с; переходный режим
+D2_NEW_REV_300_NEW_R03,2,eth1,3,test,REV_300,reversal,transition,60.0,0.0,300,300,300,10.0,same_stand_unquantified,both,Реверс каждые 10 с; переходный режим
+D3_IDLE_OFF_NEW_R01,3,eth3,1,test,IDLE_OFF,idle,normal,60.0,0.0,0,300,300,10.0,same_stand_unquantified,none,"Servo OFF, вал неподвижен"
+D3_IDLE_OFF_NEW_R02,3,eth3,2,test,IDLE_OFF,idle,normal,60.0,0.0,0,300,300,10.0,same_stand_unquantified,none,"Servo OFF, вал неподвижен"
+D3_IDLE_OFF_NEW_R03,3,eth3,3,test,IDLE_OFF,idle,normal,60.0,0.0,0,300,300,10.0,same_stand_unquantified,none,"Servo OFF, вал неподвижен"
+D3_HOLD_ON_NEW_R01,3,eth3,1,test,HOLD_ON,holding,normal,60.0,3.0,0,300,300,10.0,same_stand_unquantified,none,"Servo ON, удержание текущей позиции"
+D3_HOLD_ON_NEW_R02,3,eth3,2,test,HOLD_ON,holding,normal,60.0,3.0,0,300,300,10.0,same_stand_unquantified,none,"Servo ON, удержание текущей позиции"
+D3_HOLD_ON_NEW_R03,3,eth3,3,test,HOLD_ON,holding,normal,60.0,3.0,0,300,300,10.0,same_stand_unquantified,none,"Servo ON, удержание текущей позиции"
+D3_CW_300_NEW_R01,3,eth3,1,test,CW_300,constant_speed,normal,60.0,10.0,300,300,300,10.0,same_stand_unquantified,cw,Установившееся вращение по часовой стрелке
+D3_CW_300_NEW_R02,3,eth3,2,test,CW_300,constant_speed,normal,60.0,10.0,300,300,300,10.0,same_stand_unquantified,cw,Установившееся вращение по часовой стрелке
+D3_CW_300_NEW_R03,3,eth3,3,test,CW_300,constant_speed,normal,60.0,10.0,300,300,300,10.0,same_stand_unquantified,cw,Установившееся вращение по часовой стрелке
+D3_CCW_300_NEW_R01,3,eth3,1,test,CCW_300,constant_speed,normal,60.0,10.0,-300,300,300,10.0,same_stand_unquantified,ccw,Установившееся вращение против часовой стрелки
+D3_CCW_300_NEW_R02,3,eth3,2,test,CCW_300,constant_speed,normal,60.0,10.0,-300,300,300,10.0,same_stand_unquantified,ccw,Установившееся вращение против часовой стрелки
+D3_CCW_300_NEW_R03,3,eth3,3,test,CCW_300,constant_speed,normal,60.0,10.0,-300,300,300,10.0,same_stand_unquantified,ccw,Установившееся вращение против часовой стрелки
+D3_NEW_REV_300_NEW_R01,3,eth3,1,test,REV_300,reversal,transition,60.0,0.0,300,300,300,10.0,same_stand_unquantified,both,Реверс каждые 10 с; переходный режим
+D3_NEW_REV_300_NEW_R02,3,eth3,2,test,REV_300,reversal,transition,60.0,0.0,300,300,300,10.0,same_stand_unquantified,both,Реверс каждые 10 с; переходный режим
+D3_NEW_REV_300_NEW_R03,3,eth3,3,test,REV_300,reversal,transition,60.0,0.0,300,300,300,10.0,same_stand_unquantified,both,Реверс каждые 10 с; переходный режим

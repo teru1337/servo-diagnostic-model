@@ -1,0 +1,11 @@
+{
+  "session_id": "D3-18_20261201_124553_616263",
+  "setup_id": "2a1cb51cf820243b",
+  "mode": "PP",
+  "ramps_ms": {
+    "6083:00": 500,
+    "6084:00": 500
+  },
+  "expected_wkc": 3,
+  "pdo_sleep_ms": 2.0
+}

@@ -1,0 +1,15 @@
+[D2_IDLE_OFF_NEW_R02] подключение eth1, режим pp
+Slaves found: 1
+[0] name=ASDA-B3-E CoE Drive, man=0x1dd, id=0x6080
+[ethercat] slave 0: MoO set to 1
+EtherCAT OP reached, PDO pump started.
+[telemetry] started, db=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-new-series-2026-11-20/A/D2/raw/D2_IDLE_OFF_NEW_R02_20261120_154831_768091.sqlite3, period=0.1s
+[telemetry] monitor 0x2011 <- 14
+[telemetry] monitor 0x2012 <- 16
+[telemetry] tracking 12 signals: ['statusword', 'mode_display', 'position', 'velocity', 'torque', 'current', 'error_code', 'rated_current', 'rated_torque', 'max_motor_speed', 'dc_bus_voltage', 'drive_temp']
+[telemetry] stopped
+[ethercat] adapter released (waited 314 ms)
+[D2_IDLE_OFF_NEW_R02] CSV: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-new-series-2026-11-20/A/D2/exports/telemetry_D2_IDLE_OFF_NEW_R02_20261120_154831_768091.csv (599 строк)
+[D2_IDLE_OFF_NEW_R02] статус=ok, журнал=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-new-series-2026-11-20/A/D2/experiments.csv
+SERIALIZED I/O PILOT COMPLETE: waiting for review
+ALL SERIES COMPLETE

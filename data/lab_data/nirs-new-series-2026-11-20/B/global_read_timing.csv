@@ -1,0 +1,3 @@
+profile,blocks,cycles,median_read_ms,p95_read_ms
+full,18,10782,20.785047,25.18564575
+statusword_velocity,18,10791,3.363622,4.420536500000001

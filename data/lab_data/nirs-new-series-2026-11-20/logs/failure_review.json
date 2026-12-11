@@ -1,0 +1,15 @@
+{
+  "initial_setup_failure": "WkcError before samples at 15:36; explicit PREOP wait subsequently added",
+  "cycle_failure": [
+    {
+      "ts": "1795178505.7594662",
+      "local_time": "2026-11-20T15:41:45.759466",
+      "details": "[{\"object\": \"0x200a\", \"channel\": \"drive_temp\", \"error\": \"WkcError()\"}]"
+    }
+  ],
+  "main_app_observed_start": "2026-11-20T15:41:42+03:00",
+  "concurrent_clients_possible": true,
+  "cause_confirmed": false,
+  "remedies": "explicit PREOP wait; serialized SDO/PDO; main application closed; initial occupied-adapter check and collection lock",
+  "current_run": "no further read errors observed so far"
+}

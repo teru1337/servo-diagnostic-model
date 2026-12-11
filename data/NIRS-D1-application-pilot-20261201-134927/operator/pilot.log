@@ -1,0 +1,45 @@
+[d1-725-plus] подключение eth0, режим pv
+Slaves found: 1
+[0] name=ASDA-B3-E CoE Drive, man=0x1dd, id=0x6080
+[ethercat] slave 0: MoO set to 3
+EtherCAT OP reached, PDO pump started.
+[telemetry] started, db=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-d1-application-pilot-20261201-134927/attempts/d1-725-plus-20261201T104933_927566Z/raw/d1-725-plus_20261201_134933_959316.sqlite3, period=0.1s
+[telemetry] tracking 2 signals: ['statusword', 'velocity']
+[telemetry] stopped
+[ethercat] adapter released (waited 322 ms)
+[d1-725-plus] CSV: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-d1-application-pilot-20261201-134927/attempts/d1-725-plus-20261201T104933_927566Z/exports/telemetry_d1-725-plus_20261201_134933_959316.csv (600 строк)
+[d1-725-plus] статус=ok, журнал=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-d1-application-pilot-20261201-134927/attempts/d1-725-plus-20261201T104933_927566Z/experiments.csv
+[d1-775-minus] подключение eth0, режим pv
+Slaves found: 1
+[0] name=ASDA-B3-E CoE Drive, man=0x1dd, id=0x6080
+[ethercat] slave 0: MoO set to 3
+EtherCAT OP reached, PDO pump started.
+[telemetry] started, db=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-d1-application-pilot-20261201-134927/attempts/d1-775-minus-20261201T105035_914524Z/raw/d1-775-minus_20261201_135035_931889.sqlite3, period=0.1s
+[telemetry] tracking 2 signals: ['statusword', 'velocity']
+[telemetry] stopped
+[ethercat] adapter released (waited 316 ms)
+[d1-775-minus] CSV: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-d1-application-pilot-20261201-134927/attempts/d1-775-minus-20261201T105035_914524Z/exports/telemetry_d1-775-minus_20261201_135035_931889.csv (600 строк)
+[d1-775-minus] статус=ok, журнал=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-d1-application-pilot-20261201-134927/attempts/d1-775-minus-20261201T105035_914524Z/experiments.csv
+[d1-775-plus] подключение eth0, режим pv
+Slaves found: 1
+[0] name=ASDA-B3-E CoE Drive, man=0x1dd, id=0x6080
+[ethercat] slave 0: MoO set to 3
+EtherCAT OP reached, PDO pump started.
+[telemetry] started, db=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-d1-application-pilot-20261201-134927/attempts/d1-775-plus-20261201T105137_746182Z/raw/d1-775-plus_20261201_135137_763819.sqlite3, period=0.1s
+[telemetry] tracking 2 signals: ['statusword', 'velocity']
+[telemetry] stopped
+[ethercat] adapter released (waited 325 ms)
+[d1-775-plus] CSV: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-d1-application-pilot-20261201-134927/attempts/d1-775-plus-20261201T105137_746182Z/exports/telemetry_d1-775-plus_20261201_135137_763819.csv (600 строк)
+[d1-775-plus] статус=ok, журнал=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-d1-application-pilot-20261201-134927/attempts/d1-775-plus-20261201T105137_746182Z/experiments.csv
+[d1-725-minus] подключение eth0, режим pv
+Slaves found: 1
+[0] name=ASDA-B3-E CoE Drive, man=0x1dd, id=0x6080
+[ethercat] slave 0: MoO set to 3
+EtherCAT OP reached, PDO pump started.
+[telemetry] started, db=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-d1-application-pilot-20261201-134927/attempts/d1-725-minus-20261201T105239_652424Z/raw/d1-725-minus_20261201_135239_671893.sqlite3, period=0.1s
+[telemetry] tracking 2 signals: ['statusword', 'velocity']
+[telemetry] stopped
+[ethercat] adapter released (waited 325 ms)
+[d1-725-minus] CSV: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-d1-application-pilot-20261201-134927/attempts/d1-725-minus-20261201T105239_652424Z/exports/telemetry_d1-725-minus_20261201_135239_671893.csv (600 строк)
+[d1-725-minus] статус=ok, журнал=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-d1-application-pilot-20261201-134927/attempts/d1-725-minus-20261201T105239_652424Z/experiments.csv
+Отчёт живого пилота: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-d1-application-pilot-20261201-134927/integration-verdict.json

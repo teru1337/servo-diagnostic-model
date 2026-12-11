@@ -1,0 +1,26 @@
+[
+  {
+    "interface": "eth0",
+    "stage": "complete",
+    "count": 1,
+    "state": 2,
+    "P3_018": 8192,
+    "error_code": 0
+  },
+  {
+    "interface": "eth1",
+    "stage": "complete",
+    "count": 1,
+    "state": 2,
+    "P3_018": 8192,
+    "error_code": 0
+  },
+  {
+    "interface": "eth3",
+    "stage": "complete",
+    "count": 1,
+    "state": 2,
+    "P3_018": 8192,
+    "error_code": 0
+  }
+]

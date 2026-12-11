@@ -1,0 +1,57 @@
+{
+  "mode": "synthetic",
+  "cases": {
+    "regular_100_100": {
+      "usable": true,
+      "early_directions": [
+        -1
+      ],
+      "early_unchanged": true,
+      "baseline_window": "REV",
+      "candidate_window": "REV",
+      "wait_ms": 250.0
+    },
+    "boundary_125_125": {
+      "usable": true,
+      "early_directions": [
+        -1
+      ],
+      "early_unchanged": true,
+      "baseline_window": "REV",
+      "candidate_window": "REV",
+      "wait_ms": 250.0
+    },
+    "late_140_140": {
+      "usable": true,
+      "early_directions": [
+        -1
+      ],
+      "early_unchanged": true,
+      "baseline_window": "REV",
+      "candidate_window": "CW",
+      "wait_ms": 250.0
+    },
+    "late_other_direction": {
+      "usable": true,
+      "early_directions": [
+        1
+      ],
+      "early_unchanged": true,
+      "baseline_window": "REV",
+      "candidate_window": "CW",
+      "wait_ms": 250.0
+    },
+    "detector_gap_170_100": {
+      "usable": true,
+      "early_directions": [],
+      "early_unchanged": true,
+      "baseline_window": "CW",
+      "candidate_window": "CW",
+      "wait_ms": 250.0
+    },
+    "missing_slot": {
+      "usable": false,
+      "reason": "missing_slot"
+    }
+  }
+}

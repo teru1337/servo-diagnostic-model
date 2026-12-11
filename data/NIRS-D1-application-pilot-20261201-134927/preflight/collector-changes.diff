@@ -1,0 +1,548 @@
+--- before/tools/collect_nirs_sessions.py
++++ after/tools/collect_nirs_sessions.py
+@@ -135,7 +135,9 @@
+     return cases
+ 
+ 
+-def _check_health(controller, logger=None) -> None:
++def _check_health(controller, logger=None, checkpoint=None) -> None:
++    if checkpoint is not None:
++        checkpoint()
+     if logger is not None and logger.error is not None:
+         raise RuntimeError(f"Ошибка логгера: {logger.error}")
+     pump = controller._pump
+@@ -145,12 +147,13 @@
+         raise RuntimeError("Привод сообщил Fault в statusword")
+ 
+ 
+-def _wait(seconds: float, controller, logger=None) -> None:
++def _wait(seconds: float, controller, logger=None, checkpoint=None) -> None:
+     deadline = time.monotonic() + seconds
+     while time.monotonic() < deadline:
+-        _check_health(controller, logger)
+-        time.sleep(min(0.1, max(0, deadline - time.monotonic())))
+-    _check_health(controller, logger)
++        _check_health(controller, logger, checkpoint)
++        interval = 0.005 if checkpoint is not None else 0.1
++        time.sleep(min(interval, max(0, deadline - time.monotonic())))
++    _check_health(controller, logger, checkpoint)
+ 
+ 
+ def _wait_for_speed(controller, rpm: int, timeout: float) -> None:
+@@ -176,13 +179,14 @@
+         writer.writerows(events)
+ 
+ 
+-def _wait_for_logger_signal(event, seconds, controller, logger):
++def _wait_for_logger_signal(event, seconds, controller, logger, checkpoint=None):
+     deadline = time.monotonic() + seconds
+-    while not event.wait(timeout=0.05):
+-        _check_health(controller, logger)
++    interval = 0.005 if checkpoint is not None else 0.05
++    while not event.wait(timeout=interval):
++        _check_health(controller, logger, checkpoint)
+         if time.monotonic() > deadline:
+             raise RuntimeError("Истёк срок ожидания готовности логгера")
+-    _check_health(controller, logger)
++    _check_health(controller, logger, checkpoint)
+ 
+ 
+ class PhaseCommands:
+@@ -199,11 +203,11 @@
+             self.anchor_times[slot] = ready_ns
+             self.anchors[slot].set()
+ 
+-    def reversal_due(self, index, controller, logger):
++    def reversal_due(self, index, controller, logger, checkpoint=None):
+         slot = tuple(self.anchors)[index - 1]
+         deadline = logger.schedule_start_ns + slot * logger.period_ns
+         _wait_for_logger_signal(self.anchors[slot], max(0, (deadline - time.perf_counter_ns()) / 1e9),
+-                                controller, logger)
++                                controller, logger, checkpoint)
+         return self.anchor_times[slot] + self.target_phase_ns
+ 
+     def command(self, due, issue, done, target):
+@@ -230,7 +234,8 @@
+ def run_case(case: Case, *, output_dir: Path, operator: str,
+              max_rpm: int | None, max_acceleration: int | None,
+              allow_motion: bool, period_ms: int = 100, profile: str = "full",
+-             scheduled_logger=None, on_velocity_command=None, phase_capture=None) -> tuple[int, str]:
++             scheduled_logger=None, on_velocity_command=None, phase_capture=None,
++             checkpoint=None) -> tuple[int, str]:
+     """Выполнить одну сессию. Возвращает (код, идентификатор сессии)."""
+     if period_ms < 50 or period_ms > 2000:
+         raise ValueError("period_ms должен быть в диапазоне 50..2000")
+@@ -292,6 +297,8 @@
+         return stamped
+ 
+     try:
++        if checkpoint is not None:
++            checkpoint()
+         print(f"[{case.case_id}] подключение {case.interface}, режим {mode}")
+         ctrl = ethercat_driver.setup_ethercat_controller(case.interface, mode=mode, expected_identity=(477, 24704))
+         ctrl.velocity_scale = 10
+@@ -332,7 +339,7 @@
+         logger.start()
+         record_started = time.time()
+         if scheduled_logger is not None:
+-            _wait_for_logger_signal(logger.ready, 5, ctrl, logger)
++            _wait_for_logger_signal(logger.ready, 5, ctrl, logger, checkpoint)
+             if case.scenario == "REV_300":
+                 if abs(logger.schedule_start_ns - first_command_ns) > 5_000_000_000:
+                     raise RuntimeError("Запись началась слишком поздно после первой команды")
+@@ -341,11 +348,11 @@
+                         command_ns = first_command_ns + round(index * case.half_period_s * 1e9)
+                     else:
+                         command_ns = phase_capture.reversal_due(index, ctrl, logger)
+-                    _wait(max(0, (command_ns - time.perf_counter_ns()) / 1e9), ctrl, logger)
++                    _wait(max(0, (command_ns - time.perf_counter_ns()) / 1e9), ctrl, logger, checkpoint)
+                     if logger.finished.is_set() or time.perf_counter_ns() + 3_100_000_000 > logger.schedule_end_ns:
+                         raise RuntimeError("До конца записи осталось менее трёх секунд")
+                     issue_velocity(case.target_rpm * (-1 if index % 2 else 1), command_ns)
+-            _wait_for_logger_signal(logger.finished, case.duration_s + 5, ctrl, logger)
++            _wait_for_logger_signal(logger.finished, case.duration_s + 5, ctrl, logger, checkpoint)
+         elif case.scenario == "REV_300":
+             deadline = time.monotonic() + case.duration_s
+             target = -case.target_rpm
+--- before/tools/run_nirs_d1_publications.py
++++ after/tools/run_nirs_d1_publications.py
+@@ -11,8 +11,10 @@
+ from importlib.metadata import version
+ from math import isfinite
+ from pathlib import Path
+-from queue import SimpleQueue
++from queue import Empty, SimpleQueue
+ from shutil import copyfile
++from tempfile import NamedTemporaryFile
++from time import perf_counter_ns
+ 
+ from core.nirs_stand_sampling import SlottedTelemetryLogger
+ from core.telemetry import SIGNALS
+@@ -33,13 +35,64 @@
+         self.publication.drain_tail(self._stop)
+ 
+ 
++
++class ApplicationDelivery:
++    """Drain the collector queue directly on the telemetry UI thread."""
++
++    def __init__(self, application, tab, consumer_type):
++        self.application, self.tab, self.consumer_type = application, tab, consumer_type
++        self.queue = SimpleQueue()
++        self.received = []
++        self.consumer = None
++
++    def begin(self, session_id):
++        self.consumer = self.consumer_type(session_id, self.tab.apply_window)
++        self.tab.reset_window()
++
++    def drain(self):
++        while True:
++            try:
++                kind, payload = self.queue.get_nowait()
++            except Empty:
++                break
++            self.received.append(dict(kind=kind, **payload))
++            if kind != "window":
++                continue
++            error_count = len(self.consumer.errors)
++            try:
++                self.consumer.consume(payload)
++            except Exception as exc:
++                if len(self.consumer.errors) == error_count:
++                    self.consumer.errors.append(dict(
++                        session_id=self.consumer.session_id, start_slot=payload.get("start_slot"),
++                        time_ns=perf_counter_ns(), code="consumer_failed", detail=repr(exc),
++                    ))
++                self.consumer.errors[-1].update(
++                    payload_session_id=payload.get("session_id"), payload_start_slot=payload.get("start_slot"),
++                )
++
++    def checkpoint(self):
++        self.drain()
++        self.application.processEvents()
++        if self.tab.stop_requested:
++            raise KeyboardInterrupt
++
++    def finish(self, session_id, failure):
++        if self.consumer is None:
++            self.begin(session_id)
++        self.drain()
++        if failure is not None:
++            self.consumer.record_acquisition_error(failure)
++        self.consumer.finish(30)
++        return self.consumer.ready, self.consumer.errors
++
+ class PilotCapture(PhaseCommands):
+-    def __init__(self, args, folder, phase_ms, rpm, bundle, adapter, sources):
++    def __init__(self, args, folder, phase_ms, rpm, bundle, adapter, sources, delivery):
+         super().__init__(adapter.ANCHORS, phase_ms)
+         self.args, self.folder, self.bundle = args, folder, bundle
+         self.adapter, self.sources = adapter, sources
+         self.phase_ms, self.rpm = phase_ms, rpm
+-        self.sink = SimpleQueue()
++        self.delivery = delivery
+         self.publication = None
+ 
+     def check_pdo(self, controller):
+@@ -62,6 +115,8 @@
+             planned_cycles=self.adapter.CYCLES, native_clock="perf_counter_ns", velocity_divisor=10,
+             sdo_channels=self.adapter.V_CHANNELS, sdo_objects=["6041:00", "606c:00"],
+             publication_sink="queue.SimpleQueue.put in the SDO sampling thread",
++            consumer="ui/tabs/telemetry_tab.py::TelemetryTab.apply_window",
++            consumer_ready_point="after QLabel.setText and the telemetry tab state update on the Qt main thread",
+             tail_wait_ns=self.adapter.WAIT_NS, final_budget_ms=self.args.max_close_to_final_ms,
+             ramp_rpm_per_s=300, ramp_readback_ms=ramps, pdo_sleep_ms=controller._pump.period * 1000,
+             expected_wkc=controller.master.expected_wkc, collector_revision=self.sources["revision"],
+@@ -83,30 +138,30 @@
+                         collector_revision=setup["collector_revision"], drive="D1", profile="V",
+                         phase_ms=self.phase_ms, start_rpm=self.rpm, period_ns=self.adapter.PERIOD_NS,
+                         planned_cycles=self.adapter.CYCLES)
++        self.delivery.begin(session_id)
+         self.publication = self.adapter.PublicationCapture(self.bundle, metadata, self.publish)
+ 
+     def publish(self, kind, data):
+-        self.sink.put((kind, data))
++        self.delivery.queue.put((kind, data))
+ 
+     def observe(self, slot, sample, start, ready, attempts, succeeded, errors, retries):
+         self.publication.observe(slot, sample, start, ready, attempts, succeeded, errors, retries)
+         self.observe_anchor(slot, ready)
+ 
++    def reversal_due(self, index, controller, logger):
++        return super().reversal_due(index, controller, logger, self.delivery.checkpoint)
++
+     def save_trace(self):
+         if self.publication is None:
+             return None
+         trace = self.publication.finish(self.commands)
+         write_json(self.folder / "publication.json", trace)
+-        received = []
+-        while not self.sink.empty():
+-            kind, data = self.sink.get_nowait()
+-            received.append(dict(kind=kind, **data))
+-        write_json(self.folder / "queue-received.json", received)
+         return trace
+ 
+ 
+ def snapshot(root):
+-    files = (*SOURCE_FILES, "tools/run_nirs_d1_phase.py", "tools/run_nirs_d1_publications.py")
++    files = (*SOURCE_FILES, "tools/run_nirs_d1_phase.py", "tools/run_nirs_d1_publications.py",
++             "ui/tabs/telemetry_tab.py", "launch_application_pilot.sh")
+     hashes = {name: digest(PROJECT / name) for name in files}
+     revision = sha256(json.dumps(hashes, sort_keys=True).encode()).hexdigest()
+     for name in files:
+@@ -119,11 +174,11 @@
+     return dict(revision=revision, files=hashes)
+ 
+ 
+-def record(args, adapter, report, bundle, signals, sources, phase, rpm, name):
++def record(args, adapter, report, bundle, signals, sources, phase, rpm, name, delivery):
+     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S_%fZ")
+     folder = args.output / "attempts" / f"{name}-{stamp}"
+     folder.mkdir(parents=True)
+-    capture = PilotCapture(args, folder, phase, rpm, bundle, adapter, sources)
++    capture = PilotCapture(args, folder, phase, rpm, bundle, adapter, sources, delivery)
+     write_json(folder / "attempt.json", dict(phase_ms=phase, start_rpm=rpm, port=D1_PORT, profile="V"))
+     case = Trial(name, "pilot", "B1", "D1", D1_PORT, "REV_300", "pilot", "V",
+                  adapter.CYCLES, rpm, "", 1).case(args.load)
+@@ -132,22 +187,47 @@
+         return PublicationLogger(*positional, planned_cycles=adapter.CYCLES, signals=signals,
+                                  on_cycle=capture.observe, publication=capture.publication, **kwargs)
+ 
++    failure = None
++    session_id = folder.name
+     try:
+         try:
+             access_check((D1_PORT,))
+-            status, _ = run_case(case, output_dir=folder, operator=args.operator, max_rpm=300,
++            status, session_id = run_case(case, output_dir=folder, operator=args.operator, max_rpm=300,
+                                  max_acceleration=300, allow_motion=args.allow_motion,
+-                                 period_ms=100, profile="V", scheduled_logger=logger, phase_capture=capture)
++                                 period_ms=100, profile="V", scheduled_logger=logger, phase_capture=capture,
++                                 checkpoint=delivery.checkpoint)
+         finally:
+             trace = capture.save_trace()
+         if status:
+             raise RuntimeError(f"Collector stopped with code {status}; see {folder / 'experiments.csv'}")
+         result = report.check_session(bundle, trace)
+         write_json(folder / "validation.json", result)
+-        copyfile(folder / "publication.json", args.output / f"{name}.json")
+     except (Exception, KeyboardInterrupt) as exc:
+-        write_json(folder / "excluded.json", {"reason": repr(exc), "commands": capture.commands})
++        failure = repr(exc)
++        write_json(folder / "excluded.json", {"reason": failure, "commands": capture.commands})
+         raise
++    finally:
++        ready, errors = delivery.finish(session_id, failure)
++        write_json(folder / "consumer-ready.json", ready)
++        write_json(folder / "consumer-errors.json", errors)
++        write_json(folder / "queue-received.json", delivery.received)
++        if failure is None:
++            copyfile(folder / "publication.json", args.output / f"{name}.json")
++        update_consumer_logs(args.output)
++
++
++def update_consumer_logs(output):
++    accepted = {json.loads(p.read_bytes())["metadata"]["session_id"] for p in output.glob("d1-*.json")}
++    for name in ("consumer-ready.json", "consumer-errors.json"):
++        records = [row for p in sorted(output.glob(f"attempts/*/{name}"))
++                   for row in json.loads(p.read_bytes())
++                   if name == "consumer-errors.json" or row["session_id"] in accepted]
++        with NamedTemporaryFile(mode="w", encoding="utf-8", dir=output, delete=False) as stream:
++            json.dump(records, stream, ensure_ascii=False, indent=2)
++            stream.write("\n")
++        temporary = Path(stream.name)
++        temporary.chmod(0o644)
++        temporary.replace(output / name)
+ 
+ 
+ def main():
+@@ -166,7 +246,11 @@
+     import capture_publications as adapter
+     import report_publications as report
+     import numpy
++    from application_consumer import ApplicationWindowConsumer
+     from frozen_model import FrozenModels
++    from PyQt6.QtWidgets import QApplication
++    from ui.tabs.telemetry_tab import TelemetryTab
++    from verify_integration import verify
+     from timing import select_signals
+ 
+     try:
+@@ -175,6 +259,13 @@
+         budget = args.max_close_to_final_ms
+         if budget is not None and (not isfinite(budget) or budget <= 0):
+             raise ValueError("The optional final publication budget must be positive and finite")
++        if (adapter.SCHEMA, adapter.WAIT_NS, budget) != ("nirs-d1-publication-250-integration-v1", 250_000_000, 300):
++            raise ValueError("This pilot requires the integration kit, 250 ms wait and 300 ms budget")
++        application = QApplication([])
++        tab = TelemetryTab(None, publication_pilot=True)
++        tab.setWindowTitle("НИРС D1 · итоговая метка в приложении")
++        tab.show()
++        application.processEvents()
+         bundle = FrozenModels()
+         signals = select_signals(bundle, "V", SIGNALS)
+         for sig in (signal.SIGHUP, signal.SIGTERM):
+@@ -189,14 +280,18 @@
+                 name = f"d1-{phase}-{'plus' if rpm > 0 else 'minus'}"
+                 path = args.output / f"{name}.json"
+                 if not path.exists():
+-                    record(args, adapter, report, bundle, signals, sources, phase, rpm, name)
++                    record(args, adapter, report, bundle, signals, sources, phase, rpm, name,
++                           ApplicationDelivery(application, tab, ApplicationWindowConsumer))
+                 paths.append(path)
+             summary = report.summarize(bundle, [json.loads(p.read_bytes()) for p in paths],
+                                        final_budget_ms=args.max_close_to_final_ms)
+             summary["inputs_sha256"] = {p.name: digest(p) for p in paths}
+             write_json(args.output / "pilot-summary.json", summary)
+-            print(f"Отчёт живого пилота: {args.output / 'pilot-summary.json'}")
+-            return 0 if summary["event_and_window_checks_pass"] else 2
++            update_consumer_logs(args.output)
++            result = verify(args.output)
++            write_json(args.output / "integration-verdict.json", result)
++            print(f"Отчёт живого пилота: {args.output / 'integration-verdict.json'}")
++            return 0 if result["passed"] else 2
+     except KeyboardInterrupt:
+         return 130
+     except (ValueError, RuntimeError, OSError) as exc:
+--- before/ui/tabs/telemetry_tab.py
++++ after/ui/tabs/telemetry_tab.py
+@@ -33,17 +33,45 @@
+     Логгер создаётся/останавливается кнопками. UI обновляется по таймеру.
+     """
+ 
+-    def __init__(self, controller):
++    def __init__(self, controller, *, publication_pilot=False):
+         super().__init__()
+         self.mode_controller = controller
+         self.logger = None
+ 
+         self._build_ui()
++        self.stop_requested = False
++        if publication_pilot:
++            for control in (self.start_btn, self.stop_btn, self.period_spin,
++                            self.refresh_btn, self.export_btn, self.clear_btn):
++                control.setEnabled(False)
++            self.status_lbl.setText("Пилот D1, профиль V")
++            self.window_result = QLabel()
++            self.layout().insertWidget(1, self.window_result)
++            self.reset_window()
+ 
+         # Таймер для обновления виджетов
+         self._refresh_timer = QTimer(self)
+         self._refresh_timer.timeout.connect(self._refresh)
+-        self._refresh_timer.start(500)   # 2 Гц — достаточно для чтения из БД
++        if not publication_pilot:
++            self._refresh_timer.start(500)  # 2 Гц — достаточно для чтения из БД
++
++    def reset_window(self):
++        self.applied_window = None
++        self.window_result.setText("Итоговая метка окна: ожидается")
++
++    def apply_window(self, payload):
++        """Apply the latest final label synchronously in the telemetry UI."""
++        self.window_result.setText(
++            f"Итоговая метка окна: {payload['prediction']} · слот {payload['start_slot']}"
++        )
++        self.applied_window = payload
++
++    def closeEvent(self, event):
++        if hasattr(self, "window_result"):
++            self.stop_requested = True
++            event.ignore()
++        else:
++            super().closeEvent(event)
+ 
+     # ==== UI ====
+     def _build_ui(self):
+--- before/tests/test_nirs_application_delivery.py
++++ after/tests/test_nirs_application_delivery.py
+@@ -0,0 +1,76 @@
++"""Integration checks with the real telemetry widget and no EtherCAT connection."""
++
++from pathlib import Path
++import sys
++import threading
++from time import perf_counter_ns
++
++from PyQt6.QtWidgets import QApplication
++import pytest
++
++from tools.run_nirs_d1_publications import ApplicationDelivery
++from ui.tabs.telemetry_tab import TelemetryTab
++
++
++@pytest.fixture
++def delivery(monkeypatch):
++    kit = Path(__file__).resolve().parents[2] / "NIRS-D1-250ms-integration-v1"
++    monkeypatch.syspath_prepend(str(kit / "nirs-window-link" / "pilot"))
++    from application_consumer import ApplicationWindowConsumer
++
++    app = QApplication.instance() or QApplication([])
++    tab = TelemetryTab(None, publication_pilot=True)
++    sink = ApplicationDelivery(app, tab, ApplicationWindowConsumer)
++    sink.begin("offline")
++    return sink
++
++
++def message(slot=1, session="offline", delay_ns=251_000_000):
++    now = perf_counter_ns()
++    return dict(session_id=session, start_slot=slot, prediction="REV",
++                window_close_ns=now-delay_ns, window_due_ns=now-delay_ns+250_000_000)
++
++
++def test_same_queue_applies_window_to_telemetry_tab(delivery, monkeypatch):
++    import application_consumer
++
++    window = message()
++    applied_at = window["window_due_ns"] + 1
++    calls = iter((False, True))
++
++    def clock():
++        if next(calls):
++            assert delivery.tab.applied_window == window
++            assert "REV · слот 1" in delivery.tab.window_result.text()
++        return applied_at
++
++    monkeypatch.setattr(application_consumer, "perf_counter_ns", clock)
++    early = {"direction": 1, "session_id": "offline"}
++
++    def publish():
++        delivery.queue.put(("early", early))
++        delivery.queue.put(("window", window))
++
++    producer = threading.Thread(target=publish)
++    producer.start()
++    producer.join()
++    assert delivery.tab.applied_window is None
++    delivery.checkpoint()
++    assert [row["kind"] for row in delivery.received] == ["early", "window"]
++    assert delivery.consumer.ready == [{**window, "consumer_ready_ns": applied_at}]
++
++
++def test_wrong_session_and_acquisition_failure_keep_identifiers(delivery):
++    delivery.queue.put(("window", message(session="wrong")))
++    delivery.checkpoint()
++    ready, errors = delivery.finish("offline", "missing sample 23")
++    assert not ready and delivery.tab.applied_window is None
++    assert errors[0]["payload_session_id"] == "wrong"
++    assert errors[0]["payload_start_slot"] == 1
++    assert [row["code"] for row in errors] == ["invalid_payload", "acquisition_error", "incomplete_windows"]
++
++
++def test_window_close_requests_collector_stop(delivery):
++    delivery.tab.close()
++    with pytest.raises(KeyboardInterrupt):
++        delivery.checkpoint()
+--- before/launch_application_pilot.sh
++++ after/launch_application_pilot.sh
+@@ -0,0 +1,68 @@
++#!/bin/bash
++set -u
++base='/home/test/Desktop/servo-combined'
++pilot=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
++study=$(dirname -- "$pilot")
++kit="$study/NIRS-D1-250ms-integration-v1"
++python="$base/.venv/bin/python"
++export PYTHONPATH="$base/lab_data/nirs-stand-confirmation-2026-11-23/numpy-2.3.5"
++finish() {
++    printf '\nКод завершения: %s. Enter закрывает терминал.\n' "$1"
++    read -r
++    exit "$1"
++}
++cd "$pilot" || exit 1
++printf 'Пилот D1. Четыре сессии, реверсы ±300 об/мин, ожидание метки 250 мс.\n'
++printf 'Сверьте кабель D1 с eth0 и готовность механики. Затем пройдёт инвентаризация всех трёх портов.\n'
++printf 'В отдельном окне телеметрии будет появляться итоговая метка. Ctrl+C или закрытие окна запрашивает штатный останов.\n\n'
++read -r -p 'Введите СТАРТ для запуска оператором или нажмите Enter для выхода: ' ready
++if [[ "$ready" != СТАРТ ]]; then exit 130; fi
++stamp=$(date +%Y%m%d-%H%M%S)
++state=$(mktemp -d)
++output="$base/lab_data/nirs-d1-application-pilot-$stamp"
++sudo -- "$python" -B -m tools.run_nirs_stand probe 2>&1 | tee "$state/inventory.log"
++status=${PIPESTATUS[0]}
++if ((status != 0)); then finish "$status"; fi
++sudo -- /usr/bin/env "DISPLAY=${DISPLAY:?}" "XAUTHORITY=${XAUTHORITY:-$HOME/.Xauthority}" QT_QPA_PLATFORM=xcb \
++    "$python" -u -B -m tools.run_nirs_d1_publications \
++    --kit "$kit" --output "$output" --max-close-to-final-ms 300 --allow-motion 2>&1 | tee "$state/pilot.log"
++status=${PIPESTATUS[0]}
++if [[ -f "$output/integration-verdict.json" ]]; then
++    "$python" -B "$kit/nirs-window-link/pilot/verify_integration.py" "$output" > "$state/verification.json"
++    verify_status=$?
++    if ((verify_status != 0 && status == 0)); then status=$verify_status; fi
++fi
++if [[ -d "$output" ]]; then
++    "$python" -B - "$output" "$state" "$pilot/preflight" "$study/NIRS-D1-application-pilot-$stamp.zip" <<'PY'
++from hashlib import sha256
++from pathlib import Path
++import sys
++from tempfile import TemporaryDirectory
++from zipfile import ZIP_DEFLATED, ZipFile
++
++data, state, preflight, destination = map(Path, sys.argv[1:])
++files = {p.relative_to(data).as_posix():p for p in data.rglob("*") if p.is_file()}
++for directory, prefix in ((state, "operator"), (preflight, "preflight")):
++    files.update({f"{prefix}/{p.name}":p for p in directory.iterdir() if p.is_file()})
++inventory = Path((state / "inventory.log").read_text().splitlines()[-1])
++if inventory.is_file():
++    files["operator/inventory.json"] = inventory
++with TemporaryDirectory(dir=destination.parent) as temp:
++    archive = Path(temp)/destination.name
++    with ZipFile(archive, "x", ZIP_DEFLATED) as z:
++        sums = []
++        for name, path in sorted(files.items()):
++            contents = path.read_bytes()
++            z.writestr(name, contents)
++            sums.append(f"{sha256(contents).hexdigest()}  {name}\n")
++        z.writestr("SHA256SUMS", "".join(sums))
++    with ZipFile(archive) as z:
++        if z.testzip() is not None:
++            raise RuntimeError("Archive verification failed")
++    archive.replace(destination)
++print(destination)
++PY
++    archive_status=$?
++    if ((archive_status != 0 && status == 0)); then status=$archive_status; fi
++fi
++finish "$status"

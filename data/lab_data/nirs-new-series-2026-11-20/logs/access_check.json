@@ -1,0 +1,11 @@
+{
+  "user_update": "Все привода работают и подключены. Используй те стенды, что мы уже использовали в работе.",
+  "ip_link": "lo               UNKNOWN        00:00:00:00:00:00 <LOOPBACK,UP,LOWER_UP> \neth0             UP             00:60:e0:ad:12:99 <BROADCAST,MULTICAST,UP,LOWER_UP> \neth1             UP             00:60:e0:ad:12:9a <BROADCAST,MULTICAST,UP,LOWER_UP> \neth2             UP             58:11:22:ac:a4:31 <BROADCAST,MULTICAST,UP,LOWER_UP> \neth3             UP             00:60:e0:ad:12:98 <BROADCAST,MULTICAST,UP,LOWER_UP> \nneko-tun         UNKNOWN        <POINTOPOINT,MULTICAST,NOARP,UP,LOWER_UP> \n",
+  "access_check": {
+    "eth0": "ConnectionError: could not open interface",
+    "eth1": "ConnectionError: could not open interface",
+    "eth3": "ConnectionError: could not open interface",
+    "sudo": "a password is required"
+  },
+  "acquisition_started": false
+}

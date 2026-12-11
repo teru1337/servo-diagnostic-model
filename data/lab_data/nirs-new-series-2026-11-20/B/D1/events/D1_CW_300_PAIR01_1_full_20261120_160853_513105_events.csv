@@ -1,0 +1,6 @@
+ts,event,target_rpm
+1795180133.696978,velocity_command,300
+1795180146.3872528,recording_start,300
+1795180206.3531234,recording_end,300
+1795180207.384927,velocity_stop,0
+1795180207.3950028,servo_off,0

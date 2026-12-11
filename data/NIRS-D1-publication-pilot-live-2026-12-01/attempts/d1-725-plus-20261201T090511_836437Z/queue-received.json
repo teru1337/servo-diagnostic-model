@@ -1,0 +1,282 @@
+[
+  {
+    "kind": "window",
+    "start_slot": 1,
+    "prediction": "CW",
+    "window_close_ns": 680507274500,
+    "window_due_ns": 680807274500,
+    "session_id": "d1-725-plus_20261201_120511_872919"
+  },
+  {
+    "kind": "window",
+    "start_slot": 21,
+    "prediction": "CW",
+    "window_close_ns": 682507301375,
+    "window_due_ns": 682807301375,
+    "session_id": "d1-725-plus_20261201_120511_872919"
+  },
+  {
+    "kind": "window",
+    "start_slot": 41,
+    "prediction": "CW",
+    "window_close_ns": 684507258209,
+    "window_due_ns": 684807258209,
+    "session_id": "d1-725-plus_20261201_120511_872919"
+  },
+  {
+    "kind": "window",
+    "start_slot": 61,
+    "prediction": "CW",
+    "window_close_ns": 686506986377,
+    "window_due_ns": 686806986377,
+    "session_id": "d1-725-plus_20261201_120511_872919"
+  },
+  {
+    "kind": "window",
+    "start_slot": 81,
+    "prediction": "CW",
+    "window_close_ns": 688507450017,
+    "window_due_ns": 688807450017,
+    "session_id": "d1-725-plus_20261201_120511_872919"
+  },
+  {
+    "kind": "early",
+    "confirm_slot": 121,
+    "first_slot": 119,
+    "direction": -1,
+    "sample_ready_ns": 690607973896,
+    "session_id": "d1-725-plus_20261201_120511_872919"
+  },
+  {
+    "kind": "window",
+    "start_slot": 101,
+    "prediction": "REV",
+    "window_close_ns": 690507343560,
+    "window_due_ns": 690807343560,
+    "session_id": "d1-725-plus_20261201_120511_872919"
+  },
+  {
+    "kind": "window",
+    "start_slot": 121,
+    "prediction": "CCW",
+    "window_close_ns": 692507304881,
+    "window_due_ns": 692807304881,
+    "session_id": "d1-725-plus_20261201_120511_872919"
+  },
+  {
+    "kind": "window",
+    "start_slot": 141,
+    "prediction": "CCW",
+    "window_close_ns": 694507190998,
+    "window_due_ns": 694807190998,
+    "session_id": "d1-725-plus_20261201_120511_872919"
+  },
+  {
+    "kind": "window",
+    "start_slot": 161,
+    "prediction": "CCW",
+    "window_close_ns": 696507171808,
+    "window_due_ns": 696807171808,
+    "session_id": "d1-725-plus_20261201_120511_872919"
+  },
+  {
+    "kind": "window",
+    "start_slot": 181,
+    "prediction": "CCW",
+    "window_close_ns": 698507116454,
+    "window_due_ns": 698807116454,
+    "session_id": "d1-725-plus_20261201_120511_872919"
+  },
+  {
+    "kind": "early",
+    "confirm_slot": 221,
+    "first_slot": 219,
+    "direction": 1,
+    "sample_ready_ns": 700607274675,
+    "session_id": "d1-725-plus_20261201_120511_872919"
+  },
+  {
+    "kind": "window",
+    "start_slot": 201,
+    "prediction": "REV",
+    "window_close_ns": 700507129469,
+    "window_due_ns": 700807129469,
+    "session_id": "d1-725-plus_20261201_120511_872919"
+  },
+  {
+    "kind": "window",
+    "start_slot": 221,
+    "prediction": "CW",
+    "window_close_ns": 702507134350,
+    "window_due_ns": 702807134350,
+    "session_id": "d1-725-plus_20261201_120511_872919"
+  },
+  {
+    "kind": "window",
+    "start_slot": 241,
+    "prediction": "CW",
+    "window_close_ns": 704507304454,
+    "window_due_ns": 704807304454,
+    "session_id": "d1-725-plus_20261201_120511_872919"
+  },
+  {
+    "kind": "window",
+    "start_slot": 261,
+    "prediction": "CW",
+    "window_close_ns": 706508103411,
+    "window_due_ns": 706808103411,
+    "session_id": "d1-725-plus_20261201_120511_872919"
+  },
+  {
+    "kind": "window",
+    "start_slot": 281,
+    "prediction": "CW",
+    "window_close_ns": 708507339774,
+    "window_due_ns": 708807339774,
+    "session_id": "d1-725-plus_20261201_120511_872919"
+  },
+  {
+    "kind": "early",
+    "confirm_slot": 321,
+    "first_slot": 319,
+    "direction": -1,
+    "sample_ready_ns": 710607307160,
+    "session_id": "d1-725-plus_20261201_120511_872919"
+  },
+  {
+    "kind": "window",
+    "start_slot": 301,
+    "prediction": "REV",
+    "window_close_ns": 710507333588,
+    "window_due_ns": 710807333588,
+    "session_id": "d1-725-plus_20261201_120511_872919"
+  },
+  {
+    "kind": "window",
+    "start_slot": 321,
+    "prediction": "CCW",
+    "window_close_ns": 712507152785,
+    "window_due_ns": 712807152785,
+    "session_id": "d1-725-plus_20261201_120511_872919"
+  },
+  {
+    "kind": "window",
+    "start_slot": 341,
+    "prediction": "CCW",
+    "window_close_ns": 714507149842,
+    "window_due_ns": 714807149842,
+    "session_id": "d1-725-plus_20261201_120511_872919"
+  },
+  {
+    "kind": "window",
+    "start_slot": 361,
+    "prediction": "CCW",
+    "window_close_ns": 716507293169,
+    "window_due_ns": 716807293169,
+    "session_id": "d1-725-plus_20261201_120511_872919"
+  },
+  {
+    "kind": "window",
+    "start_slot": 381,
+    "prediction": "CCW",
+    "window_close_ns": 718507193798,
+    "window_due_ns": 718807193798,
+    "session_id": "d1-725-plus_20261201_120511_872919"
+  },
+  {
+    "kind": "early",
+    "confirm_slot": 421,
+    "first_slot": 419,
+    "direction": 1,
+    "sample_ready_ns": 720607298575,
+    "session_id": "d1-725-plus_20261201_120511_872919"
+  },
+  {
+    "kind": "window",
+    "start_slot": 401,
+    "prediction": "REV",
+    "window_close_ns": 720507109263,
+    "window_due_ns": 720807109263,
+    "session_id": "d1-725-plus_20261201_120511_872919"
+  },
+  {
+    "kind": "window",
+    "start_slot": 421,
+    "prediction": "CW",
+    "window_close_ns": 722507089163,
+    "window_due_ns": 722807089163,
+    "session_id": "d1-725-plus_20261201_120511_872919"
+  },
+  {
+    "kind": "window",
+    "start_slot": 441,
+    "prediction": "CW",
+    "window_close_ns": 724507270825,
+    "window_due_ns": 724807270825,
+    "session_id": "d1-725-plus_20261201_120511_872919"
+  },
+  {
+    "kind": "window",
+    "start_slot": 461,
+    "prediction": "CW",
+    "window_close_ns": 726507266585,
+    "window_due_ns": 726807266585,
+    "session_id": "d1-725-plus_20261201_120511_872919"
+  },
+  {
+    "kind": "window",
+    "start_slot": 481,
+    "prediction": "CW",
+    "window_close_ns": 728507414202,
+    "window_due_ns": 728807414202,
+    "session_id": "d1-725-plus_20261201_120511_872919"
+  },
+  {
+    "kind": "early",
+    "confirm_slot": 521,
+    "first_slot": 519,
+    "direction": -1,
+    "sample_ready_ns": 730607159345,
+    "session_id": "d1-725-plus_20261201_120511_872919"
+  },
+  {
+    "kind": "window",
+    "start_slot": 501,
+    "prediction": "REV",
+    "window_close_ns": 730507333166,
+    "window_due_ns": 730807333166,
+    "session_id": "d1-725-plus_20261201_120511_872919"
+  },
+  {
+    "kind": "window",
+    "start_slot": 521,
+    "prediction": "CCW",
+    "window_close_ns": 732507233179,
+    "window_due_ns": 732807233179,
+    "session_id": "d1-725-plus_20261201_120511_872919"
+  },
+  {
+    "kind": "window",
+    "start_slot": 541,
+    "prediction": "CCW",
+    "window_close_ns": 734507221961,
+    "window_due_ns": 734807221961,
+    "session_id": "d1-725-plus_20261201_120511_872919"
+  },
+  {
+    "kind": "window",
+    "start_slot": 561,
+    "prediction": "CCW",
+    "window_close_ns": 736507213393,
+    "window_due_ns": 736807213393,
+    "session_id": "d1-725-plus_20261201_120511_872919"
+  },
+  {
+    "kind": "window",
+    "start_slot": 581,
+    "prediction": "CCW",
+    "window_close_ns": 738507255374,
+    "window_due_ns": 738807255374,
+    "session_id": "d1-725-plus_20261201_120511_872919"
+  }
+]

@@ -1,0 +1,320 @@
+{
+  "raw_sample_rows_all_attempts": 50310,
+  "recorded_cycle_errors_all_attempts": 1,
+  "read_timing": [
+    {
+      "drive": "D1",
+      "scenario": "HOLD_ON",
+      "profile": "full",
+      "blocks": 2,
+      "cycles": 1198,
+      "median_read_ms": 19.8944415,
+      "p95_read_ms": 21.501663599999997
+    },
+    {
+      "drive": "D1",
+      "scenario": "HOLD_ON",
+      "profile": "statusword_velocity",
+      "blocks": 2,
+      "cycles": 1199,
+      "median_read_ms": 3.03346,
+      "p95_read_ms": 3.7011952999999997
+    },
+    {
+      "drive": "D1",
+      "scenario": "CW_300",
+      "profile": "full",
+      "blocks": 2,
+      "cycles": 1198,
+      "median_read_ms": 19.9915775,
+      "p95_read_ms": 21.554628599999997
+    },
+    {
+      "drive": "D1",
+      "scenario": "CW_300",
+      "profile": "statusword_velocity",
+      "blocks": 2,
+      "cycles": 1200,
+      "median_read_ms": 3.060807,
+      "p95_read_ms": 3.7357135
+    },
+    {
+      "drive": "D1",
+      "scenario": "CCW_300",
+      "profile": "full",
+      "blocks": 2,
+      "cycles": 1198,
+      "median_read_ms": 19.9361295,
+      "p95_read_ms": 21.526350049999998
+    },
+    {
+      "drive": "D1",
+      "scenario": "CCW_300",
+      "profile": "statusword_velocity",
+      "blocks": 2,
+      "cycles": 1200,
+      "median_read_ms": 3.04108,
+      "p95_read_ms": 3.7029665
+    },
+    {
+      "drive": "D2",
+      "scenario": "HOLD_ON",
+      "profile": "full",
+      "blocks": 2,
+      "cycles": 1198,
+      "median_read_ms": 20.2539865,
+      "p95_read_ms": 21.815550899999998
+    },
+    {
+      "drive": "D2",
+      "scenario": "HOLD_ON",
+      "profile": "statusword_velocity",
+      "blocks": 2,
+      "cycles": 1199,
+      "median_read_ms": 3.127019,
+      "p95_read_ms": 3.7682260999999997
+    },
+    {
+      "drive": "D2",
+      "scenario": "CW_300",
+      "profile": "full",
+      "blocks": 2,
+      "cycles": 1198,
+      "median_read_ms": 20.233514,
+      "p95_read_ms": 21.918364499999996
+    },
+    {
+      "drive": "D2",
+      "scenario": "CW_300",
+      "profile": "statusword_velocity",
+      "blocks": 2,
+      "cycles": 1200,
+      "median_read_ms": 3.123866,
+      "p95_read_ms": 3.7853912
+    },
+    {
+      "drive": "D2",
+      "scenario": "CCW_300",
+      "profile": "full",
+      "blocks": 2,
+      "cycles": 1198,
+      "median_read_ms": 20.299544,
+      "p95_read_ms": 21.9739731
+    },
+    {
+      "drive": "D2",
+      "scenario": "CCW_300",
+      "profile": "statusword_velocity",
+      "blocks": 2,
+      "cycles": 1198,
+      "median_read_ms": 3.106792,
+      "p95_read_ms": 3.7697928
+    },
+    {
+      "drive": "D3",
+      "scenario": "HOLD_ON",
+      "profile": "full",
+      "blocks": 2,
+      "cycles": 1198,
+      "median_read_ms": 24.1946615,
+      "p95_read_ms": 25.5797267
+    },
+    {
+      "drive": "D3",
+      "scenario": "HOLD_ON",
+      "profile": "statusword_velocity",
+      "blocks": 2,
+      "cycles": 1199,
+      "median_read_ms": 4.017266,
+      "p95_read_ms": 4.638158
+    },
+    {
+      "drive": "D3",
+      "scenario": "CW_300",
+      "profile": "full",
+      "blocks": 2,
+      "cycles": 1198,
+      "median_read_ms": 24.2825385,
+      "p95_read_ms": 25.74394385
+    },
+    {
+      "drive": "D3",
+      "scenario": "CW_300",
+      "profile": "statusword_velocity",
+      "blocks": 2,
+      "cycles": 1198,
+      "median_read_ms": 4.043771,
+      "p95_read_ms": 4.6974921499999995
+    },
+    {
+      "drive": "D3",
+      "scenario": "CCW_300",
+      "profile": "full",
+      "blocks": 2,
+      "cycles": 1198,
+      "median_read_ms": 24.319249,
+      "p95_read_ms": 25.7212945
+    },
+    {
+      "drive": "D3",
+      "scenario": "CCW_300",
+      "profile": "statusword_velocity",
+      "blocks": 2,
+      "cycles": 1198,
+      "median_read_ms": 4.103624,
+      "p95_read_ms": 4.71934785
+    }
+  ],
+  "paired_median_reduction_percent": 84.53751715357396,
+  "communication_errors_completed": 0,
+  "quality_violations_completed": 0,
+  "absolute_path": "/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-new-series-2026-11-20",
+  "A_usable": 45,
+  "A_planned": 45,
+  "B_usable": 36,
+  "B_planned": 36,
+  "B_complete_pairs": 18,
+  "B_planned_pairs": 18,
+  "usable_samples_A": 26954,
+  "usable_samples_B": 21573,
+  "samples_total": 48527,
+  "failed_sessions": [
+    {
+      "case_id": "D1_IDLE_OFF_NEW_R01",
+      "drive": "D1",
+      "series": "A",
+      "errors": [
+        "collector returned failure"
+      ]
+    },
+    {
+      "case_id": "D2_IDLE_OFF_NEW_R02",
+      "drive": "D2",
+      "series": "A",
+      "errors": [
+        "collector returned failure"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "drive": "D1",
+      "scenario": "IDLE_OFF",
+      "planned": 3,
+      "usable": 3
+    },
+    {
+      "drive": "D1",
+      "scenario": "HOLD_ON",
+      "planned": 3,
+      "usable": 3
+    },
+    {
+      "drive": "D1",
+      "scenario": "CW_300",
+      "planned": 3,
+      "usable": 3
+    },
+    {
+      "drive": "D1",
+      "scenario": "CCW_300",
+      "planned": 3,
+      "usable": 3
+    },
+    {
+      "drive": "D1",
+      "scenario": "REV_300",
+      "planned": 3,
+      "usable": 3
+    },
+    {
+      "drive": "D2",
+      "scenario": "IDLE_OFF",
+      "planned": 3,
+      "usable": 3
+    },
+    {
+      "drive": "D2",
+      "scenario": "HOLD_ON",
+      "planned": 3,
+      "usable": 3
+    },
+    {
+      "drive": "D2",
+      "scenario": "CW_300",
+      "planned": 3,
+      "usable": 3
+    },
+    {
+      "drive": "D2",
+      "scenario": "CCW_300",
+      "planned": 3,
+      "usable": 3
+    },
+    {
+      "drive": "D2",
+      "scenario": "REV_300",
+      "planned": 3,
+      "usable": 3
+    },
+    {
+      "drive": "D3",
+      "scenario": "IDLE_OFF",
+      "planned": 3,
+      "usable": 3
+    },
+    {
+      "drive": "D3",
+      "scenario": "HOLD_ON",
+      "planned": 3,
+      "usable": 3
+    },
+    {
+      "drive": "D3",
+      "scenario": "CW_300",
+      "planned": 3,
+      "usable": 3
+    },
+    {
+      "drive": "D3",
+      "scenario": "CCW_300",
+      "planned": 3,
+      "usable": 3
+    },
+    {
+      "drive": "D3",
+      "scenario": "REV_300",
+      "planned": 3,
+      "usable": 3
+    }
+  ],
+  "full_decision_latency": "not measured: archived models unavailable",
+  "load": "same stands confirmed; quantitative load not specified",
+  "incomplete": false,
+  "global_read_timing": [
+    {
+      "profile": "full",
+      "blocks": 18,
+      "cycles": 10782,
+      "median_read_ms": 20.785047,
+      "p95_read_ms": 25.18564575
+    },
+    {
+      "profile": "statusword_velocity",
+      "blocks": 18,
+      "cycles": 10791,
+      "median_read_ms": 3.363622,
+      "p95_read_ms": 4.420536500000001
+    }
+  ],
+  "collection_process_exit_code": 0,
+  "ethercat_sockets_after_completion": 0,
+  "limitations": [
+    "Full operational profile is 9 diagnostic + 3 nominal SDO objects, compared with 2 SDO objects; unchanged PDO service traffic continues separately.",
+    "No archived frozen full/two-channel model files found; recognition accuracy and end-to-end decision latency not measured.",
+    "Load quantified parameters not supplied; operator confirmed the same stands.",
+    "1018:04 reports zero serial numbers; mapping confirmed by operator.",
+    "Physical calibration of position/current/torque/voltage/temperature not independently verified; raw export units retained.",
+    "Application retries are recorded; lower-level pysoem internal retries are not exposed."
+  ]
+}

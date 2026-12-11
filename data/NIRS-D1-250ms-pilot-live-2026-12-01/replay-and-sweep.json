@@ -1,0 +1,82 @@
+{
+  "wait_ns": 250000000,
+  "historical_confirmation": {
+    "D1 V": {
+      "archive": "NIRS-D1-publication-pilot-live-2026-12-01.zip",
+      "sessions": 4,
+      "linked_windows": 20,
+      "max_confirmation_offset_ns": 201051307,
+      "after_cutoff": []
+    },
+    "D3 F9": {
+      "archive": "NIRS-D3-transfer-live-2026-12-01.zip",
+      "sessions": 10,
+      "linked_windows": 50,
+      "max_confirmation_offset_ns": 201412461,
+      "after_cutoff": []
+    }
+  },
+  "synthetic_sweep": {
+    "per_gap_range_ms": [
+      100,
+      150
+    ],
+    "integer_ms": true,
+    "same": 1339,
+    "different": 1262,
+    "no_confirmation_pairs_at_150_ms": [
+      [
+        102,
+        150
+      ],
+      [
+        106,
+        150
+      ],
+      [
+        110,
+        150
+      ],
+      [
+        114,
+        150
+      ],
+      [
+        118,
+        150
+      ],
+      [
+        122,
+        150
+      ],
+      [
+        126,
+        150
+      ],
+      [
+        130,
+        150
+      ],
+      [
+        134,
+        150
+      ],
+      [
+        138,
+        150
+      ],
+      [
+        142,
+        150
+      ],
+      [
+        146,
+        150
+      ],
+      [
+        150,
+        150
+      ]
+    ]
+  }
+}

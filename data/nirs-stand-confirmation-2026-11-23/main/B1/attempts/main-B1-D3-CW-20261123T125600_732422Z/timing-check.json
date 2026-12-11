@@ -1,0 +1,202 @@
+{
+  "run_id": "main-B1-D3-CW",
+  "matched_group": "main-B1-D3-CW",
+  "comparison": "events",
+  "profile": "V",
+  "order": 1,
+  "drive": "D3",
+  "scenario": "REV_300",
+  "setup_id": "setup-94c3f1cf7de3dfa9",
+  "pdo_policy": "stock-pp-pv-pdo-2ms-shared-master-lock",
+  "period_ns": 100000000,
+  "planned_cycles": 600,
+  "mode": "live",
+  "complete": true,
+  "coverage": {
+    "planned_cycles": 600,
+    "received_cycles": 600,
+    "missing_cycles": 0,
+    "bad_cycles": 0,
+    "windows_expected": 30,
+    "windows_complete": 30
+  },
+  "sdo": [
+    "statusword",
+    "velocity"
+  ],
+  "read_ms": {
+    "n": 600,
+    "p50": 4.2651295000000005,
+    "p95": 4.79838215
+  },
+  "decision_ms": {
+    "accumulation": {
+      "n": 30,
+      "p50": 1904.2739965,
+      "p95": 1904.63595255
+    },
+    "before_analysis": {
+      "n": 30,
+      "p50": 0.11052000000000001,
+      "p95": 0.18270775
+    },
+    "calculation": {
+      "n": 30,
+      "p50": 0.821804,
+      "p95": 1.2631571000000001
+    },
+    "total": {
+      "n": 30,
+      "p50": 1905.0682895,
+      "p95": 1905.94550385
+    }
+  },
+  "events": {
+    "2": {
+      "streaming": {
+        "targets": 5,
+        "hits": 5,
+        "missed": 0,
+        "extra": 0,
+        "outside_interval": 0,
+        "duplicates": 0,
+        "wrong_direction": 0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "median_ms": 1350.157344,
+        "p95_ms": 1350.5009264,
+        "cw_targets": 2,
+        "cw_hits": 2,
+        "ccw_targets": 3,
+        "ccw_hits": 3
+      },
+      "window": {
+        "targets": 5,
+        "hits": 5,
+        "missed": 0,
+        "extra": 0,
+        "outside_interval": 0,
+        "duplicates": 0,
+        "wrong_direction": 0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "median_ms": 1950.751759,
+        "p95_ms": 1951.3536782,
+        "cw_targets": 2,
+        "cw_hits": 2,
+        "ccw_targets": 3,
+        "ccw_hits": 3
+      },
+      "gain_ms": {
+        "n": 5,
+        "p50": 600.815591,
+        "p95": 601.3359406
+      },
+      "commands": [
+        {
+          "command_ns": 5751399627109,
+          "direction": -1,
+          "streaming_ms": 1350.102381,
+          "window_ms": 1950.751759
+        },
+        {
+          "command_ns": 5761399595751,
+          "direction": 1,
+          "streaming_ms": 1350.559869,
+          "window_ms": 1951.37546
+        },
+        {
+          "command_ns": 5771399671540,
+          "direction": -1,
+          "streaming_ms": 1350.265156,
+          "window_ms": 1951.266551
+        },
+        {
+          "command_ns": 5781399664366,
+          "direction": 1,
+          "streaming_ms": 1350.157344,
+          "window_ms": 1950.597736
+        },
+        {
+          "command_ns": 5791399594036,
+          "direction": -1,
+          "streaming_ms": 1349.316118,
+          "window_ms": 1950.735695
+        }
+      ]
+    },
+    "3": {
+      "streaming": {
+        "targets": 5,
+        "hits": 5,
+        "missed": 0,
+        "extra": 0,
+        "outside_interval": 0,
+        "duplicates": 0,
+        "wrong_direction": 0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "median_ms": 1350.157344,
+        "p95_ms": 1350.5009264,
+        "cw_targets": 2,
+        "cw_hits": 2,
+        "ccw_targets": 3,
+        "ccw_hits": 3
+      },
+      "window": {
+        "targets": 5,
+        "hits": 5,
+        "missed": 0,
+        "extra": 0,
+        "outside_interval": 0,
+        "duplicates": 0,
+        "wrong_direction": 0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "median_ms": 1950.751759,
+        "p95_ms": 1951.3536782,
+        "cw_targets": 2,
+        "cw_hits": 2,
+        "ccw_targets": 3,
+        "ccw_hits": 3
+      },
+      "gain_ms": {
+        "n": 5,
+        "p50": 600.815591,
+        "p95": 601.3359406
+      },
+      "commands": [
+        {
+          "command_ns": 5751399627109,
+          "direction": -1,
+          "streaming_ms": 1350.102381,
+          "window_ms": 1950.751759
+        },
+        {
+          "command_ns": 5761399595751,
+          "direction": 1,
+          "streaming_ms": 1350.559869,
+          "window_ms": 1951.37546
+        },
+        {
+          "command_ns": 5771399671540,
+          "direction": -1,
+          "streaming_ms": 1350.265156,
+          "window_ms": 1951.266551
+        },
+        {
+          "command_ns": 5781399664366,
+          "direction": 1,
+          "streaming_ms": 1350.157344,
+          "window_ms": 1950.597736
+        },
+        {
+          "command_ns": 5791399594036,
+          "direction": -1,
+          "streaming_ms": 1349.316118,
+          "window_ms": 1950.735695
+        }
+      ]
+    }
+  }
+}

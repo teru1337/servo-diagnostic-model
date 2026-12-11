@@ -1,0 +1,13 @@
+{
+  "trial_id": "pilot-02",
+  "block": "pilot",
+  "operator": "test",
+  "target_phase_ms": 1775,
+  "physical_label": "D1 по схеме подключения, eth0; физическая маркировка не подтверждена",
+  "load": "Фактическая нагрузка и оснастка не установлены",
+  "metadata_evidence": {
+    "operator": "login",
+    "physical_label": "interface_map",
+    "load": "unknown"
+  }
+}

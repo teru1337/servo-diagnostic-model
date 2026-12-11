@@ -1,0 +1,19 @@
+{
+  "trial": {
+    "trial_id": "pilot-A-D2-REV_300",
+    "phase": "pilot",
+    "series": "A",
+    "drive": "D2",
+    "port": "eth1",
+    "scenario": "REV_300",
+    "shift": "pilot",
+    "profile": "F9",
+    "planned_cycles": 600,
+    "target_rpm": 300,
+    "matched_group": "pilot-A-D2-REV_300",
+    "order": 1
+  },
+  "setup_id": "setup-e6e706eed21513d6",
+  "operator": "Оператор стенда",
+  "started_utc": "20261123T120345_572227Z"
+}

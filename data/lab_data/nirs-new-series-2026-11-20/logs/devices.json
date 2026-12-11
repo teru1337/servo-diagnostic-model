@@ -1,0 +1,321 @@
+{
+  "time": "2026-11-20T11:35:08.477871+00:00",
+  "procedure": "config_init then SDO reads; no OP request, PDO mapping or motion commands",
+  "interfaces": [
+    {
+      "interface": "eth0",
+      "slaves": [
+        {
+          "index": 0,
+          "name": "ASDA-B3-E CoE Drive",
+          "vendor": 477,
+          "product": 24704,
+          "revision": 196608,
+          "objects": {
+            "identity_vendor": {
+              "address": "0x1018",
+              "subindex": 1,
+              "hex": "dd010000",
+              "value": 477
+            },
+            "identity_product": {
+              "address": "0x1018",
+              "subindex": 2,
+              "hex": "80600000",
+              "value": 24704
+            },
+            "identity_revision": {
+              "address": "0x1018",
+              "subindex": 3,
+              "hex": "00000300",
+              "value": 196608
+            },
+            "identity_serial": {
+              "address": "0x1018",
+              "subindex": 4,
+              "hex": "00000000",
+              "value": 0
+            },
+            "statusword": {
+              "address": "0x6041",
+              "subindex": 0,
+              "hex": "5006",
+              "value": 1616
+            },
+            "error_code": {
+              "address": "0x603f",
+              "subindex": 0,
+              "hex": "0000",
+              "value": 0
+            },
+            "velocity_raw": {
+              "address": "0x606c",
+              "subindex": 0,
+              "hex": "00000000",
+              "value": 0
+            },
+            "mode_display": {
+              "address": "0x6061",
+              "subindex": 0,
+              "hex": "00",
+              "value": 0
+            },
+            "P3_018": {
+              "address": "0x2312",
+              "subindex": 0,
+              "hex": "00200000",
+              "value": 8192
+            },
+            "profile_acceleration_raw": {
+              "address": "0x6083",
+              "subindex": 0,
+              "hex": "c8000000",
+              "value": 200
+            },
+            "profile_deceleration_raw": {
+              "address": "0x6084",
+              "subindex": 0,
+              "hex": "c8000000",
+              "value": 200
+            },
+            "monitor_P0_17": {
+              "address": "0x2011",
+              "subindex": 0,
+              "hex": "0e00",
+              "value": 14
+            },
+            "monitor_P0_18": {
+              "address": "0x2012",
+              "subindex": 0,
+              "hex": "1000",
+              "value": 16
+            },
+            "rated_current_raw": {
+              "address": "0x6075",
+              "subindex": 0,
+              "hex": "ae100000",
+              "value": 4270
+            },
+            "rated_torque_raw": {
+              "address": "0x6076",
+              "subindex": 0,
+              "hex": "57090000",
+              "value": 2391
+            }
+          }
+        }
+      ],
+      "slave_count": 1
+    },
+    {
+      "interface": "eth1",
+      "slaves": [
+        {
+          "index": 0,
+          "name": "ASDA-B3-E CoE Drive",
+          "vendor": 477,
+          "product": 24704,
+          "revision": 196608,
+          "objects": {
+            "identity_vendor": {
+              "address": "0x1018",
+              "subindex": 1,
+              "hex": "dd010000",
+              "value": 477
+            },
+            "identity_product": {
+              "address": "0x1018",
+              "subindex": 2,
+              "hex": "80600000",
+              "value": 24704
+            },
+            "identity_revision": {
+              "address": "0x1018",
+              "subindex": 3,
+              "hex": "00000300",
+              "value": 196608
+            },
+            "identity_serial": {
+              "address": "0x1018",
+              "subindex": 4,
+              "hex": "00000000",
+              "value": 0
+            },
+            "statusword": {
+              "address": "0x6041",
+              "subindex": 0,
+              "hex": "5006",
+              "value": 1616
+            },
+            "error_code": {
+              "address": "0x603f",
+              "subindex": 0,
+              "hex": "0000",
+              "value": 0
+            },
+            "velocity_raw": {
+              "address": "0x606c",
+              "subindex": 0,
+              "hex": "00000000",
+              "value": 0
+            },
+            "mode_display": {
+              "address": "0x6061",
+              "subindex": 0,
+              "hex": "00",
+              "value": 0
+            },
+            "P3_018": {
+              "address": "0x2312",
+              "subindex": 0,
+              "hex": "00200000",
+              "value": 8192
+            },
+            "profile_acceleration_raw": {
+              "address": "0x6083",
+              "subindex": 0,
+              "hex": "c8000000",
+              "value": 200
+            },
+            "profile_deceleration_raw": {
+              "address": "0x6084",
+              "subindex": 0,
+              "hex": "c8000000",
+              "value": 200
+            },
+            "monitor_P0_17": {
+              "address": "0x2011",
+              "subindex": 0,
+              "hex": "0e00",
+              "value": 14
+            },
+            "monitor_P0_18": {
+              "address": "0x2012",
+              "subindex": 0,
+              "hex": "1000",
+              "value": 16
+            },
+            "rated_current_raw": {
+              "address": "0x6075",
+              "subindex": 0,
+              "hex": "ae100000",
+              "value": 4270
+            },
+            "rated_torque_raw": {
+              "address": "0x6076",
+              "subindex": 0,
+              "hex": "57090000",
+              "value": 2391
+            }
+          }
+        }
+      ],
+      "slave_count": 1
+    },
+    {
+      "interface": "eth3",
+      "slaves": [
+        {
+          "index": 0,
+          "name": "ASDA-B3-E CoE Drive",
+          "vendor": 477,
+          "product": 24704,
+          "revision": 196608,
+          "objects": {
+            "identity_vendor": {
+              "address": "0x1018",
+              "subindex": 1,
+              "hex": "dd010000",
+              "value": 477
+            },
+            "identity_product": {
+              "address": "0x1018",
+              "subindex": 2,
+              "hex": "80600000",
+              "value": 24704
+            },
+            "identity_revision": {
+              "address": "0x1018",
+              "subindex": 3,
+              "hex": "00000300",
+              "value": 196608
+            },
+            "identity_serial": {
+              "address": "0x1018",
+              "subindex": 4,
+              "hex": "00000000",
+              "value": 0
+            },
+            "statusword": {
+              "address": "0x6041",
+              "subindex": 0,
+              "hex": "5006",
+              "value": 1616
+            },
+            "error_code": {
+              "address": "0x603f",
+              "subindex": 0,
+              "hex": "0000",
+              "value": 0
+            },
+            "velocity_raw": {
+              "address": "0x606c",
+              "subindex": 0,
+              "hex": "00000000",
+              "value": 0
+            },
+            "mode_display": {
+              "address": "0x6061",
+              "subindex": 0,
+              "hex": "00",
+              "value": 0
+            },
+            "P3_018": {
+              "address": "0x2312",
+              "subindex": 0,
+              "hex": "00200000",
+              "value": 8192
+            },
+            "profile_acceleration_raw": {
+              "address": "0x6083",
+              "subindex": 0,
+              "hex": "c8000000",
+              "value": 200
+            },
+            "profile_deceleration_raw": {
+              "address": "0x6084",
+              "subindex": 0,
+              "hex": "c8000000",
+              "value": 200
+            },
+            "monitor_P0_17": {
+              "address": "0x2011",
+              "subindex": 0,
+              "hex": "0e00",
+              "value": 14
+            },
+            "monitor_P0_18": {
+              "address": "0x2012",
+              "subindex": 0,
+              "hex": "1000",
+              "value": 16
+            },
+            "rated_current_raw": {
+              "address": "0x6075",
+              "subindex": 0,
+              "hex": "ae100000",
+              "value": 4270
+            },
+            "rated_torque_raw": {
+              "address": "0x6076",
+              "subindex": 0,
+              "hex": "57090000",
+              "value": 2391
+            }
+          }
+        }
+      ],
+      "slave_count": 1
+    }
+  ]
+}

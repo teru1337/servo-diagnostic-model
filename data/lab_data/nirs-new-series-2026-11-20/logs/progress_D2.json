@@ -1,0 +1,32 @@
+{
+  "last_case": "D2_CCW_300_PAIR02_2_full",
+  "series": "B",
+  "quality": {
+    "usable": true,
+    "errors": [],
+    "samples": "D2/exports/telemetry_D2_CCW_300_PAIR02_2_full_20261120_161733_656831.csv",
+    "missing_or_invalid_count": 0,
+    "sample_duration_s": 59.84619402885437,
+    "period_median_s": 0.10006380081176758,
+    "period_p95_s": 0.1001436710357666,
+    "read_median_ms": 20.215463,
+    "read_p95_ms": 21.818532700000002,
+    "communication_errors": 0,
+    "application_retries": 0,
+    "full_decision_latency": "not measured: archived models unavailable",
+    "collector_sha256": "d4fd50ef05db2289411f118eda07f155c713e703d93406caec547f8ec0e497ce",
+    "session_id": "D2_CCW_300_PAIR02_2_full_20261120_161733_656831",
+    "block_id": "D2_CCW_300_PAIR02_2_full_20261120_161733_656831",
+    "drive": "D2",
+    "scenario": "CCW_300",
+    "profile": "full",
+    "pair_id": "D2_CCW_300_PAIR02",
+    "repeat": 2,
+    "order": 2,
+    "events": "D2/events/D2_CCW_300_PAIR02_2_full_20261120_161733_656831_events.csv",
+    "cycles": "D2/raw/D2_CCW_300_PAIR02_2_full_20261120_161733_656831.cycles.csv",
+    "sample_count": 599,
+    "case_id": "D2_CCW_300_PAIR02_2_full"
+  },
+  "updated_unix_s": 1795180727.904292
+}

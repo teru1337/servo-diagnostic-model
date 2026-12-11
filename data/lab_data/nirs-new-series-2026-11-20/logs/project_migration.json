@@ -1,0 +1,10 @@
+{
+  "time": "2026-11-20T15:45:53.439642",
+  "canonical_project": "/home/test/Desktops/Desktop1/servo-combined",
+  "new_data_path": "/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-new-series-2026-11-20",
+  "previous_data_path": "/home/test/Документы/ChatGPT/Статья по предективке привода/nirs-new-series-2026-11-20",
+  "original_copy_retained": true,
+  "reason": "User specified servo-combined as working project",
+  "UI_running_at_migration": 14741,
+  "hardware_actions_during_migration": false
+}

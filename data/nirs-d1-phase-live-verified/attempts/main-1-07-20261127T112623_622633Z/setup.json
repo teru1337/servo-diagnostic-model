@@ -1,0 +1,121 @@
+{
+  "drive": "D1",
+  "physical_label": "D1 по схеме подключения, eth0; физическая маркировка не подтверждена",
+  "interface": "eth0",
+  "mode": "PV",
+  "velocity_divisor": 10,
+  "period_ms": 100,
+  "clock": "perf_counter_ns",
+  "measurement": "live",
+  "load": "Фактическая нагрузка и оснастка не установлены",
+  "software": "Python 3.11.11, PySOEM 1.1.13, NumPy 2.3.5, PDO sleep 2 ms",
+  "computer": "astra",
+  "source_sha256": {
+    "core/ethercat_driver.py": "cbccfdc1259e4294975a7e7958b783b284ffb90337e110b7569502648de25b77",
+    "core/nirs_commands.py": "426b1d3ae97bae13f6827e6c9808b5cc8c608243f72a0999a175218b4046872b",
+    "core/nirs_telemetry.py": "5a6cbdd1aed18149a582d6e25a5d89c73783fd62114a00cb9d2805f51101d0e1",
+    "core/nirs_stand_sampling.py": "2314144df82757ab79223abfb7968a0d3b048fc4406565ecafcf51e762f66f47",
+    "core/telemetry.py": "1def706c45658ce079cbe6ca190aee2fa98080149ed728821ca4658715c40f23",
+    "core/servo_commands.py": "75fe75f78d6886ddf4c495c4dda1fb9e36362fce268def93f8f0de168f19517d",
+    "tools/collect_nirs_sessions.py": "8a1151fd40d07d6a0c0976a4a68ea0019b3803b43fe67b5e1acd177e495dc3ef",
+    "tools/run_nirs_stand.py": "a658ff32ceab0d24016f8f93365813e2b3c83accb27ce0c33884583c78b76835",
+    "utils/config.py": "5cc12bac425261ecb7205a2ad8b6474383de2d0957fce1fdfbdc87254a6fcb8a",
+    "tools/run_nirs_d1_phase.py": "b680d8ef07c2832f22492ef92652569b3f79eb3c1145cc16e9595fdc2295a79f"
+  },
+  "kit_source_sha256": {
+    "capture.py": "3facbaca29764542baa711d3a4a8136cfc0296b986db5b2180a3f19b52e6f576",
+    "protocol.py": "7271d082199c867cb51f90fc605cc169f97c520b96041bca7f583a4bcdd9eff1",
+    "plan.csv": "48787fb8a76cd97c3b3f622f85731d12115004e743772b8fe0150ad45cb7c0a5",
+    "analyze_d1.py": "3500e0e2315ace633c93a9c2427938c4c02223b56cc5a8258d1dc9310d0f01aa"
+  },
+  "ramp_parameters": "300 rpm/s each, 6083:00=10000 ms, 6084:00=10000 ms",
+  "model_sha256": "c2c02351f01169bcc2aab21e619ef4ec15adebed8a103cff3e310ac52a3b69fa",
+  "sdo_channels": [
+    "statusword",
+    "mode_display",
+    "error_code",
+    "position",
+    "velocity",
+    "current",
+    "torque",
+    "dc_bus_voltage",
+    "drive_temp"
+  ],
+  "sdo_mapping": [
+    {
+      "channel": "statusword",
+      "object": "6041:00"
+    },
+    {
+      "channel": "mode_display",
+      "object": "6061:00"
+    },
+    {
+      "channel": "error_code",
+      "object": "603f:00"
+    },
+    {
+      "channel": "position",
+      "object": "6064:00"
+    },
+    {
+      "channel": "velocity",
+      "object": "606c:00"
+    },
+    {
+      "channel": "current",
+      "object": "6078:00"
+    },
+    {
+      "channel": "torque",
+      "object": "6077:00"
+    },
+    {
+      "channel": "dc_bus_voltage",
+      "object": "2009:00"
+    },
+    {
+      "channel": "drive_temp",
+      "object": "200a:00"
+    }
+  ],
+  "pdo": {
+    "assignment_1c13": [
+      "1a01"
+    ],
+    "entries": {
+      "1a01": [
+        "60410010",
+        "60640020"
+      ]
+    },
+    "expected_wkc": 3,
+    "object": "6041:00",
+    "offset_bits": 0,
+    "size_bits": 16,
+    "byte_order": "little",
+    "mapping_verified": true,
+    "nominal_sleep_ms": 2.0
+  },
+  "port_order": [
+    "eth1",
+    "eth0",
+    "eth3"
+  ],
+  "drive_map": {
+    "eth1": "D2",
+    "eth0": "D1",
+    "eth3": "D3"
+  },
+  "metadata_evidence": {
+    "physical_label": "interface_map",
+    "load": "unknown"
+  },
+  "device": {
+    "name": "ASDA-B3-E CoE Drive",
+    "vendor": 477,
+    "product": 24704,
+    "revision": 196608
+  },
+  "setup_id": "9492a880ef17d2bf"
+}

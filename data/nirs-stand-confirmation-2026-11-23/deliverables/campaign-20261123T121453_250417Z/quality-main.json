@@ -1,0 +1,6021 @@
+{
+  "schema": "nirs-quality-v1",
+  "evidence_type": "new_sessions",
+  "manifest_sha256": "c2c02351f01169bcc2aab21e619ef4ec15adebed8a103cff3e310ac52a3b69fa",
+  "input_sha256": {
+    "manifest.csv": "b55d56f23038679829338fa466b300535c662a4db01549d08195dc7a92821e2c",
+    "attempts/main-A-D2-CCW_300-S1-20261123T121324_105117Z/samples.csv": "918296aab540498c76383828a1509f2ec2a4323dff40434bf21be271aac61301",
+    "attempts/main-A-D2-CCW_300-S1-20261123T121324_105117Z/events-monotonic.csv": "a8f3b2dd856c9ab7957592241f0271e808f784b457f819c0c65fd40a5bcf3a59",
+    "attempts/main-A-D2-CW_300-S1-20261123T121209_777443Z/samples.csv": "da85dd5638cafbd2175774873a4f9b3aa11b5743c875fa70ee0511a5a6fe45e5",
+    "attempts/main-A-D2-CW_300-S1-20261123T121209_777443Z/events-monotonic.csv": "fba96d1a9094b46da3ad68677d9e4aff7aa5bab4609fb1f1fd93431170c2e7ea",
+    "attempts/main-A-D2-HOLD_ON-S1-20261123T121106_221081Z/samples.csv": "539a580daee9e51b7260e6628cf01b5c38925544bf2df22fcbbae9853ab2e42a",
+    "attempts/main-A-D2-HOLD_ON-S1-20261123T121106_221081Z/events-monotonic.csv": "6d8a37f511600e1c9bb3d559e26e85ebbc05ea6b24c576ae56ec8a2782936c5e",
+    "attempts/main-A-D2-IDLE_OFF-S1-20261123T121005_710295Z/samples.csv": "a3bfee170dc9f117976b9f38db08419304a08dd633fdc1602590e1a544ed60e9",
+    "attempts/main-A-D2-IDLE_OFF-S1-20261123T121005_710295Z/events-monotonic.csv": "6d8a37f511600e1c9bb3d559e26e85ebbc05ea6b24c576ae56ec8a2782936c5e"
+  },
+  "sessions_per_drive_and_scenario": [
+    {
+      "drive": "D2",
+      "scenario": "CCW_300",
+      "shift": "shift-1",
+      "sessions": 1
+    },
+    {
+      "drive": "D2",
+      "scenario": "CW_300",
+      "shift": "shift-1",
+      "sessions": 1
+    },
+    {
+      "drive": "D2",
+      "scenario": "HOLD_ON",
+      "shift": "shift-1",
+      "sessions": 1
+    },
+    {
+      "drive": "D2",
+      "scenario": "IDLE_OFF",
+      "shift": "shift-1",
+      "sessions": 1
+    }
+  ],
+  "event_deadlines_s": [
+    2,
+    3
+  ],
+  "results": {
+    "known": {
+      "scopes": [
+        {
+          "scope": "all",
+          "sessions": 4,
+          "variants": {
+            "F": {
+              "windows": 120,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "HOLD": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CCW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  30,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  30,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  30,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  30,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              },
+              "observed_gate": "undefined"
+            },
+            "V": {
+              "windows": 120,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "HOLD": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CCW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  30,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  30,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  30,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  30,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              },
+              "observed_gate": "undefined"
+            },
+            "I": {
+              "windows": 120,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "HOLD": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CCW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  30,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  30,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  30,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  30,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              },
+              "observed_gate": "undefined"
+            },
+            "V_rule_shadow": {
+              "windows": 120,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "HOLD": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CCW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  30,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  30,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  30,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  30,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              },
+              "observed_gate": "undefined"
+            }
+          },
+          "incomplete_sessions": [],
+          "coverage": {
+            "planned_cycles": 2400,
+            "received_cycles": 2400,
+            "missing_cycles": 0,
+            "bad_rows": 0,
+            "fault_rows": 0,
+            "long_time_gaps": 0,
+            "single_slot_losses": 0,
+            "missing_bursts": 0,
+            "short_event_tail": 0,
+            "max_consecutive_missing": 0
+          },
+          "planned_sessions": 54,
+          "coverage_complete": false
+        },
+        {
+          "scope": "D1",
+          "sessions": 0,
+          "variants": {}
+        },
+        {
+          "scope": "D2",
+          "sessions": 4,
+          "variants": {
+            "F": {
+              "windows": 120,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "HOLD": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CCW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  30,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  30,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  30,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  30,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              },
+              "observed_gate": "undefined"
+            },
+            "V": {
+              "windows": 120,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "HOLD": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CCW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  30,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  30,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  30,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  30,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              },
+              "observed_gate": "undefined"
+            },
+            "I": {
+              "windows": 120,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "HOLD": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CCW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  30,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  30,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  30,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  30,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              },
+              "observed_gate": "undefined"
+            },
+            "V_rule_shadow": {
+              "windows": 120,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "HOLD": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CCW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  30,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  30,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  30,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  30,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              },
+              "observed_gate": "undefined"
+            }
+          },
+          "incomplete_sessions": [],
+          "coverage": {
+            "planned_cycles": 2400,
+            "received_cycles": 2400,
+            "missing_cycles": 0,
+            "bad_rows": 0,
+            "fault_rows": 0,
+            "long_time_gaps": 0,
+            "single_slot_losses": 0,
+            "missing_bursts": 0,
+            "short_event_tail": 0,
+            "max_consecutive_missing": 0
+          },
+          "planned_sessions": 18,
+          "coverage_complete": false
+        },
+        {
+          "scope": "D3",
+          "sessions": 0,
+          "variants": {}
+        }
+      ],
+      "sessions": [
+        {
+          "drive": "D2",
+          "scenario": "CCW_300",
+          "block": "repeat-R03",
+          "scope": "main-A-D2-CCW_300-S1_20261123_151324_106427",
+          "sessions": 1,
+          "variants": {
+            "F": {
+              "windows": 30,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "HOLD": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CCW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  30,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "OFF",
+                "HOLD",
+                "CW",
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              }
+            },
+            "V": {
+              "windows": 30,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "HOLD": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CCW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  30,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "OFF",
+                "HOLD",
+                "CW",
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              }
+            },
+            "I": {
+              "windows": 30,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "HOLD": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CCW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  30,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "OFF",
+                "HOLD",
+                "CW",
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              }
+            },
+            "V_rule_shadow": {
+              "windows": 30,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "HOLD": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CCW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  30,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "OFF",
+                "HOLD",
+                "CW",
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              }
+            }
+          },
+          "incomplete_sessions": [],
+          "coverage": {
+            "planned_cycles": 600,
+            "received_cycles": 600,
+            "missing_cycles": 0,
+            "bad_rows": 0,
+            "fault_rows": 0,
+            "long_time_gaps": 0,
+            "single_slot_losses": 0,
+            "missing_bursts": 0,
+            "short_event_tail": 0,
+            "max_consecutive_missing": 0
+          }
+        },
+        {
+          "drive": "D2",
+          "scenario": "CW_300",
+          "block": "repeat-R03",
+          "scope": "main-A-D2-CW_300-S1_20261123_151209_778030",
+          "sessions": 1,
+          "variants": {
+            "F": {
+              "windows": 30,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "HOLD": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CCW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  30,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "OFF",
+                "HOLD",
+                "CCW",
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              }
+            },
+            "V": {
+              "windows": 30,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "HOLD": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CCW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  30,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "OFF",
+                "HOLD",
+                "CCW",
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              }
+            },
+            "I": {
+              "windows": 30,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "HOLD": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CCW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  30,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "OFF",
+                "HOLD",
+                "CCW",
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              }
+            },
+            "V_rule_shadow": {
+              "windows": 30,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "HOLD": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CCW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  30,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "OFF",
+                "HOLD",
+                "CCW",
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              }
+            }
+          },
+          "incomplete_sessions": [],
+          "coverage": {
+            "planned_cycles": 600,
+            "received_cycles": 600,
+            "missing_cycles": 0,
+            "bad_rows": 0,
+            "fault_rows": 0,
+            "long_time_gaps": 0,
+            "single_slot_losses": 0,
+            "missing_bursts": 0,
+            "short_event_tail": 0,
+            "max_consecutive_missing": 0
+          }
+        },
+        {
+          "drive": "D2",
+          "scenario": "HOLD_ON",
+          "block": "repeat-R03",
+          "scope": "main-A-D2-HOLD_ON-S1_20261123_151106_221638",
+          "sessions": 1,
+          "variants": {
+            "F": {
+              "windows": 30,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "HOLD": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CCW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  30,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "OFF",
+                "CW",
+                "CCW",
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              }
+            },
+            "V": {
+              "windows": 30,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "HOLD": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CCW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  30,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "OFF",
+                "CW",
+                "CCW",
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              }
+            },
+            "I": {
+              "windows": 30,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "HOLD": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CCW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  30,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "OFF",
+                "CW",
+                "CCW",
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              }
+            },
+            "V_rule_shadow": {
+              "windows": 30,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "HOLD": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CCW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  30,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "OFF",
+                "CW",
+                "CCW",
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              }
+            }
+          },
+          "incomplete_sessions": [],
+          "coverage": {
+            "planned_cycles": 600,
+            "received_cycles": 600,
+            "missing_cycles": 0,
+            "bad_rows": 0,
+            "fault_rows": 0,
+            "long_time_gaps": 0,
+            "single_slot_losses": 0,
+            "missing_bursts": 0,
+            "short_event_tail": 0,
+            "max_consecutive_missing": 0
+          }
+        },
+        {
+          "drive": "D2",
+          "scenario": "IDLE_OFF",
+          "block": "repeat-R03",
+          "scope": "main-A-D2-IDLE_OFF-S1_20261123_151005_711567",
+          "sessions": 1,
+          "variants": {
+            "F": {
+              "windows": 30,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "HOLD": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CCW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  30,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "HOLD",
+                "CW",
+                "CCW",
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              }
+            },
+            "V": {
+              "windows": 30,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "HOLD": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CCW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  30,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "HOLD",
+                "CW",
+                "CCW",
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              }
+            },
+            "I": {
+              "windows": 30,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "HOLD": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CCW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  30,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "HOLD",
+                "CW",
+                "CCW",
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              }
+            },
+            "V_rule_shadow": {
+              "windows": 30,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "HOLD": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CCW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  30,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "HOLD",
+                "CW",
+                "CCW",
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              }
+            }
+          },
+          "incomplete_sessions": [],
+          "coverage": {
+            "planned_cycles": 600,
+            "received_cycles": 600,
+            "missing_cycles": 0,
+            "bad_rows": 0,
+            "fault_rows": 0,
+            "long_time_gaps": 0,
+            "single_slot_losses": 0,
+            "missing_bursts": 0,
+            "short_event_tail": 0,
+            "max_consecutive_missing": 0
+          }
+        }
+      ]
+    },
+    "transfer": {
+      "scopes": [
+        {
+          "scope": "all",
+          "sessions": 4,
+          "variants": {
+            "F": {
+              "windows": 120,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "HOLD": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CCW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  30,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  30,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  30,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  30,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              },
+              "observed_gate": "undefined"
+            },
+            "V": {
+              "windows": 120,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "HOLD": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CCW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  30,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  30,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  30,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  30,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              },
+              "observed_gate": "undefined"
+            },
+            "I": {
+              "windows": 120,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "HOLD": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CCW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  30,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  30,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  30,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  30,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              },
+              "observed_gate": "undefined"
+            },
+            "V_rule_shadow": {
+              "windows": 120,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "HOLD": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CCW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  30,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  30,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  30,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  30,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              },
+              "observed_gate": "undefined"
+            }
+          },
+          "incomplete_sessions": [],
+          "coverage": {
+            "planned_cycles": 2400,
+            "received_cycles": 2400,
+            "missing_cycles": 0,
+            "bad_rows": 0,
+            "fault_rows": 0,
+            "long_time_gaps": 0,
+            "single_slot_losses": 0,
+            "missing_bursts": 0,
+            "short_event_tail": 0,
+            "max_consecutive_missing": 0
+          },
+          "planned_sessions": 54,
+          "coverage_complete": false
+        },
+        {
+          "scope": "D1",
+          "sessions": 0,
+          "variants": {}
+        },
+        {
+          "scope": "D2",
+          "sessions": 4,
+          "variants": {
+            "F": {
+              "windows": 120,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "HOLD": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CCW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  30,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  30,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  30,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  30,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              },
+              "observed_gate": "undefined"
+            },
+            "V": {
+              "windows": 120,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "HOLD": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CCW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  30,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  30,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  30,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  30,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              },
+              "observed_gate": "undefined"
+            },
+            "I": {
+              "windows": 120,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "HOLD": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CCW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  30,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  30,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  30,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  30,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              },
+              "observed_gate": "undefined"
+            },
+            "V_rule_shadow": {
+              "windows": 120,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "HOLD": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CCW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  30,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  30,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  30,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  30,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              },
+              "observed_gate": "undefined"
+            }
+          },
+          "incomplete_sessions": [],
+          "coverage": {
+            "planned_cycles": 2400,
+            "received_cycles": 2400,
+            "missing_cycles": 0,
+            "bad_rows": 0,
+            "fault_rows": 0,
+            "long_time_gaps": 0,
+            "single_slot_losses": 0,
+            "missing_bursts": 0,
+            "short_event_tail": 0,
+            "max_consecutive_missing": 0
+          },
+          "planned_sessions": 18,
+          "coverage_complete": false
+        },
+        {
+          "scope": "D3",
+          "sessions": 0,
+          "variants": {}
+        }
+      ],
+      "sessions": [
+        {
+          "drive": "D2",
+          "scenario": "CCW_300",
+          "block": "drive-2",
+          "scope": "main-A-D2-CCW_300-S1_20261123_151324_106427",
+          "sessions": 1,
+          "variants": {
+            "F": {
+              "windows": 30,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "HOLD": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CCW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  30,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "OFF",
+                "HOLD",
+                "CW",
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              }
+            },
+            "V": {
+              "windows": 30,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "HOLD": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CCW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  30,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "OFF",
+                "HOLD",
+                "CW",
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              }
+            },
+            "I": {
+              "windows": 30,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "HOLD": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CCW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  30,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "OFF",
+                "HOLD",
+                "CW",
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              }
+            },
+            "V_rule_shadow": {
+              "windows": 30,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "HOLD": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CCW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  30,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "OFF",
+                "HOLD",
+                "CW",
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              }
+            }
+          },
+          "incomplete_sessions": [],
+          "coverage": {
+            "planned_cycles": 600,
+            "received_cycles": 600,
+            "missing_cycles": 0,
+            "bad_rows": 0,
+            "fault_rows": 0,
+            "long_time_gaps": 0,
+            "single_slot_losses": 0,
+            "missing_bursts": 0,
+            "short_event_tail": 0,
+            "max_consecutive_missing": 0
+          }
+        },
+        {
+          "drive": "D2",
+          "scenario": "CW_300",
+          "block": "drive-2",
+          "scope": "main-A-D2-CW_300-S1_20261123_151209_778030",
+          "sessions": 1,
+          "variants": {
+            "F": {
+              "windows": 30,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "HOLD": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CCW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  30,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "OFF",
+                "HOLD",
+                "CCW",
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              }
+            },
+            "V": {
+              "windows": 30,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "HOLD": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CCW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  30,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "OFF",
+                "HOLD",
+                "CCW",
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              }
+            },
+            "I": {
+              "windows": 30,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "HOLD": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CCW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  30,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "OFF",
+                "HOLD",
+                "CCW",
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              }
+            },
+            "V_rule_shadow": {
+              "windows": 30,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "HOLD": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CW": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CCW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  30,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "OFF",
+                "HOLD",
+                "CCW",
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              }
+            }
+          },
+          "incomplete_sessions": [],
+          "coverage": {
+            "planned_cycles": 600,
+            "received_cycles": 600,
+            "missing_cycles": 0,
+            "bad_rows": 0,
+            "fault_rows": 0,
+            "long_time_gaps": 0,
+            "single_slot_losses": 0,
+            "missing_bursts": 0,
+            "short_event_tail": 0,
+            "max_consecutive_missing": 0
+          }
+        },
+        {
+          "drive": "D2",
+          "scenario": "HOLD_ON",
+          "block": "drive-2",
+          "scope": "main-A-D2-HOLD_ON-S1_20261123_151106_221638",
+          "sessions": 1,
+          "variants": {
+            "F": {
+              "windows": 30,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "HOLD": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CCW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  30,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "OFF",
+                "CW",
+                "CCW",
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              }
+            },
+            "V": {
+              "windows": 30,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "HOLD": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CCW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  30,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "OFF",
+                "CW",
+                "CCW",
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              }
+            },
+            "I": {
+              "windows": 30,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "HOLD": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CCW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  30,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "OFF",
+                "CW",
+                "CCW",
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              }
+            },
+            "V_rule_shadow": {
+              "windows": 30,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "HOLD": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "CW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CCW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  30,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "OFF",
+                "CW",
+                "CCW",
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              }
+            }
+          },
+          "incomplete_sessions": [],
+          "coverage": {
+            "planned_cycles": 600,
+            "received_cycles": 600,
+            "missing_cycles": 0,
+            "bad_rows": 0,
+            "fault_rows": 0,
+            "long_time_gaps": 0,
+            "single_slot_losses": 0,
+            "missing_bursts": 0,
+            "short_event_tail": 0,
+            "max_consecutive_missing": 0
+          }
+        },
+        {
+          "drive": "D2",
+          "scenario": "IDLE_OFF",
+          "block": "drive-2",
+          "scope": "main-A-D2-IDLE_OFF-S1_20261123_151005_711567",
+          "sessions": 1,
+          "variants": {
+            "F": {
+              "windows": 30,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "HOLD": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CCW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  30,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "HOLD",
+                "CW",
+                "CCW",
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              }
+            },
+            "V": {
+              "windows": 30,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "HOLD": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CCW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  30,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "HOLD",
+                "CW",
+                "CCW",
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              }
+            },
+            "I": {
+              "windows": 30,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "HOLD": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CCW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  30,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "HOLD",
+                "CW",
+                "CCW",
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              }
+            },
+            "V_rule_shadow": {
+              "windows": 30,
+              "balanced_accuracy": null,
+              "warnings": 0,
+              "warning_rate": 0.0,
+              "class_recall": {
+                "OFF": {
+                  "correct": 30,
+                  "total": 30,
+                  "recall": 1.0
+                },
+                "HOLD": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "CCW": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                },
+                "REV": {
+                  "correct": 0,
+                  "total": 0,
+                  "recall": null
+                }
+              },
+              "confusion_matrix": [
+                [
+                  30,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "absent_classes": [
+                "HOLD",
+                "CW",
+                "CCW",
+                "REV"
+              ],
+              "loss_pp": null,
+              "gate": "undefined",
+              "violations": null,
+              "events": {
+                "2": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                },
+                "3": {
+                  "targets": 0,
+                  "hits": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "outside_interval": 0,
+                  "duplicates": 0,
+                  "wrong_direction": 0,
+                  "recall": null,
+                  "precision": null,
+                  "median_ms": null,
+                  "p95_ms": null,
+                  "cw_targets": 0,
+                  "cw_hits": 0,
+                  "ccw_targets": 0,
+                  "ccw_hits": 0,
+                  "unscored_targets": 0,
+                  "incomplete_sessions": []
+                }
+              }
+            }
+          },
+          "incomplete_sessions": [],
+          "coverage": {
+            "planned_cycles": 600,
+            "received_cycles": 600,
+            "missing_cycles": 0,
+            "bad_rows": 0,
+            "fault_rows": 0,
+            "long_time_gaps": 0,
+            "single_slot_losses": 0,
+            "missing_bursts": 0,
+            "short_event_tail": 0,
+            "max_consecutive_missing": 0
+          }
+        }
+      ]
+    }
+  },
+  "paired_session_ci95_pp": {}
+}

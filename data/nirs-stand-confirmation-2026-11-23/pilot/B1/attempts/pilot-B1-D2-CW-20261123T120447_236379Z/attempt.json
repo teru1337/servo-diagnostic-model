@@ -1,0 +1,19 @@
+{
+  "trial": {
+    "trial_id": "pilot-B1-D2-CW",
+    "phase": "pilot",
+    "series": "B1",
+    "drive": "D2",
+    "port": "eth1",
+    "scenario": "REV_300",
+    "shift": "pilot",
+    "profile": "V",
+    "planned_cycles": 600,
+    "target_rpm": 300,
+    "matched_group": "pilot-B1-D2-CW",
+    "order": 1
+  },
+  "setup_id": "setup-e6e706eed21513d6",
+  "operator": "Оператор стенда",
+  "started_utc": "20261123T120447_236379Z"
+}

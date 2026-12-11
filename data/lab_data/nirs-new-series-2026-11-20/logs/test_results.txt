@@ -1,0 +1,4 @@
+NIRS and affected connection/export/session tests: 48 passed in 3.57 s.
+Full suite before three added NIRS checks: 58 passed, 1 failed.
+Known unrelated failure: test_pid_fine_motion.py::test_near_target_uses_short_minimum_tilt_then_coasts. Reproduced separately with the original backed-up EtherCAT driver, 1 failed in 0.21 s.
+Added SIGINT cleanup protection; all affected-module tests: 49 passed in 3.59 s.

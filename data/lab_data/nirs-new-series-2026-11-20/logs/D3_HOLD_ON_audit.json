@@ -1,0 +1,105 @@
+{
+  "operator_confirmation": "logs/operator_confirmation.json; global confirmation of mapping, modes and readiness",
+  "sessions": [
+    {
+      "session_id": "D3_HOLD_ON_NEW_R01_20261120_155158_642321",
+      "sample_count": 599,
+      "all_operation_enabled": true,
+      "faults": 0,
+      "error_codes": [
+        0
+      ],
+      "velocity_range_rpm": [
+        0.0,
+        0.0
+      ],
+      "statuswords": [
+        1591
+      ],
+      "events": [
+        {
+          "ts": "1795179121.9153242",
+          "event": "recording_start",
+          "target_rpm": "0"
+        },
+        {
+          "ts": "1795179181.9054978",
+          "event": "recording_end",
+          "target_rpm": "0"
+        },
+        {
+          "ts": "1795179181.9155927",
+          "event": "servo_off",
+          "target_rpm": "0"
+        }
+      ]
+    },
+    {
+      "session_id": "D3_HOLD_ON_NEW_R02_20261120_155302_265282",
+      "sample_count": 599,
+      "all_operation_enabled": true,
+      "faults": 0,
+      "error_codes": [
+        0
+      ],
+      "velocity_range_rpm": [
+        0.0,
+        0.0
+      ],
+      "statuswords": [
+        1591
+      ],
+      "events": [
+        {
+          "ts": "1795179185.5338917",
+          "event": "recording_start",
+          "target_rpm": "0"
+        },
+        {
+          "ts": "1795179245.5252516",
+          "event": "recording_end",
+          "target_rpm": "0"
+        },
+        {
+          "ts": "1795179245.535346",
+          "event": "servo_off",
+          "target_rpm": "0"
+        }
+      ]
+    },
+    {
+      "session_id": "D3_HOLD_ON_NEW_R03_20261120_155405_920771",
+      "sample_count": 599,
+      "all_operation_enabled": true,
+      "faults": 0,
+      "error_codes": [
+        0
+      ],
+      "velocity_range_rpm": [
+        0.0,
+        0.0
+      ],
+      "statuswords": [
+        1591
+      ],
+      "events": [
+        {
+          "ts": "1795179249.1856248",
+          "event": "recording_start",
+          "target_rpm": "0"
+        },
+        {
+          "ts": "1795179309.17124",
+          "event": "recording_end",
+          "target_rpm": "0"
+        },
+        {
+          "ts": "1795179309.181363",
+          "event": "servo_off",
+          "target_rpm": "0"
+        }
+      ]
+    }
+  ],
+  "separate_per_session_operator_signature": false
+}

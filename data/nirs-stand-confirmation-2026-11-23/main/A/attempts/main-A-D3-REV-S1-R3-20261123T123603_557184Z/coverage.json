@@ -1,0 +1,20 @@
+{
+  "planned_cycles": 600,
+  "received_cycles": 600,
+  "missing_cycles": 0,
+  "bad_rows": 0,
+  "fault_rows": 0,
+  "long_time_gaps": 0,
+  "single_slot_losses": 0,
+  "missing_bursts": 0,
+  "max_consecutive_missing": 0,
+  "short_event_tail": 0,
+  "complete": true,
+  "reversal_phase_after_first_sample_s": [
+    1.9361581960001786,
+    1.9363555099998848,
+    1.9365265100004763,
+    1.9361763320002865,
+    1.936214266999741
+  ]
+}

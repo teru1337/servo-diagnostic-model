@@ -1,0 +1,19 @@
+{
+  "trial": {
+    "trial_id": "pilot-A-D2-HOLD_ON",
+    "phase": "pilot",
+    "series": "A",
+    "drive": "D2",
+    "port": "eth1",
+    "scenario": "HOLD_ON",
+    "shift": "pilot",
+    "profile": "F9",
+    "planned_cycles": 100,
+    "target_rpm": 0,
+    "matched_group": "pilot-A-D2-HOLD_ON",
+    "order": 1
+  },
+  "setup_id": "setup-e6e706eed21513d6",
+  "operator": "Оператор стенда",
+  "started_utc": "20261123T120243_683660Z"
+}

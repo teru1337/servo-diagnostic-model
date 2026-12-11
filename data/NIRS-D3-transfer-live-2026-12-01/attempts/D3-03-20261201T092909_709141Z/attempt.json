@@ -1,0 +1,14 @@
+{
+  "trial_id": "D3-03",
+  "block": "1",
+  "drive": "D3",
+  "scenario": "CW_300",
+  "start_rpm": "300",
+  "phase_ms": "",
+  "profile": "F9",
+  "period_ms": "100",
+  "planned_cycles": "600",
+  "shift": "block-1",
+  "started_utc": "20261201T092909_709141Z",
+  "setup_id": "2a1cb51cf820243b"
+}

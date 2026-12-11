@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "events": {
+    "targets": 20,
+    "hits": 20,
+    "missed": 0,
+    "extra": 0
+  },
+  "rev_windows": {
+    "correct": 20,
+    "missed": 0,
+    "extra": 0
+  },
+  "late_link_candidates": 0,
+  "consumer_errors": [],
+  "deadlines": {
+    "limit_ms": 300.0,
+    "windows": 120,
+    "queue_late": 0,
+    "queue_max_ms": 250.305409,
+    "consumer": {
+      "received": 120,
+      "missing": 0,
+      "late": 0,
+      "max_ms": 254.684687,
+      "passed": true
+    }
+  }
+}

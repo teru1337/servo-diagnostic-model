@@ -1,0 +1,38 @@
+[D1_IDLE_OFF_NEW_R02] подключение eth0, режим pp
+Slaves found: 1
+[0] name=ASDA-B3-E CoE Drive, man=0x1dd, id=0x6080
+[ethercat] slave 0: MoO set to 1
+EtherCAT OP reached, PDO pump started.
+[telemetry] started, db=/home/test/Документы/ChatGPT/Статья по предективке привода/nirs-new-series-2026-11-20/A/D1/raw/D1_IDLE_OFF_NEW_R02_20261120_153946_117147.sqlite3, period=0.1s
+[telemetry] monitor 0x2011 <- 14
+[telemetry] monitor 0x2012 <- 16
+[telemetry] tracking 12 signals: ['statusword', 'mode_display', 'position', 'velocity', 'torque', 'current', 'error_code', 'rated_current', 'rated_torque', 'max_motor_speed', 'dc_bus_voltage', 'drive_temp']
+[telemetry] stopped
+[ethercat] adapter released (waited 321 ms)
+[D1_IDLE_OFF_NEW_R02] CSV: /home/test/Документы/ChatGPT/Статья по предективке привода/nirs-new-series-2026-11-20/A/D1/exports/telemetry_D1_IDLE_OFF_NEW_R02_20261120_153946_117147.csv (599 строк)
+[D1_IDLE_OFF_NEW_R02] статус=ok, журнал=/home/test/Документы/ChatGPT/Статья по предективке привода/nirs-new-series-2026-11-20/A/D1/experiments.csv
+[D1_IDLE_OFF_NEW_R03] подключение eth0, режим pp
+Slaves found: 1
+[0] name=ASDA-B3-E CoE Drive, man=0x1dd, id=0x6080
+[ethercat] slave 0: MoO set to 1
+EtherCAT OP reached, PDO pump started.
+[telemetry] started, db=/home/test/Документы/ChatGPT/Статья по предективке привода/nirs-new-series-2026-11-20/A/D1/raw/D1_IDLE_OFF_NEW_R03_20261120_154046_764985.sqlite3, period=0.1s
+[telemetry] monitor 0x2011 <- 14
+[telemetry] monitor 0x2012 <- 16
+[telemetry] tracking 12 signals: ['statusword', 'mode_display', 'position', 'velocity', 'torque', 'current', 'error_code', 'rated_current', 'rated_torque', 'max_motor_speed', 'dc_bus_voltage', 'drive_temp']
+[telemetry] stopped
+Traceback (most recent call last):
+  File "/home/test/Документы/ChatGPT/Статья по предективке привода/nirs-new-series-2026-11-20/collector/run_new_series.py", line 181, in <module>
+    elif args.worker:worker(args.worker)
+                     ^^^^^^^^^^^^^^^^^^^
+  File "/home/test/Документы/ChatGPT/Статья по предективке привода/nirs-new-series-2026-11-20/collector/run_new_series.py", line 136, in worker
+    for case in cases: record(case,'A',drive)
+                       ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/test/Документы/ChatGPT/Статья по предективке привода/nirs-new-series-2026-11-20/collector/run_new_series.py", line 102, in record
+    code,session_id=run_case(case,output_dir=output,operator='User confirmed in Codex chat 2026-11-20',
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/test/Документы/ChatGPT/Статья по предективке привода/nirs-new-series-2026-11-20/collector/tools/collect_three_drive_sessions.py", line 309, in run_case
+    ethercat_driver.close_ethercat_controller(ctrl)
+  File "/home/test/Документы/ChatGPT/Статья по предективке привода/nirs-new-series-2026-11-20/collector/core/ethercat_driver.py", line 376, in close_ethercat_controller
+    time.sleep(min(0.3, max(0.0, deadline - time.time())))
+KeyboardInterrupt
