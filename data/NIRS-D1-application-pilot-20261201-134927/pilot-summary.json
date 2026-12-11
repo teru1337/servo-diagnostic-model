@@ -1,0 +1,1557 @@
+{
+  "mode": "live",
+  "early_counts": {
+    "targets": 20,
+    "hits": 20,
+    "missed": 0,
+    "extra": 0
+  },
+  "rev_windows": {
+    "correct": 20,
+    "missed": 0,
+    "extra": 0
+  },
+  "event_and_window_checks_pass": true,
+  "early_command_to_publish_ms": {
+    "n": 20,
+    "p50": 1299.6088825000002,
+    "p95": 1325.3343617,
+    "max": 1325.766948
+  },
+  "final_close_to_publish_ms": {
+    "n": 120,
+    "p50": 250.123739,
+    "p95": 250.21864194999998,
+    "max": 250.305409
+  },
+  "final_timer_overrun_ms": {
+    "n": 120,
+    "p50": 0.123739,
+    "p95": 0.21864195,
+    "max": 0.305409
+  },
+  "final_command_to_rev_publish_ms": {
+    "n": 20,
+    "p50": 1399.966317,
+    "p95": 1425.1160036,
+    "max": 1425.689017
+  },
+  "final_budget_ms": 300.0,
+  "final_budget_pass": true,
+  "sessions": [
+    {
+      "metadata": {
+        "session_id": "d1-725-plus_20261201_134933_959316",
+        "setup_id": "fdd52bbafa6a9f76",
+        "collector_revision": "676b25aae9e319f083ac122bf93319eb81386df75c51783c5f2ae858133c6afa",
+        "drive": "D1",
+        "profile": "V",
+        "phase_ms": 725,
+        "start_rpm": 300,
+        "period_ns": 100000000,
+        "planned_cycles": 600,
+        "adapter_sha256": "c7ff809ff0192e5a6fe02911b36d39faea90c0574aacd3422446d58010d2f62d"
+      },
+      "early": {
+        "targets": 5,
+        "hits": 5,
+        "missed": 0,
+        "extra": 0,
+        "outside_interval": 0,
+        "duplicates": 0,
+        "wrong_direction": 0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "median_ms": 1275.088189,
+        "p95_ms": 1275.2382346,
+        "cw_targets": 2,
+        "cw_hits": 2,
+        "ccw_targets": 3,
+        "ccw_hits": 3,
+        "max_ms": 1275.250142
+      },
+      "early_delays_ms": [
+        1275.088189,
+        1275.190605,
+        1275.250142,
+        1274.951536,
+        1274.948094
+      ],
+      "late_link_candidates": [],
+      "rev_windows": {
+        "correct": 5,
+        "missed": 0,
+        "extra": 0
+      },
+      "final_close_to_publish_ms": {
+        "n": 30,
+        "p50": 250.121713,
+        "p95": 250.20426149999997,
+        "max": 250.248194
+      },
+      "final_timer_overrun_ms": {
+        "n": 30,
+        "p50": 0.121713,
+        "p95": 0.2042615,
+        "max": 0.248194
+      },
+      "final_command_to_rev_publish_ms": {
+        "n": 5,
+        "p50": 1425.032254,
+        "p95": 1425.0805608,
+        "max": 1425.085845
+      },
+      "rev_window_delays_ms": [
+        1425.059424,
+        1425.032254,
+        1424.195846,
+        1425.085845,
+        1424.10869
+      ],
+      "windows": [
+        {
+          "start_slot": 1,
+          "prediction": "CW",
+          "window_close_ns": 6942641672250,
+          "window_due_ns": 6942891672250,
+          "window_published_ns": 6942891860765,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.188515,
+          "timer_overrun_ms": 0.188515
+        },
+        {
+          "start_slot": 21,
+          "prediction": "CW",
+          "window_close_ns": 6944640839947,
+          "window_due_ns": 6944890839947,
+          "window_published_ns": 6944890968021,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.128074,
+          "timer_overrun_ms": 0.128074
+        },
+        {
+          "start_slot": 41,
+          "prediction": "CW",
+          "window_close_ns": 6946641615905,
+          "window_due_ns": 6946891615905,
+          "window_published_ns": 6946891737782,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.121877,
+          "timer_overrun_ms": 0.121877
+        },
+        {
+          "start_slot": 61,
+          "prediction": "CW",
+          "window_close_ns": 6948641662984,
+          "window_due_ns": 6948891662984,
+          "window_published_ns": 6948891757498,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.094514,
+          "timer_overrun_ms": 0.094514
+        },
+        {
+          "start_slot": 81,
+          "prediction": "CW",
+          "window_close_ns": 6950641625447,
+          "window_due_ns": 6950891625447,
+          "window_published_ns": 6950891761488,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.136041,
+          "timer_overrun_ms": 0.136041
+        },
+        {
+          "start_slot": 101,
+          "prediction": "REV",
+          "window_close_ns": 6952641647126,
+          "window_due_ns": 6952891647126,
+          "window_published_ns": 6952891772701,
+          "original_label": "REV",
+          "close_to_publish_ms": 250.125575,
+          "timer_overrun_ms": 0.125575,
+          "command_to_rev_publish_ms": 1425.059424
+        },
+        {
+          "start_slot": 121,
+          "prediction": "CCW",
+          "window_close_ns": 6954641566624,
+          "window_due_ns": 6954891566624,
+          "window_published_ns": 6954891688649,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.122025,
+          "timer_overrun_ms": 0.122025
+        },
+        {
+          "start_slot": 141,
+          "prediction": "CCW",
+          "window_close_ns": 6956641671145,
+          "window_due_ns": 6956891671145,
+          "window_published_ns": 6956891760583,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.089438,
+          "timer_overrun_ms": 0.089438
+        },
+        {
+          "start_slot": 161,
+          "prediction": "CCW",
+          "window_close_ns": 6958641597408,
+          "window_due_ns": 6958891597408,
+          "window_published_ns": 6958891730561,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.133153,
+          "timer_overrun_ms": 0.133153
+        },
+        {
+          "start_slot": 181,
+          "prediction": "CCW",
+          "window_close_ns": 6960641665080,
+          "window_due_ns": 6960891665080,
+          "window_published_ns": 6960891762574,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.097494,
+          "timer_overrun_ms": 0.097494
+        },
+        {
+          "start_slot": 201,
+          "prediction": "REV",
+          "window_close_ns": 6962641597942,
+          "window_due_ns": 6962891597942,
+          "window_published_ns": 6962891737650,
+          "original_label": "REV",
+          "close_to_publish_ms": 250.139708,
+          "timer_overrun_ms": 0.139708,
+          "command_to_rev_publish_ms": 1425.032254
+        },
+        {
+          "start_slot": 221,
+          "prediction": "CW",
+          "window_close_ns": 6964641630358,
+          "window_due_ns": 6964891630358,
+          "window_published_ns": 6964891756897,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.126539,
+          "timer_overrun_ms": 0.126539
+        },
+        {
+          "start_slot": 241,
+          "prediction": "CW",
+          "window_close_ns": 6966641812409,
+          "window_due_ns": 6966891812409,
+          "window_published_ns": 6966891930024,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.117615,
+          "timer_overrun_ms": 0.117615
+        },
+        {
+          "start_slot": 261,
+          "prediction": "CW",
+          "window_close_ns": 6968641823189,
+          "window_due_ns": 6968891823189,
+          "window_published_ns": 6968891921292,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.098103,
+          "timer_overrun_ms": 0.098103
+        },
+        {
+          "start_slot": 281,
+          "prediction": "CW",
+          "window_close_ns": 6970640812736,
+          "window_due_ns": 6970890812736,
+          "window_published_ns": 6970890900070,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.087334,
+          "timer_overrun_ms": 0.087334
+        },
+        {
+          "start_slot": 301,
+          "prediction": "REV",
+          "window_close_ns": 6972640801814,
+          "window_due_ns": 6972890801814,
+          "window_published_ns": 6972890891981,
+          "original_label": "REV",
+          "close_to_publish_ms": 250.090167,
+          "timer_overrun_ms": 0.090167,
+          "command_to_rev_publish_ms": 1424.195846
+        },
+        {
+          "start_slot": 321,
+          "prediction": "CCW",
+          "window_close_ns": 6974641628628,
+          "window_due_ns": 6974891628628,
+          "window_published_ns": 6974891743291,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.114663,
+          "timer_overrun_ms": 0.114663
+        },
+        {
+          "start_slot": 341,
+          "prediction": "CCW",
+          "window_close_ns": 6976641596875,
+          "window_due_ns": 6976891596875,
+          "window_published_ns": 6976891845069,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.248194,
+          "timer_overrun_ms": 0.248194
+        },
+        {
+          "start_slot": 361,
+          "prediction": "CCW",
+          "window_close_ns": 6978640844191,
+          "window_due_ns": 6978890844191,
+          "window_published_ns": 6978890967915,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.123724,
+          "timer_overrun_ms": 0.123724
+        },
+        {
+          "start_slot": 381,
+          "prediction": "CCW",
+          "window_close_ns": 6980641683467,
+          "window_due_ns": 6980891683467,
+          "window_published_ns": 6980891802695,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.119228,
+          "timer_overrun_ms": 0.119228
+        },
+        {
+          "start_slot": 401,
+          "prediction": "REV",
+          "window_close_ns": 6982641695607,
+          "window_due_ns": 6982891695607,
+          "window_published_ns": 6982891817156,
+          "original_label": "REV",
+          "close_to_publish_ms": 250.121549,
+          "timer_overrun_ms": 0.121549,
+          "command_to_rev_publish_ms": 1425.085845
+        },
+        {
+          "start_slot": 421,
+          "prediction": "CW",
+          "window_close_ns": 6984641764368,
+          "window_due_ns": 6984891764368,
+          "window_published_ns": 6984891883693,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.119325,
+          "timer_overrun_ms": 0.119325
+        },
+        {
+          "start_slot": 441,
+          "prediction": "CW",
+          "window_close_ns": 6986640858832,
+          "window_due_ns": 6986890858832,
+          "window_published_ns": 6986890947348,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.088516,
+          "timer_overrun_ms": 0.088516
+        },
+        {
+          "start_slot": 461,
+          "prediction": "CW",
+          "window_close_ns": 6988641692436,
+          "window_due_ns": 6988891692436,
+          "window_published_ns": 6988891784914,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.092478,
+          "timer_overrun_ms": 0.092478
+        },
+        {
+          "start_slot": 481,
+          "prediction": "CW",
+          "window_close_ns": 6990641648989,
+          "window_due_ns": 6990891648989,
+          "window_published_ns": 6990891733356,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.084367,
+          "timer_overrun_ms": 0.084367
+        },
+        {
+          "start_slot": 501,
+          "prediction": "REV",
+          "window_close_ns": 6992640845592,
+          "window_due_ns": 6992890845592,
+          "window_published_ns": 6992891007463,
+          "original_label": "REV",
+          "close_to_publish_ms": 250.161871,
+          "timer_overrun_ms": 0.161871,
+          "command_to_rev_publish_ms": 1424.10869
+        },
+        {
+          "start_slot": 521,
+          "prediction": "CCW",
+          "window_close_ns": 6994641810666,
+          "window_due_ns": 6994891810666,
+          "window_published_ns": 6994891896835,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.086169,
+          "timer_overrun_ms": 0.086169
+        },
+        {
+          "start_slot": 541,
+          "prediction": "CCW",
+          "window_close_ns": 6996641675003,
+          "window_due_ns": 6996891675003,
+          "window_published_ns": 6996891831234,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.156231,
+          "timer_overrun_ms": 0.156231
+        },
+        {
+          "start_slot": 561,
+          "prediction": "CCW",
+          "window_close_ns": 6998641535848,
+          "window_due_ns": 6998891535848,
+          "window_published_ns": 6998891752993,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.217145,
+          "timer_overrun_ms": 0.217145
+        },
+        {
+          "start_slot": 581,
+          "prediction": "CCW",
+          "window_close_ns": 7000641610136,
+          "window_due_ns": 7000891610136,
+          "window_published_ns": 7000891736104,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.125968,
+          "timer_overrun_ms": 0.125968
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "session_id": "d1-775-minus_20261201_135035_931889",
+        "setup_id": "fdd52bbafa6a9f76",
+        "collector_revision": "676b25aae9e319f083ac122bf93319eb81386df75c51783c5f2ae858133c6afa",
+        "drive": "D1",
+        "profile": "V",
+        "phase_ms": 775,
+        "start_rpm": -300,
+        "period_ns": 100000000,
+        "planned_cycles": 600,
+        "adapter_sha256": "c7ff809ff0192e5a6fe02911b36d39faea90c0574aacd3422446d58010d2f62d"
+      },
+      "early": {
+        "targets": 5,
+        "hits": 5,
+        "missed": 0,
+        "extra": 0,
+        "outside_interval": 0,
+        "duplicates": 0,
+        "wrong_direction": 0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "median_ms": 1324.940644,
+        "p95_ms": 1325.2827038,
+        "cw_targets": 3,
+        "cw_hits": 3,
+        "ccw_targets": 2,
+        "ccw_hits": 2,
+        "max_ms": 1325.311594
+      },
+      "early_delays_ms": [
+        1324.940644,
+        1324.837668,
+        1325.167143,
+        1324.315788,
+        1325.311594
+      ],
+      "late_link_candidates": [],
+      "rev_windows": {
+        "correct": 5,
+        "missed": 0,
+        "extra": 0
+      },
+      "final_close_to_publish_ms": {
+        "n": 30,
+        "p50": 250.12413800000002,
+        "p95": 250.20274915,
+        "max": 250.206452
+      },
+      "final_timer_overrun_ms": {
+        "n": 30,
+        "p50": 0.124138,
+        "p95": 0.20274915,
+        "max": 0.206452
+      },
+      "final_command_to_rev_publish_ms": {
+        "n": 5,
+        "p50": 1374.295403,
+        "p95": 1375.0344897999998,
+        "max": 1375.071772
+      },
+      "rev_window_delays_ms": [
+        1374.157961,
+        1374.885361,
+        1374.216386,
+        1374.295403,
+        1375.071772
+      ],
+      "windows": [
+        {
+          "start_slot": 1,
+          "prediction": "CCW",
+          "window_close_ns": 7004531833344,
+          "window_due_ns": 7004781833344,
+          "window_published_ns": 7004781955736,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.122392,
+          "timer_overrun_ms": 0.122392
+        },
+        {
+          "start_slot": 21,
+          "prediction": "CCW",
+          "window_close_ns": 7006532677830,
+          "window_due_ns": 7006782677830,
+          "window_published_ns": 7006782843236,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.165406,
+          "timer_overrun_ms": 0.165406
+        },
+        {
+          "start_slot": 41,
+          "prediction": "CCW",
+          "window_close_ns": 7008532830149,
+          "window_due_ns": 7008782830149,
+          "window_published_ns": 7008783013198,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.183049,
+          "timer_overrun_ms": 0.183049
+        },
+        {
+          "start_slot": 61,
+          "prediction": "CCW",
+          "window_close_ns": 7010532655565,
+          "window_due_ns": 7010782655565,
+          "window_published_ns": 7010782779833,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.124268,
+          "timer_overrun_ms": 0.124268
+        },
+        {
+          "start_slot": 81,
+          "prediction": "CCW",
+          "window_close_ns": 7012532648535,
+          "window_due_ns": 7012782648535,
+          "window_published_ns": 7012782743597,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.095062,
+          "timer_overrun_ms": 0.095062
+        },
+        {
+          "start_slot": 101,
+          "prediction": "REV",
+          "window_close_ns": 7014531851178,
+          "window_due_ns": 7014781851178,
+          "window_published_ns": 7014781978274,
+          "original_label": "REV",
+          "close_to_publish_ms": 250.127096,
+          "timer_overrun_ms": 0.127096,
+          "command_to_rev_publish_ms": 1374.157961
+        },
+        {
+          "start_slot": 121,
+          "prediction": "CW",
+          "window_close_ns": 7016531911650,
+          "window_due_ns": 7016781911650,
+          "window_published_ns": 7016782037823,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.126173,
+          "timer_overrun_ms": 0.126173
+        },
+        {
+          "start_slot": 141,
+          "prediction": "CW",
+          "window_close_ns": 7018532554591,
+          "window_due_ns": 7018782554591,
+          "window_published_ns": 7018782646532,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.091941,
+          "timer_overrun_ms": 0.091941
+        },
+        {
+          "start_slot": 161,
+          "prediction": "CW",
+          "window_close_ns": 7020532725036,
+          "window_due_ns": 7020782725036,
+          "window_published_ns": 7020782849569,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.124533,
+          "timer_overrun_ms": 0.124533
+        },
+        {
+          "start_slot": 181,
+          "prediction": "CW",
+          "window_close_ns": 7022532603815,
+          "window_due_ns": 7022782603815,
+          "window_published_ns": 7022782752428,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.148613,
+          "timer_overrun_ms": 0.148613
+        },
+        {
+          "start_slot": 201,
+          "prediction": "REV",
+          "window_close_ns": 7024531796011,
+          "window_due_ns": 7024781796011,
+          "window_published_ns": 7024781889982,
+          "original_label": "REV",
+          "close_to_publish_ms": 250.093971,
+          "timer_overrun_ms": 0.093971,
+          "command_to_rev_publish_ms": 1374.885361
+        },
+        {
+          "start_slot": 221,
+          "prediction": "CCW",
+          "window_close_ns": 7026531836611,
+          "window_due_ns": 7026781836611,
+          "window_published_ns": 7026781960263,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.123652,
+          "timer_overrun_ms": 0.123652
+        },
+        {
+          "start_slot": 241,
+          "prediction": "CCW",
+          "window_close_ns": 7028532636417,
+          "window_due_ns": 7028782636417,
+          "window_published_ns": 7028782726980,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.090563,
+          "timer_overrun_ms": 0.090563
+        },
+        {
+          "start_slot": 261,
+          "prediction": "CCW",
+          "window_close_ns": 7030532483535,
+          "window_due_ns": 7030782483535,
+          "window_published_ns": 7030782687703,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.204168,
+          "timer_overrun_ms": 0.204168
+        },
+        {
+          "start_slot": 281,
+          "prediction": "CCW",
+          "window_close_ns": 7032532802813,
+          "window_due_ns": 7032782802813,
+          "window_published_ns": 7032782897080,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.094267,
+          "timer_overrun_ms": 0.094267
+        },
+        {
+          "start_slot": 301,
+          "prediction": "REV",
+          "window_close_ns": 7034531887574,
+          "window_due_ns": 7034781887574,
+          "window_published_ns": 7034782017440,
+          "original_label": "REV",
+          "close_to_publish_ms": 250.129866,
+          "timer_overrun_ms": 0.129866,
+          "command_to_rev_publish_ms": 1374.216386
+        },
+        {
+          "start_slot": 321,
+          "prediction": "CW",
+          "window_close_ns": 7036532689003,
+          "window_due_ns": 7036782689003,
+          "window_published_ns": 7036782895455,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.206452,
+          "timer_overrun_ms": 0.206452
+        },
+        {
+          "start_slot": 341,
+          "prediction": "CW",
+          "window_close_ns": 7038532591956,
+          "window_due_ns": 7038782591956,
+          "window_published_ns": 7038782684083,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.092127,
+          "timer_overrun_ms": 0.092127
+        },
+        {
+          "start_slot": 361,
+          "prediction": "CW",
+          "window_close_ns": 7040531877696,
+          "window_due_ns": 7040781877696,
+          "window_published_ns": 7040782001268,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.123572,
+          "timer_overrun_ms": 0.123572
+        },
+        {
+          "start_slot": 381,
+          "prediction": "CW",
+          "window_close_ns": 7042531837858,
+          "window_due_ns": 7042781837858,
+          "window_published_ns": 7042781978881,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.141023,
+          "timer_overrun_ms": 0.141023
+        },
+        {
+          "start_slot": 401,
+          "prediction": "REV",
+          "window_close_ns": 7044531867471,
+          "window_due_ns": 7044781867471,
+          "window_published_ns": 7044782068486,
+          "original_label": "REV",
+          "close_to_publish_ms": 250.201015,
+          "timer_overrun_ms": 0.201015,
+          "command_to_rev_publish_ms": 1374.295403
+        },
+        {
+          "start_slot": 421,
+          "prediction": "CCW",
+          "window_close_ns": 7046531895478,
+          "window_due_ns": 7046781895478,
+          "window_published_ns": 7046781993823,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.098345,
+          "timer_overrun_ms": 0.098345
+        },
+        {
+          "start_slot": 441,
+          "prediction": "CCW",
+          "window_close_ns": 7048532617678,
+          "window_due_ns": 7048782617678,
+          "window_published_ns": 7048782708797,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.091119,
+          "timer_overrun_ms": 0.091119
+        },
+        {
+          "start_slot": 461,
+          "prediction": "CCW",
+          "window_close_ns": 7050532725036,
+          "window_due_ns": 7050782725036,
+          "window_published_ns": 7050782849452,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.124416,
+          "timer_overrun_ms": 0.124416
+        },
+        {
+          "start_slot": 481,
+          "prediction": "CCW",
+          "window_close_ns": 7052531875680,
+          "window_due_ns": 7052781875680,
+          "window_published_ns": 7052781999321,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.123641,
+          "timer_overrun_ms": 0.123641
+        },
+        {
+          "start_slot": 501,
+          "prediction": "REV",
+          "window_close_ns": 7054532668754,
+          "window_due_ns": 7054782668754,
+          "window_published_ns": 7054782793437,
+          "original_label": "REV",
+          "close_to_publish_ms": 250.124683,
+          "timer_overrun_ms": 0.124683,
+          "command_to_rev_publish_ms": 1375.071772
+        },
+        {
+          "start_slot": 521,
+          "prediction": "CW",
+          "window_close_ns": 7056532874779,
+          "window_due_ns": 7056782874779,
+          "window_published_ns": 7056782965595,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.090816,
+          "timer_overrun_ms": 0.090816
+        },
+        {
+          "start_slot": 541,
+          "prediction": "CW",
+          "window_close_ns": 7058532643306,
+          "window_due_ns": 7058782643306,
+          "window_published_ns": 7058782772065,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.128759,
+          "timer_overrun_ms": 0.128759
+        },
+        {
+          "start_slot": 561,
+          "prediction": "CW",
+          "window_close_ns": 7060532622765,
+          "window_due_ns": 7060782622765,
+          "window_published_ns": 7060782717904,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.095139,
+          "timer_overrun_ms": 0.095139
+        },
+        {
+          "start_slot": 581,
+          "prediction": "CW",
+          "window_close_ns": 7062531912229,
+          "window_due_ns": 7062781912229,
+          "window_published_ns": 7062782036237,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.124008,
+          "timer_overrun_ms": 0.124008
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "session_id": "d1-775-plus_20261201_135137_763819",
+        "setup_id": "fdd52bbafa6a9f76",
+        "collector_revision": "676b25aae9e319f083ac122bf93319eb81386df75c51783c5f2ae858133c6afa",
+        "drive": "D1",
+        "profile": "V",
+        "phase_ms": 775,
+        "start_rpm": 300,
+        "period_ns": 100000000,
+        "planned_cycles": 600,
+        "adapter_sha256": "c7ff809ff0192e5a6fe02911b36d39faea90c0574aacd3422446d58010d2f62d"
+      },
+      "early": {
+        "targets": 5,
+        "hits": 5,
+        "missed": 0,
+        "extra": 0,
+        "outside_interval": 0,
+        "duplicates": 0,
+        "wrong_direction": 0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "median_ms": 1325.0796,
+        "p95_ms": 1325.641419,
+        "cw_targets": 2,
+        "cw_hits": 2,
+        "ccw_targets": 3,
+        "ccw_hits": 3,
+        "max_ms": 1325.766948
+      },
+      "early_delays_ms": [
+        1325.000819,
+        1325.766948,
+        1323.967623,
+        1325.139303,
+        1325.0796
+      ],
+      "late_link_candidates": [],
+      "rev_windows": {
+        "correct": 5,
+        "missed": 0,
+        "extra": 0
+      },
+      "final_close_to_publish_ms": {
+        "n": 30,
+        "p50": 250.1251725,
+        "p95": 250.24310169999998,
+        "max": 250.302333
+      },
+      "final_timer_overrun_ms": {
+        "n": 30,
+        "p50": 0.1251725,
+        "p95": 0.24310170000000003,
+        "max": 0.302333
+      },
+      "final_command_to_rev_publish_ms": {
+        "n": 5,
+        "p50": 1374.977717,
+        "p95": 1375.8899686,
+        "max": 1375.895064
+      },
+      "rev_window_delays_ms": [
+        1375.869587,
+        1374.977717,
+        1374.032479,
+        1375.895064,
+        1374.972462
+      ],
+      "windows": [
+        {
+          "start_slot": 1,
+          "prediction": "CW",
+          "window_close_ns": 7066366786724,
+          "window_due_ns": 7066616786724,
+          "window_published_ns": 7066616875934,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.08921,
+          "timer_overrun_ms": 0.08921
+        },
+        {
+          "start_slot": 21,
+          "prediction": "CW",
+          "window_close_ns": 7068366782912,
+          "window_due_ns": 7068616782912,
+          "window_published_ns": 7068616906050,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.123138,
+          "timer_overrun_ms": 0.123138
+        },
+        {
+          "start_slot": 41,
+          "prediction": "CW",
+          "window_close_ns": 7070367556793,
+          "window_due_ns": 7070617556793,
+          "window_published_ns": 7070617728600,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.171807,
+          "timer_overrun_ms": 0.171807
+        },
+        {
+          "start_slot": 61,
+          "prediction": "CW",
+          "window_close_ns": 7072366805781,
+          "window_due_ns": 7072616805781,
+          "window_published_ns": 7072616928138,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.122357,
+          "timer_overrun_ms": 0.122357
+        },
+        {
+          "start_slot": 81,
+          "prediction": "CW",
+          "window_close_ns": 7074366804523,
+          "window_due_ns": 7074616804523,
+          "window_published_ns": 7074616932063,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.12754,
+          "timer_overrun_ms": 0.12754
+        },
+        {
+          "start_slot": 101,
+          "prediction": "REV",
+          "window_close_ns": 7076367661312,
+          "window_due_ns": 7076617661312,
+          "window_published_ns": 7076617816982,
+          "original_label": "REV",
+          "close_to_publish_ms": 250.15567,
+          "timer_overrun_ms": 0.15567,
+          "command_to_rev_publish_ms": 1375.869587
+        },
+        {
+          "start_slot": 121,
+          "prediction": "CCW",
+          "window_close_ns": 7078367842848,
+          "window_due_ns": 7078617842848,
+          "window_published_ns": 7078617989633,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.146785,
+          "timer_overrun_ms": 0.146785
+        },
+        {
+          "start_slot": 141,
+          "prediction": "CCW",
+          "window_close_ns": 7080366793758,
+          "window_due_ns": 7080616793758,
+          "window_published_ns": 7080616887581,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.093823,
+          "timer_overrun_ms": 0.093823
+        },
+        {
+          "start_slot": 161,
+          "prediction": "CCW",
+          "window_close_ns": 7082366756223,
+          "window_due_ns": 7082616756223,
+          "window_published_ns": 7082616848350,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.092127,
+          "timer_overrun_ms": 0.092127
+        },
+        {
+          "start_slot": 181,
+          "prediction": "CCW",
+          "window_close_ns": 7084367666120,
+          "window_due_ns": 7084617666120,
+          "window_published_ns": 7084617848186,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.182066,
+          "timer_overrun_ms": 0.182066
+        },
+        {
+          "start_slot": 201,
+          "prediction": "REV",
+          "window_close_ns": 7086366847618,
+          "window_due_ns": 7086616847618,
+          "window_published_ns": 7086616976952,
+          "original_label": "REV",
+          "close_to_publish_ms": 250.129334,
+          "timer_overrun_ms": 0.129334,
+          "command_to_rev_publish_ms": 1374.977717
+        },
+        {
+          "start_slot": 221,
+          "prediction": "CW",
+          "window_close_ns": 7088366843279,
+          "window_due_ns": 7088616843279,
+          "window_published_ns": 7088616933376,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.090097,
+          "timer_overrun_ms": 0.090097
+        },
+        {
+          "start_slot": 241,
+          "prediction": "CW",
+          "window_close_ns": 7090366771986,
+          "window_due_ns": 7090616771986,
+          "window_published_ns": 7090616863871,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.091885,
+          "timer_overrun_ms": 0.091885
+        },
+        {
+          "start_slot": 261,
+          "prediction": "CW",
+          "window_close_ns": 7092366895440,
+          "window_due_ns": 7092616895440,
+          "window_published_ns": 7092617018419,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.122979,
+          "timer_overrun_ms": 0.122979
+        },
+        {
+          "start_slot": 281,
+          "prediction": "CW",
+          "window_close_ns": 7094366795373,
+          "window_due_ns": 7094616795373,
+          "window_published_ns": 7094616923109,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.127736,
+          "timer_overrun_ms": 0.127736
+        },
+        {
+          "start_slot": 301,
+          "prediction": "REV",
+          "window_close_ns": 7096366879501,
+          "window_due_ns": 7096616879501,
+          "window_published_ns": 7096616975759,
+          "original_label": "REV",
+          "close_to_publish_ms": 250.096258,
+          "timer_overrun_ms": 0.096258,
+          "command_to_rev_publish_ms": 1374.032479
+        },
+        {
+          "start_slot": 321,
+          "prediction": "CCW",
+          "window_close_ns": 7098366899558,
+          "window_due_ns": 7098616899558,
+          "window_published_ns": 7098617192598,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.29304,
+          "timer_overrun_ms": 0.29304
+        },
+        {
+          "start_slot": 341,
+          "prediction": "CCW",
+          "window_close_ns": 7100366890556,
+          "window_due_ns": 7100616890556,
+          "window_published_ns": 7100617028214,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.137658,
+          "timer_overrun_ms": 0.137658
+        },
+        {
+          "start_slot": 361,
+          "prediction": "CCW",
+          "window_close_ns": 7102366826789,
+          "window_due_ns": 7102616826789,
+          "window_published_ns": 7102616969586,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.142797,
+          "timer_overrun_ms": 0.142797
+        },
+        {
+          "start_slot": 381,
+          "prediction": "CCW",
+          "window_close_ns": 7104367749800,
+          "window_due_ns": 7104617749800,
+          "window_published_ns": 7104617875885,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.126085,
+          "timer_overrun_ms": 0.126085
+        },
+        {
+          "start_slot": 401,
+          "prediction": "REV",
+          "window_close_ns": 7106367748945,
+          "window_due_ns": 7106617748945,
+          "window_published_ns": 7106617839573,
+          "original_label": "REV",
+          "close_to_publish_ms": 250.090628,
+          "timer_overrun_ms": 0.090628,
+          "command_to_rev_publish_ms": 1375.895064
+        },
+        {
+          "start_slot": 421,
+          "prediction": "CW",
+          "window_close_ns": 7108367732692,
+          "window_due_ns": 7108617732692,
+          "window_published_ns": 7108617902169,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.169477,
+          "timer_overrun_ms": 0.169477
+        },
+        {
+          "start_slot": 441,
+          "prediction": "CW",
+          "window_close_ns": 7110367654727,
+          "window_due_ns": 7110617654727,
+          "window_published_ns": 7110617746800,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.092073,
+          "timer_overrun_ms": 0.092073
+        },
+        {
+          "start_slot": 461,
+          "prediction": "CW",
+          "window_close_ns": 7112367708110,
+          "window_due_ns": 7112617708110,
+          "window_published_ns": 7112617832370,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.12426,
+          "timer_overrun_ms": 0.12426
+        },
+        {
+          "start_slot": 481,
+          "prediction": "CW",
+          "window_close_ns": 7114367906662,
+          "window_due_ns": 7114617906662,
+          "window_published_ns": 7114618041736,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.135074,
+          "timer_overrun_ms": 0.135074
+        },
+        {
+          "start_slot": 501,
+          "prediction": "REV",
+          "window_close_ns": 7116367856122,
+          "window_due_ns": 7116617856122,
+          "window_published_ns": 7116617951834,
+          "original_label": "REV",
+          "close_to_publish_ms": 250.095712,
+          "timer_overrun_ms": 0.095712,
+          "command_to_rev_publish_ms": 1374.972462
+        },
+        {
+          "start_slot": 521,
+          "prediction": "CCW",
+          "window_close_ns": 7118367800334,
+          "window_due_ns": 7118617800334,
+          "window_published_ns": 7118617923865,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.123531,
+          "timer_overrun_ms": 0.123531
+        },
+        {
+          "start_slot": 541,
+          "prediction": "CCW",
+          "window_close_ns": 7120367873520,
+          "window_due_ns": 7120617873520,
+          "window_published_ns": 7120618008038,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.134518,
+          "timer_overrun_ms": 0.134518
+        },
+        {
+          "start_slot": 561,
+          "prediction": "CCW",
+          "window_close_ns": 7122366794844,
+          "window_due_ns": 7122616794844,
+          "window_published_ns": 7122617097177,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.302333,
+          "timer_overrun_ms": 0.302333
+        },
+        {
+          "start_slot": 581,
+          "prediction": "CCW",
+          "window_close_ns": 7124366839004,
+          "window_due_ns": 7124616839004,
+          "window_published_ns": 7124616933519,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.094515,
+          "timer_overrun_ms": 0.094515
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "session_id": "d1-725-minus_20261201_135239_671893",
+        "setup_id": "fdd52bbafa6a9f76",
+        "collector_revision": "676b25aae9e319f083ac122bf93319eb81386df75c51783c5f2ae858133c6afa",
+        "drive": "D1",
+        "profile": "V",
+        "phase_ms": 725,
+        "start_rpm": -300,
+        "period_ns": 100000000,
+        "planned_cycles": 600,
+        "adapter_sha256": "c7ff809ff0192e5a6fe02911b36d39faea90c0574aacd3422446d58010d2f62d"
+      },
+      "early": {
+        "targets": 5,
+        "hits": 5,
+        "missed": 0,
+        "extra": 0,
+        "outside_interval": 0,
+        "duplicates": 0,
+        "wrong_direction": 0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "median_ms": 1274.343073,
+        "p95_ms": 1274.989321,
+        "cw_targets": 3,
+        "cw_hits": 3,
+        "ccw_targets": 2,
+        "ccw_hits": 2,
+        "max_ms": 1275.007284
+      },
+      "early_delays_ms": [
+        1274.343073,
+        1275.007284,
+        1273.326331,
+        1274.135273,
+        1274.917469
+      ],
+      "late_link_candidates": [],
+      "rev_windows": {
+        "correct": 5,
+        "missed": 0,
+        "extra": 0
+      },
+      "final_close_to_publish_ms": {
+        "n": 30,
+        "p50": 250.12383599999998,
+        "p95": 250.2719506,
+        "max": 250.305409
+      },
+      "final_timer_overrun_ms": {
+        "n": 30,
+        "p50": 0.123836,
+        "p95": 0.2719506,
+        "max": 0.305409
+      },
+      "final_command_to_rev_publish_ms": {
+        "n": 5,
+        "p50": 1424.237228,
+        "p95": 1425.4201977999999,
+        "max": 1425.689017
+      },
+      "rev_window_delays_ms": [
+        1424.344921,
+        1424.237228,
+        1424.03757,
+        1424.135949,
+        1425.689017
+      ],
+      "windows": [
+        {
+          "start_slot": 1,
+          "prediction": "CCW",
+          "window_close_ns": 7128244969268,
+          "window_due_ns": 7128494969268,
+          "window_published_ns": 7128495093022,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.123754,
+          "timer_overrun_ms": 0.123754
+        },
+        {
+          "start_slot": 21,
+          "prediction": "CCW",
+          "window_close_ns": 7130246066140,
+          "window_due_ns": 7130496066140,
+          "window_published_ns": 7130496161454,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.095314,
+          "timer_overrun_ms": 0.095314
+        },
+        {
+          "start_slot": 41,
+          "prediction": "CCW",
+          "window_close_ns": 7132245923496,
+          "window_due_ns": 7132495923496,
+          "window_published_ns": 7132496044513,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.121017,
+          "timer_overrun_ms": 0.121017
+        },
+        {
+          "start_slot": 61,
+          "prediction": "CCW",
+          "window_close_ns": 7134245795500,
+          "window_due_ns": 7134495795500,
+          "window_published_ns": 7134495888559,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.093059,
+          "timer_overrun_ms": 0.093059
+        },
+        {
+          "start_slot": 81,
+          "prediction": "CCW",
+          "window_close_ns": 7136244861228,
+          "window_due_ns": 7136494861228,
+          "window_published_ns": 7136495153524,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.292296,
+          "timer_overrun_ms": 0.292296
+        },
+        {
+          "start_slot": 101,
+          "prediction": "REV",
+          "window_close_ns": 7138244949097,
+          "window_due_ns": 7138494949097,
+          "window_published_ns": 7138495046441,
+          "original_label": "REV",
+          "close_to_publish_ms": 250.097344,
+          "timer_overrun_ms": 0.097344,
+          "command_to_rev_publish_ms": 1424.344921
+        },
+        {
+          "start_slot": 121,
+          "prediction": "CW",
+          "window_close_ns": 7140245657554,
+          "window_due_ns": 7140495657554,
+          "window_published_ns": 7140495748783,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.091229,
+          "timer_overrun_ms": 0.091229
+        },
+        {
+          "start_slot": 141,
+          "prediction": "CW",
+          "window_close_ns": 7142245759030,
+          "window_due_ns": 7142495759030,
+          "window_published_ns": 7142495884119,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.125089,
+          "timer_overrun_ms": 0.125089
+        },
+        {
+          "start_slot": 161,
+          "prediction": "CW",
+          "window_close_ns": 7144244969839,
+          "window_due_ns": 7144494969839,
+          "window_published_ns": 7144495067023,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.097184,
+          "timer_overrun_ms": 0.097184
+        },
+        {
+          "start_slot": 181,
+          "prediction": "CW",
+          "window_close_ns": 7146245867289,
+          "window_due_ns": 7146495867289,
+          "window_published_ns": 7146496059720,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.192431,
+          "timer_overrun_ms": 0.192431
+        },
+        {
+          "start_slot": 201,
+          "prediction": "REV",
+          "window_close_ns": 7148244925793,
+          "window_due_ns": 7148494925793,
+          "window_published_ns": 7148495097657,
+          "original_label": "REV",
+          "close_to_publish_ms": 250.171864,
+          "timer_overrun_ms": 0.171864,
+          "command_to_rev_publish_ms": 1424.237228
+        },
+        {
+          "start_slot": 221,
+          "prediction": "CCW",
+          "window_close_ns": 7150245618922,
+          "window_due_ns": 7150495618922,
+          "window_published_ns": 7150495747384,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.128462,
+          "timer_overrun_ms": 0.128462
+        },
+        {
+          "start_slot": 241,
+          "prediction": "CCW",
+          "window_close_ns": 7152244938691,
+          "window_due_ns": 7152494938691,
+          "window_published_ns": 7152495033778,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.095087,
+          "timer_overrun_ms": 0.095087
+        },
+        {
+          "start_slot": 261,
+          "prediction": "CCW",
+          "window_close_ns": 7154244945709,
+          "window_due_ns": 7154494945709,
+          "window_published_ns": 7154495071133,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.125424,
+          "timer_overrun_ms": 0.125424
+        },
+        {
+          "start_slot": 281,
+          "prediction": "CCW",
+          "window_close_ns": 7156244872151,
+          "window_due_ns": 7156494872151,
+          "window_published_ns": 7156494964544,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.092393,
+          "timer_overrun_ms": 0.092393
+        },
+        {
+          "start_slot": 301,
+          "prediction": "REV",
+          "window_close_ns": 7158245739386,
+          "window_due_ns": 7158495739386,
+          "window_published_ns": 7158495831018,
+          "original_label": "REV",
+          "close_to_publish_ms": 250.091632,
+          "timer_overrun_ms": 0.091632,
+          "command_to_rev_publish_ms": 1424.03757
+        },
+        {
+          "start_slot": 321,
+          "prediction": "CW",
+          "window_close_ns": 7160244924706,
+          "window_due_ns": 7160494924706,
+          "window_published_ns": 7160495048719,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.124013,
+          "timer_overrun_ms": 0.124013
+        },
+        {
+          "start_slot": 341,
+          "prediction": "CW",
+          "window_close_ns": 7162244928229,
+          "window_due_ns": 7162494928229,
+          "window_published_ns": 7162495175313,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.247084,
+          "timer_overrun_ms": 0.247084
+        },
+        {
+          "start_slot": 361,
+          "prediction": "CW",
+          "window_close_ns": 7164245700890,
+          "window_due_ns": 7164495700890,
+          "window_published_ns": 7164495825002,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.124112,
+          "timer_overrun_ms": 0.124112
+        },
+        {
+          "start_slot": 381,
+          "prediction": "CW",
+          "window_close_ns": 7166245885089,
+          "window_due_ns": 7166495885089,
+          "window_published_ns": 7166496022094,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.137005,
+          "timer_overrun_ms": 0.137005
+        },
+        {
+          "start_slot": 401,
+          "prediction": "REV",
+          "window_close_ns": 7168244865574,
+          "window_due_ns": 7168494865574,
+          "window_published_ns": 7168494990901,
+          "original_label": "REV",
+          "close_to_publish_ms": 250.125327,
+          "timer_overrun_ms": 0.125327,
+          "command_to_rev_publish_ms": 1424.135949
+        },
+        {
+          "start_slot": 421,
+          "prediction": "CCW",
+          "window_close_ns": 7170244892386,
+          "window_due_ns": 7170494892386,
+          "window_published_ns": 7170495016715,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.124329,
+          "timer_overrun_ms": 0.124329
+        },
+        {
+          "start_slot": 441,
+          "prediction": "CCW",
+          "window_close_ns": 7172244933279,
+          "window_due_ns": 7172494933279,
+          "window_published_ns": 7172495238688,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.305409,
+          "timer_overrun_ms": 0.305409
+        },
+        {
+          "start_slot": 461,
+          "prediction": "CCW",
+          "window_close_ns": 7174244949974,
+          "window_due_ns": 7174494949974,
+          "window_published_ns": 7174495072306,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.122332,
+          "timer_overrun_ms": 0.122332
+        },
+        {
+          "start_slot": 481,
+          "prediction": "CCW",
+          "window_close_ns": 7176244929148,
+          "window_due_ns": 7176494929148,
+          "window_published_ns": 7176495029682,
+          "original_label": "CCW",
+          "close_to_publish_ms": 250.100534,
+          "timer_overrun_ms": 0.100534
+        },
+        {
+          "start_slot": 501,
+          "prediction": "REV",
+          "window_close_ns": 7178245719183,
+          "window_due_ns": 7178495719183,
+          "window_published_ns": 7178495843101,
+          "original_label": "REV",
+          "close_to_publish_ms": 250.123918,
+          "timer_overrun_ms": 0.123918,
+          "command_to_rev_publish_ms": 1425.689017
+        },
+        {
+          "start_slot": 521,
+          "prediction": "CW",
+          "window_close_ns": 7180245745414,
+          "window_due_ns": 7180495745414,
+          "window_published_ns": 7180495913312,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.167898,
+          "timer_overrun_ms": 0.167898
+        },
+        {
+          "start_slot": 541,
+          "prediction": "CW",
+          "window_close_ns": 7182244907600,
+          "window_due_ns": 7182494907600,
+          "window_published_ns": 7182495029478,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.121878,
+          "timer_overrun_ms": 0.121878
+        },
+        {
+          "start_slot": 561,
+          "prediction": "CW",
+          "window_close_ns": 7184244941897,
+          "window_due_ns": 7184494941897,
+          "window_published_ns": 7184495063240,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.121343,
+          "timer_overrun_ms": 0.121343
+        },
+        {
+          "start_slot": 581,
+          "prediction": "CW",
+          "window_close_ns": 7186244928682,
+          "window_due_ns": 7186494928682,
+          "window_published_ns": 7186495021518,
+          "original_label": "CW",
+          "close_to_publish_ms": 250.092836,
+          "timer_overrun_ms": 0.092836
+        }
+      ]
+    }
+  ],
+  "inputs_sha256": {
+    "d1-725-plus.json": "3a96df26c4f8f4466a86d435325839ccfd50cea7289340755758c7d11f2367c0",
+    "d1-775-minus.json": "0f68a669dd9bb20bf4e3194c593269e81933bb2455391c2d401ba3cb245dd324",
+    "d1-775-plus.json": "94e1a751bc2bb2f39592b405b41df0aa9f1e18f2c263ea5e624a057f1925b4de",
+    "d1-725-minus.json": "071903fc6059ea90ca3c4227e4adf39360391c1d496b8405b7701d7fddab002d"
+  }
+}

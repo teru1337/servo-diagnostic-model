@@ -1,0 +1,56 @@
+{
+  "timestamp_utc": "20261201T104932_980058Z",
+  "devices": [
+    {
+      "interface": "eth1",
+      "drive": "D2",
+      "name": "ASDA-B3-E CoE Drive",
+      "vendor": 477,
+      "product": 24704,
+      "revision": 196608,
+      "serial_1018_04": 0,
+      "p3_018": 8192,
+      "statusword": 1616,
+      "error_code": 0,
+      "accel_raw": 500,
+      "decel_raw": 500,
+      "monitor_1": 14,
+      "monitor_2": 16,
+      "p3_018_x": 0
+    },
+    {
+      "interface": "eth0",
+      "drive": "D1",
+      "name": "ASDA-B3-E CoE Drive",
+      "vendor": 477,
+      "product": 24704,
+      "revision": 196608,
+      "serial_1018_04": 0,
+      "p3_018": 8192,
+      "statusword": 5712,
+      "error_code": 0,
+      "accel_raw": 10000,
+      "decel_raw": 10000,
+      "monitor_1": 14,
+      "monitor_2": 16,
+      "p3_018_x": 0
+    },
+    {
+      "interface": "eth3",
+      "drive": "D3",
+      "name": "ASDA-B3-E CoE Drive",
+      "vendor": 477,
+      "product": 24704,
+      "revision": 196608,
+      "serial_1018_04": 0,
+      "p3_018": 8192,
+      "statusword": 5712,
+      "error_code": 0,
+      "accel_raw": 10000,
+      "decel_raw": 10000,
+      "monitor_1": 14,
+      "monitor_2": 16,
+      "p3_018_x": 0
+    }
+  ]
+}

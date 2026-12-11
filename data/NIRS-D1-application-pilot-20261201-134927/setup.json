@@ -1,0 +1,78 @@
+{
+  "drive": "D1",
+  "interface": "eth0",
+  "port_order": [
+    "eth1",
+    "eth0",
+    "eth3"
+  ],
+  "port_map": {
+    "eth1": "D2",
+    "eth0": "D1",
+    "eth3": "D3"
+  },
+  "operator": "test",
+  "physical_label": "D1 по схеме подключения, eth0; физическая маркировка не подтверждена",
+  "load": "Фактическая нагрузка и оснастка не установлены",
+  "metadata_evidence": {
+    "operator": "login",
+    "physical_label": "interface_map",
+    "load": "unknown"
+  },
+  "profile": "V",
+  "mode": "PV",
+  "period_ns": 100000000,
+  "planned_cycles": 600,
+  "native_clock": "perf_counter_ns",
+  "velocity_divisor": 10,
+  "sdo_channels": [
+    "statusword",
+    "velocity"
+  ],
+  "sdo_objects": [
+    "6041:00",
+    "606c:00"
+  ],
+  "publication_sink": "queue.SimpleQueue.put in the SDO sampling thread",
+  "consumer": "ui/tabs/telemetry_tab.py::TelemetryTab.apply_window",
+  "consumer_ready_point": "after QLabel.setText and the telemetry tab state update on the Qt main thread",
+  "tail_wait_ns": 250000000,
+  "final_budget_ms": 300.0,
+  "ramp_rpm_per_s": 300,
+  "ramp_readback_ms": {
+    "6083:00": 10000,
+    "6084:00": 10000
+  },
+  "pdo_sleep_ms": 2.0,
+  "expected_wkc": 3,
+  "collector_revision": "676b25aae9e319f083ac122bf93319eb81386df75c51783c5f2ae858133c6afa",
+  "collector_sha256": {
+    "core/ethercat_driver.py": "cbccfdc1259e4294975a7e7958b783b284ffb90337e110b7569502648de25b77",
+    "core/nirs_commands.py": "426b1d3ae97bae13f6827e6c9808b5cc8c608243f72a0999a175218b4046872b",
+    "core/nirs_telemetry.py": "5a6cbdd1aed18149a582d6e25a5d89c73783fd62114a00cb9d2805f51101d0e1",
+    "core/nirs_stand_sampling.py": "76d94cb957028978db29edd31055a61a6f99030b6838fe6aae21629f5a4c32b6",
+    "core/telemetry.py": "1def706c45658ce079cbe6ca190aee2fa98080149ed728821ca4658715c40f23",
+    "core/servo_commands.py": "75fe75f78d6886ddf4c495c4dda1fb9e36362fce268def93f8f0de168f19517d",
+    "tools/collect_nirs_sessions.py": "10e228c24906936d72b73eeb00bf874411595af0869aa0a97208a343cee1c688",
+    "tools/run_nirs_stand.py": "a658ff32ceab0d24016f8f93365813e2b3c83accb27ce0c33884583c78b76835",
+    "utils/config.py": "5cc12bac425261ecb7205a2ad8b6474383de2d0957fce1fdfbdc87254a6fcb8a",
+    "tools/run_nirs_d1_phase.py": "51342e073eb3e64d341c3ab6699751b3bd0bc1d526a1215baf995aee8b57912a",
+    "tools/run_nirs_d1_publications.py": "f976bb5086aeb7ff9c4eeea413ce9f027bd41520fb81df45455e8e2388f09eb3",
+    "ui/tabs/telemetry_tab.py": "91c17f1f5a9cbf5c0ecd88e3eff1df70763f7dc0c7206d5b12753b6ccd8f8f7d",
+    "launch_application_pilot.sh": "410df3b6873b9d8ce69e98c7d377cf5adaa2b21a2a9f3eef2dc298e15b11dfcb"
+  },
+  "adapter_sha256": "c7ff809ff0192e5a6fe02911b36d39faea90c0574aacd3422446d58010d2f62d",
+  "manifest_sha256": "c2c02351f01169bcc2aab21e619ef4ec15adebed8a103cff3e310ac52a3b69fa",
+  "model_sha256": "039fabba23d817ac8a5d205ec556cda96d108b7d6ea72842df898fccb4eef83e",
+  "hostname": "astra",
+  "python": "3.11.11",
+  "pysoem": "1.1.13",
+  "numpy": "2.3.5",
+  "device": {
+    "name": "ASDA-B3-E CoE Drive",
+    "vendor": 477,
+    "product": 24704,
+    "revision": 196608
+  },
+  "setup_id": "fdd52bbafa6a9f76"
+}
