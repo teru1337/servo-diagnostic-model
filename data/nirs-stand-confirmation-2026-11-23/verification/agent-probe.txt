@@ -1,0 +1,4 @@
+{"interface": "eth1", "drive": "D2", "error": "ConnectionError('could not open interface eth1')"}
+{"interface": "eth0", "drive": "D1", "error": "ConnectionError('could not open interface eth0')"}
+{"interface": "eth3", "drive": "D3", "error": "ConnectionError('could not open interface eth3')"}
+/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/inventory/devices-20261123T115042_416768Z.json

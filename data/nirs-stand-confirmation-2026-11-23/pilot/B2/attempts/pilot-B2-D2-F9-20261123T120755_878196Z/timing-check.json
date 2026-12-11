@@ -1,0 +1,61 @@
+{
+  "run_id": "pilot-B2-D2-F9",
+  "matched_group": "pilot-hold",
+  "comparison": "profiles",
+  "profile": "F9",
+  "order": 3,
+  "drive": "D2",
+  "scenario": "HOLD_ON",
+  "setup_id": "setup-e6e706eed21513d6",
+  "pdo_policy": "stock-pp-pv-pdo-2ms-shared-master-lock",
+  "period_ns": 100000000,
+  "planned_cycles": 600,
+  "mode": "live",
+  "complete": true,
+  "coverage": {
+    "planned_cycles": 600,
+    "received_cycles": 600,
+    "missing_cycles": 0,
+    "bad_cycles": 0,
+    "windows_expected": 30,
+    "windows_complete": 30
+  },
+  "sdo": [
+    "statusword",
+    "mode_display",
+    "error_code",
+    "position",
+    "velocity",
+    "current",
+    "torque",
+    "dc_bus_voltage",
+    "drive_temp"
+  ],
+  "read_ms": {
+    "n": 600,
+    "p50": 15.460303,
+    "p95": 16.5896089
+  },
+  "decision_ms": {
+    "accumulation": {
+      "n": 30,
+      "p50": 1915.4580715,
+      "p95": 1916.491276
+    },
+    "before_analysis": {
+      "n": 30,
+      "p50": 0.098547,
+      "p95": 0.29804415
+    },
+    "calculation": {
+      "n": 30,
+      "p50": 0.96617,
+      "p95": 2.2418217499999997
+    },
+    "total": {
+      "n": 30,
+      "p50": 1917.140059,
+      "p95": 1918.3551706500002
+    }
+  }
+}

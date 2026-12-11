@@ -1,0 +1,207 @@
+{
+  "setup_id": "setup-b3bc11b3c2330b95",
+  "computer": "astra",
+  "platform": "Linux-6.1.161-1-generic-x86_64-with-glibc2.28",
+  "python": "3.11.11 (main, Feb 10 2026, 17:04:50) [GCC 8.3.0]",
+  "numpy": "2.3.5",
+  "soem": "1.1.13",
+  "collector_sha256": {
+    "core/ethercat_driver.py": "8d004120264ba313e8017cabbef7ceefe75b2dd11f234cd40f0db9d1406f742e",
+    "core/nirs_commands.py": "426b1d3ae97bae13f6827e6c9808b5cc8c608243f72a0999a175218b4046872b",
+    "core/nirs_telemetry.py": "c0dbc55a24d68f8944954a7ed0714c9420501ffe043472b19e88e960cc9f88c5",
+    "core/nirs_stand_sampling.py": "2314144df82757ab79223abfb7968a0d3b048fc4406565ecafcf51e762f66f47",
+    "core/telemetry.py": "1def706c45658ce079cbe6ca190aee2fa98080149ed728821ca4658715c40f23",
+    "core/servo_commands.py": "75fe75f78d6886ddf4c495c4dda1fb9e36362fce268def93f8f0de168f19517d",
+    "tools/collect_nirs_sessions.py": "6abe2dc3520a3c38566bb6bf6c6daad42aa371055a20b7d097f90e06388f6709",
+    "tools/run_nirs_stand.py": "a658ff32ceab0d24016f8f93365813e2b3c83accb27ce0c33884583c78b76835",
+    "utils/config.py": "cdfea5ea5452941bac6a20c386a573fb9e415f15abac83054d619264b015c1fc"
+  },
+  "model_bundle_sha256": "c2c02351f01169bcc2aab21e619ef4ec15adebed8a103cff3e310ac52a3b69fa",
+  "drive_map": {
+    "eth1": "D2",
+    "eth0": "D1",
+    "eth3": "D3"
+  },
+  "connection_order": [
+    "eth1",
+    "eth0",
+    "eth3"
+  ],
+  "load": "Прежние стенды по сообщению оператора. Внешняя механическая нагрузка не указана; перед второй сменой выполнена повторная инвентаризация.",
+  "period_ns": 100000000,
+  "velocity": "606Ch / 10, RPM with P3.018.X=0",
+  "current": "unscaled raw 6078h",
+  "pdo_policy": "stock-pp-pv-pdo-2ms-shared-master-lock",
+  "pdo": {
+    "sleep_s": 0.002,
+    "rx_bytes": 6,
+    "tx_bytes": 6,
+    "io_lock": "same per master"
+  },
+  "profiles": {
+    "F9": [
+      {
+        "object": "6041:0",
+        "channel": "statusword"
+      },
+      {
+        "object": "6061:0",
+        "channel": "mode_display"
+      },
+      {
+        "object": "603f:0",
+        "channel": "error_code"
+      },
+      {
+        "object": "6064:0",
+        "channel": "position"
+      },
+      {
+        "object": "606c:0",
+        "channel": "velocity"
+      },
+      {
+        "object": "6078:0",
+        "channel": "current"
+      },
+      {
+        "object": "6077:0",
+        "channel": "torque"
+      },
+      {
+        "object": "2009:0",
+        "channel": "dc_bus_voltage"
+      },
+      {
+        "object": "200a:0",
+        "channel": "drive_temp"
+      }
+    ],
+    "V": [
+      {
+        "object": "6041:0",
+        "channel": "statusword"
+      },
+      {
+        "object": "606c:0",
+        "channel": "velocity"
+      }
+    ],
+    "I": [
+      {
+        "object": "6041:0",
+        "channel": "statusword"
+      },
+      {
+        "object": "6078:0",
+        "channel": "current"
+      }
+    ],
+    "F12": [
+      {
+        "object": "6041:0",
+        "channel": "statusword"
+      },
+      {
+        "object": "6061:0",
+        "channel": "mode_display"
+      },
+      {
+        "object": "603f:0",
+        "channel": "error_code"
+      },
+      {
+        "object": "6064:0",
+        "channel": "position"
+      },
+      {
+        "object": "606c:0",
+        "channel": "velocity"
+      },
+      {
+        "object": "6078:0",
+        "channel": "current"
+      },
+      {
+        "object": "6077:0",
+        "channel": "torque"
+      },
+      {
+        "object": "2009:0",
+        "channel": "dc_bus_voltage"
+      },
+      {
+        "object": "200a:0",
+        "channel": "drive_temp"
+      },
+      {
+        "object": "6075:0",
+        "channel": "rated_current"
+      },
+      {
+        "object": "6076:0",
+        "channel": "rated_torque"
+      },
+      {
+        "object": "6080:0",
+        "channel": "max_motor_speed"
+      }
+    ]
+  },
+  "inventory": {
+    "timestamp_utc": "20261123T130511_520229Z",
+    "devices": [
+      {
+        "interface": "eth1",
+        "drive": "D2",
+        "name": "ASDA-B3-E CoE Drive",
+        "vendor": 477,
+        "product": 24704,
+        "revision": 196608,
+        "serial_1018_04": 0,
+        "p3_018": 8192,
+        "statusword": 1616,
+        "error_code": 0,
+        "accel_raw": 500,
+        "decel_raw": 500,
+        "monitor_1": 14,
+        "monitor_2": 16,
+        "p3_018_x": 0
+      },
+      {
+        "interface": "eth0",
+        "drive": "D1",
+        "name": "ASDA-B3-E CoE Drive",
+        "vendor": 477,
+        "product": 24704,
+        "revision": 196608,
+        "serial_1018_04": 0,
+        "p3_018": 8192,
+        "statusword": 1616,
+        "error_code": 0,
+        "accel_raw": 500,
+        "decel_raw": 500,
+        "monitor_1": 14,
+        "monitor_2": 16,
+        "p3_018_x": 0
+      },
+      {
+        "interface": "eth3",
+        "drive": "D3",
+        "name": "ASDA-B3-E CoE Drive",
+        "vendor": 477,
+        "product": 24704,
+        "revision": 196608,
+        "serial_1018_04": 0,
+        "p3_018": 8192,
+        "statusword": 1616,
+        "error_code": 0,
+        "accel_raw": 500,
+        "decel_raw": 500,
+        "monitor_1": 14,
+        "monitor_2": 16,
+        "p3_018_x": 0
+      }
+    ]
+  }
+}

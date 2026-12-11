@@ -1,0 +1,6 @@
+session_id,drive,scenario,samples,events,planned_cycles,shift
+pilot-A-D2-IDLE_OFF_20261123_145652_653636,D2,IDLE_OFF,attempts/pilot-A-D2-IDLE_OFF-20261123T115652_652204Z/samples.csv,attempts/pilot-A-D2-IDLE_OFF-20261123T115652_652204Z/events-monotonic.csv,100,pilot
+pilot-A-D2-HOLD_ON_20261123_150243_686348,D2,HOLD_ON,attempts/pilot-A-D2-HOLD_ON-20261123T120243_683660Z/samples.csv,attempts/pilot-A-D2-HOLD_ON-20261123T120243_683660Z/events-monotonic.csv,100,pilot
+pilot-A-D2-CW_300_20261123_150257_191970,D2,CW_300,attempts/pilot-A-D2-CW_300-20261123T120257_191369Z/samples.csv,attempts/pilot-A-D2-CW_300-20261123T120257_191369Z/events-monotonic.csv,100,pilot
+pilot-A-D2-CCW_300_20261123_150321_364701,D2,CCW_300,attempts/pilot-A-D2-CCW_300-20261123T120321_363947Z/samples.csv,attempts/pilot-A-D2-CCW_300-20261123T120321_363947Z/events-monotonic.csv,100,pilot
+pilot-A-D2-REV_300_20261123_150345_573577,D2,REV_300,attempts/pilot-A-D2-REV_300-20261123T120345_572227Z/samples.csv,attempts/pilot-A-D2-REV_300-20261123T120345_572227Z/events-monotonic.csv,600,pilot

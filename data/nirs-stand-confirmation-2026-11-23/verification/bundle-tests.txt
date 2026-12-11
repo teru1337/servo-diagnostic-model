@@ -1,0 +1,24 @@
+test_duplicate_columns_reused_destination_and_path_escape (test_lab.DataIOTests.test_duplicate_columns_reused_destination_and_path_escape) ... ok
+test_exact_four_gate_boundary (test_lab.FrozenTests.test_exact_four_gate_boundary) ... ok
+test_exact_input_and_bad_status (test_lab.FrozenTests.test_exact_input_and_bad_status) ... ok
+test_manifest_path_outside_rejected (test_lab.FrozenTests.test_manifest_path_outside_rejected) ... ok
+test_three_models_per_frozen_block (test_lab.FrozenTests.test_three_models_per_frozen_block) ... ok
+test_wrong_model_bytes_rejected (test_lab.FrozenTests.test_wrong_model_bytes_rejected) ... ok
+test_bad_command_clock_and_fault_data (test_lab.QualityTests.test_bad_command_clock_and_fault_data) ... ok
+test_complete_slot_ids_do_not_hide_a_short_reversal_tail (test_lab.QualityTests.test_complete_slot_ids_do_not_hide_a_short_reversal_tail) ... ok
+test_distinguish_missing_at_edges_and_consecutive_losses (test_lab.QualityTests.test_distinguish_missing_at_edges_and_consecutive_losses) ... ok
+test_legacy_label_is_preserved (test_lab.QualityTests.test_legacy_label_is_preserved) ... ok
+test_packet_burst_and_no_false_quality_pass (test_lab.QualityTests.test_packet_burst_and_no_false_quality_pass) ... ok
+test_nan_or_wrong_length_rejected (test_lab.RuleTests.test_nan_or_wrong_length_rejected) ... ok
+test_off_hold_direction_and_boundaries (test_lab.RuleTests.test_off_hold_direction_and_boundaries) ... ok
+test_deadline_edges_directions_and_duplicates (test_lab.TimingTests.test_deadline_edges_directions_and_duplicates) ... ok
+test_missing_cycle_does_not_slide_window_and_blocks_pair (test_lab.TimingTests.test_missing_cycle_does_not_slide_window_and_blocks_pair) ... ok
+test_no_double_count_and_mark_after_model (test_lab.TimingTests.test_no_double_count_and_mark_after_model) ... ok
+test_profile_selection_preserves_order_and_uses_distinct_objects (test_lab.TimingTests.test_profile_selection_preserves_order_and_uses_distinct_objects) ... ok
+test_readiness_log_model_not_trusted_blindly (test_lab.TimingTests.test_readiness_log_model_not_trusted_blindly) ... ok
+test_wrong_physical_profile_and_clock_are_rejected (test_lab.TimingTests.test_wrong_physical_profile_and_clock_are_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.342s
+
+OK

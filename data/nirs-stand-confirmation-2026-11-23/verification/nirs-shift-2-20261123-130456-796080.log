@@ -1,0 +1,413 @@
+{"interface": "eth1", "drive": "D2", "name": "ASDA-B3-E CoE Drive", "vendor": 477, "product": 24704, "revision": 196608, "serial_1018_04": 0, "p3_018": 8192, "statusword": 1616, "error_code": 0, "accel_raw": 500, "decel_raw": 500, "monitor_1": 14, "monitor_2": 16, "p3_018_x": 0}
+{"interface": "eth0", "drive": "D1", "name": "ASDA-B3-E CoE Drive", "vendor": 477, "product": 24704, "revision": 196608, "serial_1018_04": 0, "p3_018": 8192, "statusword": 1616, "error_code": 0, "accel_raw": 500, "decel_raw": 500, "monitor_1": 14, "monitor_2": 16, "p3_018_x": 0}
+{"interface": "eth3", "drive": "D3", "name": "ASDA-B3-E CoE Drive", "vendor": 477, "product": 24704, "revision": 196608, "serial_1018_04": 0, "p3_018": 8192, "statusword": 1616, "error_code": 0, "accel_raw": 500, "decel_raw": 500, "monitor_1": 14, "monitor_2": 16, "p3_018_x": 0}
+/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/inventory/devices-20261123T130511_520229Z.json
+Статус этапа сохраняется в /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/stage_logs/shift-2-20261123T130511_860470Z.json
+[1/27] main-A-D2-IDLE_OFF-S2, eth1, F9
+[main-A-D2-IDLE_OFF-S2] подключение eth1, режим pp
+Slaves found: 1
+[0] name=ASDA-B3-E CoE Drive, man=0x1dd, id=0x6080
+[ethercat] slave 0: MoO set to 1
+EtherCAT OP reached, PDO pump started.
+[telemetry] started, db=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D2-IDLE_OFF-S2-20261123T130511_877960Z/raw/main-A-D2-IDLE_OFF-S2_20261123_160511_879664.sqlite3, period=0.1s
+[telemetry] monitor 0x2011 <- 14
+[telemetry] monitor 0x2012 <- 16
+[telemetry] tracking 9 signals: ['statusword', 'mode_display', 'error_code', 'position', 'velocity', 'current', 'torque', 'dc_bus_voltage', 'drive_temp']
+[telemetry] stopped
+[ethercat] adapter released (waited 323 ms)
+[main-A-D2-IDLE_OFF-S2] CSV: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D2-IDLE_OFF-S2-20261123T130511_877960Z/exports/telemetry_main-A-D2-IDLE_OFF-S2_20261123_160511_879664.csv (600 строк)
+[main-A-D2-IDLE_OFF-S2] статус=ok, журнал=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D2-IDLE_OFF-S2-20261123T130511_877960Z/experiments.csv
+Принята запись main-A-D2-IDLE_OFF-S2: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D2-IDLE_OFF-S2-20261123T130511_877960Z
+[2/27] main-A-D2-HOLD_ON-S2, eth1, F9
+[main-A-D2-HOLD_ON-S2] подключение eth1, режим pp
+Slaves found: 1
+[0] name=ASDA-B3-E CoE Drive, man=0x1dd, id=0x6080
+[ethercat] slave 0: MoO set to 1
+EtherCAT OP reached, PDO pump started.
+[telemetry] started, db=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D2-HOLD_ON-S2-20261123T130612_522635Z/raw/main-A-D2-HOLD_ON-S2_20261123_160612_523502.sqlite3, period=0.1s
+[telemetry] monitor 0x2011 <- 14
+[telemetry] monitor 0x2012 <- 16
+[telemetry] tracking 9 signals: ['statusword', 'mode_display', 'error_code', 'position', 'velocity', 'current', 'torque', 'dc_bus_voltage', 'drive_temp']
+[telemetry] stopped
+[ethercat] adapter released (waited 317 ms)
+[main-A-D2-HOLD_ON-S2] CSV: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D2-HOLD_ON-S2-20261123T130612_522635Z/exports/telemetry_main-A-D2-HOLD_ON-S2_20261123_160612_523502.csv (600 строк)
+[main-A-D2-HOLD_ON-S2] статус=ok, журнал=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D2-HOLD_ON-S2-20261123T130612_522635Z/experiments.csv
+Принята запись main-A-D2-HOLD_ON-S2: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D2-HOLD_ON-S2-20261123T130612_522635Z
+[3/27] main-A-D2-CW_300-S2, eth1, F9
+[main-A-D2-CW_300-S2] подключение eth1, режим pv
+Slaves found: 1
+[0] name=ASDA-B3-E CoE Drive, man=0x1dd, id=0x6080
+[ethercat] slave 0: MoO set to 3
+EtherCAT OP reached, PDO pump started.
+[telemetry] started, db=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D2-CW_300-S2-20261123T130716_100929Z/raw/main-A-D2-CW_300-S2_20261123_160716_102634.sqlite3, period=0.1s
+[telemetry] monitor 0x2011 <- 14
+[telemetry] monitor 0x2012 <- 16
+[telemetry] tracking 9 signals: ['statusword', 'mode_display', 'error_code', 'position', 'velocity', 'current', 'torque', 'dc_bus_voltage', 'drive_temp']
+[telemetry] stopped
+[ethercat] adapter released (waited 325 ms)
+[main-A-D2-CW_300-S2] CSV: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D2-CW_300-S2-20261123T130716_100929Z/exports/telemetry_main-A-D2-CW_300-S2_20261123_160716_102634.csv (600 строк)
+[main-A-D2-CW_300-S2] статус=ok, журнал=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D2-CW_300-S2-20261123T130716_100929Z/experiments.csv
+Принята запись main-A-D2-CW_300-S2: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D2-CW_300-S2-20261123T130716_100929Z
+[4/27] main-A-D2-CCW_300-S2, eth1, F9
+[main-A-D2-CCW_300-S2] подключение eth1, режим pv
+Slaves found: 1
+[0] name=ASDA-B3-E CoE Drive, man=0x1dd, id=0x6080
+[ethercat] slave 0: MoO set to 3
+EtherCAT OP reached, PDO pump started.
+[telemetry] started, db=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D2-CCW_300-S2-20261123T130830_358474Z/raw/main-A-D2-CCW_300-S2_20261123_160830_359337.sqlite3, period=0.1s
+[telemetry] monitor 0x2011 <- 14
+[telemetry] monitor 0x2012 <- 16
+[telemetry] tracking 9 signals: ['statusword', 'mode_display', 'error_code', 'position', 'velocity', 'current', 'torque', 'dc_bus_voltage', 'drive_temp']
+[telemetry] stopped
+[ethercat] adapter released (waited 315 ms)
+[main-A-D2-CCW_300-S2] CSV: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D2-CCW_300-S2-20261123T130830_358474Z/exports/telemetry_main-A-D2-CCW_300-S2_20261123_160830_359337.csv (600 строк)
+[main-A-D2-CCW_300-S2] статус=ok, журнал=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D2-CCW_300-S2-20261123T130830_358474Z/experiments.csv
+Принята запись main-A-D2-CCW_300-S2: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D2-CCW_300-S2-20261123T130830_358474Z
+[5/27] main-A-D2-REV-S2-R1, eth1, F9
+[main-A-D2-REV-S2-R1] подключение eth1, режим pv
+Slaves found: 1
+[0] name=ASDA-B3-E CoE Drive, man=0x1dd, id=0x6080
+[ethercat] slave 0: MoO set to 3
+EtherCAT OP reached, PDO pump started.
+[telemetry] started, db=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D2-REV-S2-R1-20261123T130944_602794Z/raw/main-A-D2-REV-S2-R1_20261123_160944_603621.sqlite3, period=0.1s
+[telemetry] monitor 0x2011 <- 14
+[telemetry] monitor 0x2012 <- 16
+[telemetry] tracking 9 signals: ['statusword', 'mode_display', 'error_code', 'position', 'velocity', 'current', 'torque', 'dc_bus_voltage', 'drive_temp']
+[telemetry] stopped
+[ethercat] adapter released (waited 315 ms)
+[main-A-D2-REV-S2-R1] CSV: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D2-REV-S2-R1-20261123T130944_602794Z/exports/telemetry_main-A-D2-REV-S2-R1_20261123_160944_603621.csv (600 строк)
+[main-A-D2-REV-S2-R1] статус=ok, журнал=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D2-REV-S2-R1-20261123T130944_602794Z/experiments.csv
+Принята запись main-A-D2-REV-S2-R1: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D2-REV-S2-R1-20261123T130944_602794Z
+[6/27] main-A-D2-REV-S2-R2, eth1, F9
+[main-A-D2-REV-S2-R2] подключение eth1, режим pv
+Slaves found: 1
+[0] name=ASDA-B3-E CoE Drive, man=0x1dd, id=0x6080
+[ethercat] slave 0: MoO set to 3
+EtherCAT OP reached, PDO pump started.
+[telemetry] started, db=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D2-REV-S2-R2-20261123T131046_415834Z/raw/main-A-D2-REV-S2-R2_20261123_161046_417280.sqlite3, period=0.1s
+[telemetry] monitor 0x2011 <- 14
+[telemetry] monitor 0x2012 <- 16
+[telemetry] tracking 9 signals: ['statusword', 'mode_display', 'error_code', 'position', 'velocity', 'current', 'torque', 'dc_bus_voltage', 'drive_temp']
+[telemetry] stopped
+[ethercat] adapter released (waited 319 ms)
+[main-A-D2-REV-S2-R2] CSV: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D2-REV-S2-R2-20261123T131046_415834Z/exports/telemetry_main-A-D2-REV-S2-R2_20261123_161046_417280.csv (600 строк)
+[main-A-D2-REV-S2-R2] статус=ok, журнал=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D2-REV-S2-R2-20261123T131046_415834Z/experiments.csv
+Принята запись main-A-D2-REV-S2-R2: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D2-REV-S2-R2-20261123T131046_415834Z
+[7/27] main-A-D2-REV-S2-R3, eth1, F9
+[main-A-D2-REV-S2-R3] подключение eth1, режим pv
+Slaves found: 1
+[0] name=ASDA-B3-E CoE Drive, man=0x1dd, id=0x6080
+[ethercat] slave 0: MoO set to 3
+EtherCAT OP reached, PDO pump started.
+[telemetry] started, db=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D2-REV-S2-R3-20261123T131148_172250Z/raw/main-A-D2-REV-S2-R3_20261123_161148_173339.sqlite3, period=0.1s
+[telemetry] monitor 0x2011 <- 14
+[telemetry] monitor 0x2012 <- 16
+[telemetry] tracking 9 signals: ['statusword', 'mode_display', 'error_code', 'position', 'velocity', 'current', 'torque', 'dc_bus_voltage', 'drive_temp']
+[telemetry] stopped
+[ethercat] adapter released (waited 317 ms)
+[main-A-D2-REV-S2-R3] CSV: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D2-REV-S2-R3-20261123T131148_172250Z/exports/telemetry_main-A-D2-REV-S2-R3_20261123_161148_173339.csv (600 строк)
+[main-A-D2-REV-S2-R3] статус=ok, журнал=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D2-REV-S2-R3-20261123T131148_172250Z/experiments.csv
+Принята запись main-A-D2-REV-S2-R3: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D2-REV-S2-R3-20261123T131148_172250Z
+[8/27] main-A-D2-REV-S2-R4, eth1, F9
+[main-A-D2-REV-S2-R4] подключение eth1, режим pv
+Slaves found: 1
+[0] name=ASDA-B3-E CoE Drive, man=0x1dd, id=0x6080
+[ethercat] slave 0: MoO set to 3
+EtherCAT OP reached, PDO pump started.
+[telemetry] started, db=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D2-REV-S2-R4-20261123T131249_896272Z/raw/main-A-D2-REV-S2-R4_20261123_161249_897161.sqlite3, period=0.1s
+[telemetry] monitor 0x2011 <- 14
+[telemetry] monitor 0x2012 <- 16
+[telemetry] tracking 9 signals: ['statusword', 'mode_display', 'error_code', 'position', 'velocity', 'current', 'torque', 'dc_bus_voltage', 'drive_temp']
+[telemetry] stopped
+[ethercat] adapter released (waited 316 ms)
+[main-A-D2-REV-S2-R4] CSV: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D2-REV-S2-R4-20261123T131249_896272Z/exports/telemetry_main-A-D2-REV-S2-R4_20261123_161249_897161.csv (600 строк)
+[main-A-D2-REV-S2-R4] статус=ok, журнал=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D2-REV-S2-R4-20261123T131249_896272Z/experiments.csv
+Принята запись main-A-D2-REV-S2-R4: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D2-REV-S2-R4-20261123T131249_896272Z
+[9/27] main-A-D2-REV-S2-R5, eth1, F9
+[main-A-D2-REV-S2-R5] подключение eth1, режим pv
+Slaves found: 1
+[0] name=ASDA-B3-E CoE Drive, man=0x1dd, id=0x6080
+[ethercat] slave 0: MoO set to 3
+EtherCAT OP reached, PDO pump started.
+[telemetry] started, db=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D2-REV-S2-R5-20261123T131351_534930Z/raw/main-A-D2-REV-S2-R5_20261123_161351_536021.sqlite3, period=0.1s
+[telemetry] monitor 0x2011 <- 14
+[telemetry] monitor 0x2012 <- 16
+[telemetry] tracking 9 signals: ['statusword', 'mode_display', 'error_code', 'position', 'velocity', 'current', 'torque', 'dc_bus_voltage', 'drive_temp']
+[telemetry] stopped
+[ethercat] adapter released (waited 321 ms)
+[main-A-D2-REV-S2-R5] CSV: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D2-REV-S2-R5-20261123T131351_534930Z/exports/telemetry_main-A-D2-REV-S2-R5_20261123_161351_536021.csv (600 строк)
+[main-A-D2-REV-S2-R5] статус=ok, журнал=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D2-REV-S2-R5-20261123T131351_534930Z/experiments.csv
+Принята запись main-A-D2-REV-S2-R5: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D2-REV-S2-R5-20261123T131351_534930Z
+[10/27] main-A-D1-IDLE_OFF-S2, eth0, F9
+[main-A-D1-IDLE_OFF-S2] подключение eth0, режим pp
+Slaves found: 1
+[0] name=ASDA-B3-E CoE Drive, man=0x1dd, id=0x6080
+[ethercat] slave 0: MoO set to 1
+EtherCAT OP reached, PDO pump started.
+[telemetry] started, db=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D1-IDLE_OFF-S2-20261123T131453_167064Z/raw/main-A-D1-IDLE_OFF-S2_20261123_161453_167954.sqlite3, period=0.1s
+[telemetry] monitor 0x2011 <- 14
+[telemetry] monitor 0x2012 <- 16
+[telemetry] tracking 9 signals: ['statusword', 'mode_display', 'error_code', 'position', 'velocity', 'current', 'torque', 'dc_bus_voltage', 'drive_temp']
+[telemetry] stopped
+[ethercat] adapter released (waited 314 ms)
+[main-A-D1-IDLE_OFF-S2] CSV: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D1-IDLE_OFF-S2-20261123T131453_167064Z/exports/telemetry_main-A-D1-IDLE_OFF-S2_20261123_161453_167954.csv (600 строк)
+[main-A-D1-IDLE_OFF-S2] статус=ok, журнал=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D1-IDLE_OFF-S2-20261123T131453_167064Z/experiments.csv
+Принята запись main-A-D1-IDLE_OFF-S2: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D1-IDLE_OFF-S2-20261123T131453_167064Z
+[11/27] main-A-D1-HOLD_ON-S2, eth0, F9
+[main-A-D1-HOLD_ON-S2] подключение eth0, режим pp
+Slaves found: 1
+[0] name=ASDA-B3-E CoE Drive, man=0x1dd, id=0x6080
+[ethercat] slave 0: MoO set to 1
+EtherCAT OP reached, PDO pump started.
+[telemetry] started, db=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D1-HOLD_ON-S2-20261123T131553_739767Z/raw/main-A-D1-HOLD_ON-S2_20261123_161553_740734.sqlite3, period=0.1s
+[telemetry] monitor 0x2011 <- 14
+[telemetry] monitor 0x2012 <- 16
+[telemetry] tracking 9 signals: ['statusword', 'mode_display', 'error_code', 'position', 'velocity', 'current', 'torque', 'dc_bus_voltage', 'drive_temp']
+[telemetry] stopped
+[ethercat] adapter released (waited 323 ms)
+[main-A-D1-HOLD_ON-S2] CSV: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D1-HOLD_ON-S2-20261123T131553_739767Z/exports/telemetry_main-A-D1-HOLD_ON-S2_20261123_161553_740734.csv (600 строк)
+[main-A-D1-HOLD_ON-S2] статус=ok, журнал=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D1-HOLD_ON-S2-20261123T131553_739767Z/experiments.csv
+Принята запись main-A-D1-HOLD_ON-S2: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D1-HOLD_ON-S2-20261123T131553_739767Z
+[12/27] main-A-D1-CW_300-S2, eth0, F9
+[main-A-D1-CW_300-S2] подключение eth0, режим pv
+Slaves found: 1
+[0] name=ASDA-B3-E CoE Drive, man=0x1dd, id=0x6080
+[ethercat] slave 0: MoO set to 3
+EtherCAT OP reached, PDO pump started.
+[telemetry] started, db=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D1-CW_300-S2-20261123T131657_414652Z/raw/main-A-D1-CW_300-S2_20261123_161657_416479.sqlite3, period=0.1s
+[telemetry] monitor 0x2011 <- 14
+[telemetry] monitor 0x2012 <- 16
+[telemetry] tracking 9 signals: ['statusword', 'mode_display', 'error_code', 'position', 'velocity', 'current', 'torque', 'dc_bus_voltage', 'drive_temp']
+[telemetry] stopped
+[ethercat] adapter released (waited 317 ms)
+[main-A-D1-CW_300-S2] CSV: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D1-CW_300-S2-20261123T131657_414652Z/exports/telemetry_main-A-D1-CW_300-S2_20261123_161657_416479.csv (600 строк)
+[main-A-D1-CW_300-S2] статус=ok, журнал=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D1-CW_300-S2-20261123T131657_414652Z/experiments.csv
+Принята запись main-A-D1-CW_300-S2: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D1-CW_300-S2-20261123T131657_414652Z
+[13/27] main-A-D1-CCW_300-S2, eth0, F9
+[main-A-D1-CCW_300-S2] подключение eth0, режим pv
+Slaves found: 1
+[0] name=ASDA-B3-E CoE Drive, man=0x1dd, id=0x6080
+[ethercat] slave 0: MoO set to 3
+EtherCAT OP reached, PDO pump started.
+[telemetry] started, db=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D1-CCW_300-S2-20261123T131811_662929Z/raw/main-A-D1-CCW_300-S2_20261123_161811_664222.sqlite3, period=0.1s
+[telemetry] monitor 0x2011 <- 14
+[telemetry] monitor 0x2012 <- 16
+[telemetry] tracking 9 signals: ['statusword', 'mode_display', 'error_code', 'position', 'velocity', 'current', 'torque', 'dc_bus_voltage', 'drive_temp']
+[telemetry] stopped
+[ethercat] adapter released (waited 313 ms)
+[main-A-D1-CCW_300-S2] CSV: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D1-CCW_300-S2-20261123T131811_662929Z/exports/telemetry_main-A-D1-CCW_300-S2_20261123_161811_664222.csv (600 строк)
+[main-A-D1-CCW_300-S2] статус=ok, журнал=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D1-CCW_300-S2-20261123T131811_662929Z/experiments.csv
+Принята запись main-A-D1-CCW_300-S2: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D1-CCW_300-S2-20261123T131811_662929Z
+[14/27] main-A-D1-REV-S2-R1, eth0, F9
+[main-A-D1-REV-S2-R1] подключение eth0, режим pv
+Slaves found: 1
+[0] name=ASDA-B3-E CoE Drive, man=0x1dd, id=0x6080
+[ethercat] slave 0: MoO set to 3
+EtherCAT OP reached, PDO pump started.
+[telemetry] started, db=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D1-REV-S2-R1-20261123T131925_993388Z/raw/main-A-D1-REV-S2-R1_20261123_161925_995275.sqlite3, period=0.1s
+[telemetry] monitor 0x2011 <- 14
+[telemetry] monitor 0x2012 <- 16
+[telemetry] tracking 9 signals: ['statusword', 'mode_display', 'error_code', 'position', 'velocity', 'current', 'torque', 'dc_bus_voltage', 'drive_temp']
+[telemetry] stopped
+[ethercat] adapter released (waited 324 ms)
+[main-A-D1-REV-S2-R1] CSV: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D1-REV-S2-R1-20261123T131925_993388Z/exports/telemetry_main-A-D1-REV-S2-R1_20261123_161925_995275.csv (600 строк)
+[main-A-D1-REV-S2-R1] статус=ok, журнал=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D1-REV-S2-R1-20261123T131925_993388Z/experiments.csv
+Принята запись main-A-D1-REV-S2-R1: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D1-REV-S2-R1-20261123T131925_993388Z
+[15/27] main-A-D1-REV-S2-R2, eth0, F9
+[main-A-D1-REV-S2-R2] подключение eth0, режим pv
+Slaves found: 1
+[0] name=ASDA-B3-E CoE Drive, man=0x1dd, id=0x6080
+[ethercat] slave 0: MoO set to 3
+EtherCAT OP reached, PDO pump started.
+[telemetry] started, db=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D1-REV-S2-R2-20261123T132027_616046Z/raw/main-A-D1-REV-S2-R2_20261123_162027_617949.sqlite3, period=0.1s
+[telemetry] monitor 0x2011 <- 14
+[telemetry] monitor 0x2012 <- 16
+[telemetry] tracking 9 signals: ['statusword', 'mode_display', 'error_code', 'position', 'velocity', 'current', 'torque', 'dc_bus_voltage', 'drive_temp']
+[telemetry] stopped
+[ethercat] adapter released (waited 313 ms)
+[main-A-D1-REV-S2-R2] CSV: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D1-REV-S2-R2-20261123T132027_616046Z/exports/telemetry_main-A-D1-REV-S2-R2_20261123_162027_617949.csv (600 строк)
+[main-A-D1-REV-S2-R2] статус=ok, журнал=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D1-REV-S2-R2-20261123T132027_616046Z/experiments.csv
+Принята запись main-A-D1-REV-S2-R2: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D1-REV-S2-R2-20261123T132027_616046Z
+[16/27] main-A-D1-REV-S2-R3, eth0, F9
+[main-A-D1-REV-S2-R3] подключение eth0, режим pv
+Slaves found: 1
+[0] name=ASDA-B3-E CoE Drive, man=0x1dd, id=0x6080
+[ethercat] slave 0: MoO set to 3
+EtherCAT OP reached, PDO pump started.
+[telemetry] started, db=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D1-REV-S2-R3-20261123T132129_319949Z/raw/main-A-D1-REV-S2-R3_20261123_162129_320887.sqlite3, period=0.1s
+[telemetry] monitor 0x2011 <- 14
+[telemetry] monitor 0x2012 <- 16
+[telemetry] tracking 9 signals: ['statusword', 'mode_display', 'error_code', 'position', 'velocity', 'current', 'torque', 'dc_bus_voltage', 'drive_temp']
+[telemetry] stopped
+[ethercat] adapter released (waited 302 ms)
+[main-A-D1-REV-S2-R3] CSV: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D1-REV-S2-R3-20261123T132129_319949Z/exports/telemetry_main-A-D1-REV-S2-R3_20261123_162129_320887.csv (600 строк)
+[main-A-D1-REV-S2-R3] статус=ok, журнал=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D1-REV-S2-R3-20261123T132129_319949Z/experiments.csv
+Принята запись main-A-D1-REV-S2-R3: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D1-REV-S2-R3-20261123T132129_319949Z
+[17/27] main-A-D1-REV-S2-R4, eth0, F9
+[main-A-D1-REV-S2-R4] подключение eth0, режим pv
+Slaves found: 1
+[0] name=ASDA-B3-E CoE Drive, man=0x1dd, id=0x6080
+[ethercat] slave 0: MoO set to 3
+EtherCAT OP reached, PDO pump started.
+[telemetry] started, db=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D1-REV-S2-R4-20261123T132230_935667Z/raw/main-A-D1-REV-S2-R4_20261123_162230_936629.sqlite3, period=0.1s
+[telemetry] monitor 0x2011 <- 14
+[telemetry] monitor 0x2012 <- 16
+[telemetry] tracking 9 signals: ['statusword', 'mode_display', 'error_code', 'position', 'velocity', 'current', 'torque', 'dc_bus_voltage', 'drive_temp']
+[telemetry] stopped
+[ethercat] adapter released (waited 310 ms)
+[main-A-D1-REV-S2-R4] CSV: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D1-REV-S2-R4-20261123T132230_935667Z/exports/telemetry_main-A-D1-REV-S2-R4_20261123_162230_936629.csv (600 строк)
+[main-A-D1-REV-S2-R4] статус=ok, журнал=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D1-REV-S2-R4-20261123T132230_935667Z/experiments.csv
+Принята запись main-A-D1-REV-S2-R4: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D1-REV-S2-R4-20261123T132230_935667Z
+[18/27] main-A-D1-REV-S2-R5, eth0, F9
+[main-A-D1-REV-S2-R5] подключение eth0, режим pv
+Slaves found: 1
+[0] name=ASDA-B3-E CoE Drive, man=0x1dd, id=0x6080
+[ethercat] slave 0: MoO set to 3
+EtherCAT OP reached, PDO pump started.
+[telemetry] started, db=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D1-REV-S2-R5-20261123T132332_553753Z/raw/main-A-D1-REV-S2-R5_20261123_162332_555849.sqlite3, period=0.1s
+[telemetry] monitor 0x2011 <- 14
+[telemetry] monitor 0x2012 <- 16
+[telemetry] tracking 9 signals: ['statusword', 'mode_display', 'error_code', 'position', 'velocity', 'current', 'torque', 'dc_bus_voltage', 'drive_temp']
+[telemetry] stopped
+[ethercat] adapter released (waited 317 ms)
+[main-A-D1-REV-S2-R5] CSV: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D1-REV-S2-R5-20261123T132332_553753Z/exports/telemetry_main-A-D1-REV-S2-R5_20261123_162332_555849.csv (600 строк)
+[main-A-D1-REV-S2-R5] статус=ok, журнал=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D1-REV-S2-R5-20261123T132332_553753Z/experiments.csv
+Принята запись main-A-D1-REV-S2-R5: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D1-REV-S2-R5-20261123T132332_553753Z
+[19/27] main-A-D3-IDLE_OFF-S2, eth3, F9
+[main-A-D3-IDLE_OFF-S2] подключение eth3, режим pp
+Slaves found: 1
+[0] name=ASDA-B3-E CoE Drive, man=0x1dd, id=0x6080
+[ethercat] slave 0: MoO set to 1
+EtherCAT OP reached, PDO pump started.
+[telemetry] started, db=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D3-IDLE_OFF-S2-20261123T132434_263038Z/raw/main-A-D3-IDLE_OFF-S2_20261123_162434_264214.sqlite3, period=0.1s
+[telemetry] monitor 0x2011 <- 14
+[telemetry] monitor 0x2012 <- 16
+[telemetry] tracking 9 signals: ['statusword', 'mode_display', 'error_code', 'position', 'velocity', 'current', 'torque', 'dc_bus_voltage', 'drive_temp']
+[telemetry] stopped
+[ethercat] adapter released (waited 321 ms)
+[main-A-D3-IDLE_OFF-S2] CSV: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D3-IDLE_OFF-S2-20261123T132434_263038Z/exports/telemetry_main-A-D3-IDLE_OFF-S2_20261123_162434_264214.csv (600 строк)
+[main-A-D3-IDLE_OFF-S2] статус=ok, журнал=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D3-IDLE_OFF-S2-20261123T132434_263038Z/experiments.csv
+Принята запись main-A-D3-IDLE_OFF-S2: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D3-IDLE_OFF-S2-20261123T132434_263038Z
+[20/27] main-A-D3-HOLD_ON-S2, eth3, F9
+[main-A-D3-HOLD_ON-S2] подключение eth3, режим pp
+Slaves found: 1
+[0] name=ASDA-B3-E CoE Drive, man=0x1dd, id=0x6080
+[ethercat] slave 0: MoO set to 1
+EtherCAT OP reached, PDO pump started.
+[telemetry] started, db=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D3-HOLD_ON-S2-20261123T132534_841877Z/raw/main-A-D3-HOLD_ON-S2_20261123_162534_843089.sqlite3, period=0.1s
+[telemetry] monitor 0x2011 <- 14
+[telemetry] monitor 0x2012 <- 16
+[telemetry] tracking 9 signals: ['statusword', 'mode_display', 'error_code', 'position', 'velocity', 'current', 'torque', 'dc_bus_voltage', 'drive_temp']
+[telemetry] stopped
+[ethercat] adapter released (waited 319 ms)
+[main-A-D3-HOLD_ON-S2] CSV: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D3-HOLD_ON-S2-20261123T132534_841877Z/exports/telemetry_main-A-D3-HOLD_ON-S2_20261123_162534_843089.csv (600 строк)
+[main-A-D3-HOLD_ON-S2] статус=ok, журнал=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D3-HOLD_ON-S2-20261123T132534_841877Z/experiments.csv
+Принята запись main-A-D3-HOLD_ON-S2: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D3-HOLD_ON-S2-20261123T132534_841877Z
+[21/27] main-A-D3-CW_300-S2, eth3, F9
+[main-A-D3-CW_300-S2] подключение eth3, режим pv
+Slaves found: 1
+[0] name=ASDA-B3-E CoE Drive, man=0x1dd, id=0x6080
+[ethercat] slave 0: MoO set to 3
+EtherCAT OP reached, PDO pump started.
+[telemetry] started, db=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D3-CW_300-S2-20261123T132638_454627Z/raw/main-A-D3-CW_300-S2_20261123_162638_455662.sqlite3, period=0.1s
+[telemetry] monitor 0x2011 <- 14
+[telemetry] monitor 0x2012 <- 16
+[telemetry] tracking 9 signals: ['statusword', 'mode_display', 'error_code', 'position', 'velocity', 'current', 'torque', 'dc_bus_voltage', 'drive_temp']
+[telemetry] stopped
+[ethercat] adapter released (waited 315 ms)
+[main-A-D3-CW_300-S2] CSV: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D3-CW_300-S2-20261123T132638_454627Z/exports/telemetry_main-A-D3-CW_300-S2_20261123_162638_455662.csv (600 строк)
+[main-A-D3-CW_300-S2] статус=ok, журнал=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D3-CW_300-S2-20261123T132638_454627Z/experiments.csv
+Принята запись main-A-D3-CW_300-S2: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D3-CW_300-S2-20261123T132638_454627Z
+[22/27] main-A-D3-CCW_300-S2, eth3, F9
+[main-A-D3-CCW_300-S2] подключение eth3, режим pv
+Slaves found: 1
+[0] name=ASDA-B3-E CoE Drive, man=0x1dd, id=0x6080
+[ethercat] slave 0: MoO set to 3
+EtherCAT OP reached, PDO pump started.
+[telemetry] started, db=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D3-CCW_300-S2-20261123T132752_845730Z/raw/main-A-D3-CCW_300-S2_20261123_162752_847762.sqlite3, period=0.1s
+[telemetry] monitor 0x2011 <- 14
+[telemetry] monitor 0x2012 <- 16
+[telemetry] tracking 9 signals: ['statusword', 'mode_display', 'error_code', 'position', 'velocity', 'current', 'torque', 'dc_bus_voltage', 'drive_temp']
+[telemetry] stopped
+[ethercat] adapter released (waited 315 ms)
+[main-A-D3-CCW_300-S2] CSV: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D3-CCW_300-S2-20261123T132752_845730Z/exports/telemetry_main-A-D3-CCW_300-S2_20261123_162752_847762.csv (600 строк)
+[main-A-D3-CCW_300-S2] статус=ok, журнал=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D3-CCW_300-S2-20261123T132752_845730Z/experiments.csv
+Принята запись main-A-D3-CCW_300-S2: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D3-CCW_300-S2-20261123T132752_845730Z
+[23/27] main-A-D3-REV-S2-R1, eth3, F9
+[main-A-D3-REV-S2-R1] подключение eth3, режим pv
+Slaves found: 1
+[0] name=ASDA-B3-E CoE Drive, man=0x1dd, id=0x6080
+[ethercat] slave 0: MoO set to 3
+EtherCAT OP reached, PDO pump started.
+[telemetry] started, db=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D3-REV-S2-R1-20261123T132907_164426Z/raw/main-A-D3-REV-S2-R1_20261123_162907_165460.sqlite3, period=0.1s
+[telemetry] monitor 0x2011 <- 14
+[telemetry] monitor 0x2012 <- 16
+[telemetry] tracking 9 signals: ['statusword', 'mode_display', 'error_code', 'position', 'velocity', 'current', 'torque', 'dc_bus_voltage', 'drive_temp']
+[telemetry] stopped
+[ethercat] adapter released (waited 317 ms)
+[main-A-D3-REV-S2-R1] CSV: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D3-REV-S2-R1-20261123T132907_164426Z/exports/telemetry_main-A-D3-REV-S2-R1_20261123_162907_165460.csv (600 строк)
+[main-A-D3-REV-S2-R1] статус=ok, журнал=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D3-REV-S2-R1-20261123T132907_164426Z/experiments.csv
+Принята запись main-A-D3-REV-S2-R1: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D3-REV-S2-R1-20261123T132907_164426Z
+[24/27] main-A-D3-REV-S2-R2, eth3, F9
+[main-A-D3-REV-S2-R2] подключение eth3, режим pv
+Slaves found: 1
+[0] name=ASDA-B3-E CoE Drive, man=0x1dd, id=0x6080
+[ethercat] slave 0: MoO set to 3
+EtherCAT OP reached, PDO pump started.
+[telemetry] started, db=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D3-REV-S2-R2-20261123T133008_854570Z/raw/main-A-D3-REV-S2-R2_20261123_163008_856101.sqlite3, period=0.1s
+[telemetry] monitor 0x2011 <- 14
+[telemetry] monitor 0x2012 <- 16
+[telemetry] tracking 9 signals: ['statusword', 'mode_display', 'error_code', 'position', 'velocity', 'current', 'torque', 'dc_bus_voltage', 'drive_temp']
+[telemetry] stopped
+[ethercat] adapter released (waited 316 ms)
+[main-A-D3-REV-S2-R2] CSV: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D3-REV-S2-R2-20261123T133008_854570Z/exports/telemetry_main-A-D3-REV-S2-R2_20261123_163008_856101.csv (600 строк)
+[main-A-D3-REV-S2-R2] статус=ok, журнал=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D3-REV-S2-R2-20261123T133008_854570Z/experiments.csv
+Принята запись main-A-D3-REV-S2-R2: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D3-REV-S2-R2-20261123T133008_854570Z
+[25/27] main-A-D3-REV-S2-R3, eth3, F9
+[main-A-D3-REV-S2-R3] подключение eth3, режим pv
+Slaves found: 1
+[0] name=ASDA-B3-E CoE Drive, man=0x1dd, id=0x6080
+[ethercat] slave 0: MoO set to 3
+EtherCAT OP reached, PDO pump started.
+[telemetry] started, db=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D3-REV-S2-R3-20261123T133110_522811Z/raw/main-A-D3-REV-S2-R3_20261123_163110_523904.sqlite3, period=0.1s
+[telemetry] monitor 0x2011 <- 14
+[telemetry] monitor 0x2012 <- 16
+[telemetry] tracking 9 signals: ['statusword', 'mode_display', 'error_code', 'position', 'velocity', 'current', 'torque', 'dc_bus_voltage', 'drive_temp']
+[telemetry] stopped
+[ethercat] adapter released (waited 316 ms)
+[main-A-D3-REV-S2-R3] CSV: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D3-REV-S2-R3-20261123T133110_522811Z/exports/telemetry_main-A-D3-REV-S2-R3_20261123_163110_523904.csv (600 строк)
+[main-A-D3-REV-S2-R3] статус=ok, журнал=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D3-REV-S2-R3-20261123T133110_522811Z/experiments.csv
+Принята запись main-A-D3-REV-S2-R3: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D3-REV-S2-R3-20261123T133110_522811Z
+[26/27] main-A-D3-REV-S2-R4, eth3, F9
+[main-A-D3-REV-S2-R4] подключение eth3, режим pv
+Slaves found: 1
+[0] name=ASDA-B3-E CoE Drive, man=0x1dd, id=0x6080
+[ethercat] slave 0: MoO set to 3
+EtherCAT OP reached, PDO pump started.
+[telemetry] started, db=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D3-REV-S2-R4-20261123T133212_212658Z/raw/main-A-D3-REV-S2-R4_20261123_163212_213775.sqlite3, period=0.1s
+[telemetry] monitor 0x2011 <- 14
+[telemetry] monitor 0x2012 <- 16
+[telemetry] tracking 9 signals: ['statusword', 'mode_display', 'error_code', 'position', 'velocity', 'current', 'torque', 'dc_bus_voltage', 'drive_temp']
+[telemetry] stopped
+[ethercat] adapter released (waited 317 ms)
+[main-A-D3-REV-S2-R4] CSV: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D3-REV-S2-R4-20261123T133212_212658Z/exports/telemetry_main-A-D3-REV-S2-R4_20261123_163212_213775.csv (600 строк)
+[main-A-D3-REV-S2-R4] статус=ok, журнал=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D3-REV-S2-R4-20261123T133212_212658Z/experiments.csv
+Принята запись main-A-D3-REV-S2-R4: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D3-REV-S2-R4-20261123T133212_212658Z
+[27/27] main-A-D3-REV-S2-R5, eth3, F9
+[main-A-D3-REV-S2-R5] подключение eth3, режим pv
+Slaves found: 1
+[0] name=ASDA-B3-E CoE Drive, man=0x1dd, id=0x6080
+[ethercat] slave 0: MoO set to 3
+EtherCAT OP reached, PDO pump started.
+[telemetry] started, db=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D3-REV-S2-R5-20261123T133313_944955Z/raw/main-A-D3-REV-S2-R5_20261123_163313_946133.sqlite3, period=0.1s
+[telemetry] monitor 0x2011 <- 14
+[telemetry] monitor 0x2012 <- 16
+[telemetry] tracking 9 signals: ['statusword', 'mode_display', 'error_code', 'position', 'velocity', 'current', 'torque', 'dc_bus_voltage', 'drive_temp']
+[telemetry] stopped
+[ethercat] adapter released (waited 320 ms)
+[main-A-D3-REV-S2-R5] CSV: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D3-REV-S2-R5-20261123T133313_944955Z/exports/telemetry_main-A-D3-REV-S2-R5_20261123_163313_946133.csv (600 строк)
+[main-A-D3-REV-S2-R5] статус=ok, журнал=/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D3-REV-S2-R5-20261123T133313_944955Z/experiments.csv
+Принята запись main-A-D3-REV-S2-R5: /home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/A/attempts/main-A-D3-REV-S2-R5-20261123T133313_944955Z
+/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/quality-20261123T133415_685367Z.json
+/home/test/Desktops/Desktop1/servo-combined/lab_data/nirs-stand-confirmation-2026-11-23/main/timing-20261123T133415_685367Z.json
+Этап shift-2 завершён, принято 27 из 27 блоков.

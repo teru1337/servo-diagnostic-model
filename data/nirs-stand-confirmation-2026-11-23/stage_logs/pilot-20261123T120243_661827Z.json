@@ -1,0 +1,21 @@
+{
+  "stage": "pilot",
+  "setup_id": "setup-e6e706eed21513d6",
+  "operator": "Оператор стенда",
+  "started": "2026-11-23T15:02:43.661876+03:00",
+  "planned": 9,
+  "completed": [
+    "pilot-A-D2-IDLE_OFF",
+    "pilot-A-D2-HOLD_ON",
+    "pilot-A-D2-CW_300",
+    "pilot-A-D2-CCW_300",
+    "pilot-A-D2-REV_300",
+    "pilot-B1-D2-CW",
+    "pilot-B2-D2-V",
+    "pilot-B2-D2-I",
+    "pilot-B2-D2-F9"
+  ],
+  "current": null,
+  "status": "complete",
+  "finished": "2026-11-23T15:08:59.997813+03:00"
+}
