@@ -1,0 +1,19 @@
+{
+  "trial": {
+    "trial_id": "main-A-D2-CW_300-S1",
+    "phase": "main",
+    "series": "A",
+    "drive": "D2",
+    "port": "eth1",
+    "scenario": "CW_300",
+    "shift": "shift-1",
+    "profile": "F9",
+    "planned_cycles": 600,
+    "target_rpm": 300,
+    "matched_group": "main-A-D2-CW_300-S1",
+    "order": 1
+  },
+  "setup_id": "setup-94c3f1cf7de3dfa9",
+  "operator": "Оператор стенда",
+  "started_utc": "20261123T121209_777443Z"
+}
