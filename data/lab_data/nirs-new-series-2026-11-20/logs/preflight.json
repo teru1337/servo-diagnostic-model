@@ -1,0 +1,25 @@
+{
+  "checked_at": "2026-11-20T14:29:40.283586+03:00",
+  "status": "preflight_incomplete_no_acquisition",
+  "project": "/home/test/Загрузки/servo-main",
+  "git_revision": null,
+  "sha256": {
+    "tools/collect_three_drive_sessions.py": "766a46a4a574b8f60880608759a3884bda6a9aa2bd0057f40324c7491953d602",
+    "core/telemetry.py": "9b4a70c82516619d3b725c10ba3ab0989d004cc6d546957350679cf94809bd47",
+    "core/ethercat_driver.py": "bc713d0eb21de97074645a475de0fecad2ffb886a82f8c182f6d4bfd9f498493",
+    "core/servo_commands.py": "1d16d83998882b26b5dc7083adce7abbf10973d714e2c129f8d21e2a4e70017c",
+    "core/lab_export.py": "e28eee66466eb21de6d51a483acbf1a89d6929343c3de498ece3b73e9cc9caa3",
+    "tools/benchmark_sdo_channels.py": "0ffea2374a2e120be9ad09b81602ed5daf9b35f8d977804233180e4a5483bc2c",
+    "protocols/README_THREE_DRIVES.md": "2d19d025ae79477a47c0f428b9d7e297d67f0d36b11867f1b80968de74f6266e",
+    "protocols/three_drive_sessions_eth0_eth1_eth2_20261026.csv": "48f46138053b31feb4910a93c6549ca7773fb1e8125d24aac8fa1ce9c3ba604d",
+    "lab_data/three_drive_eth0_eth1_eth2_20261026/MEASUREMENT_REPORT.md": "ae73ceb510e6ef5b2046f97d0a14685fba5f30b3f9bd320882cdbd92e0bd0e82"
+  },
+  "archive_sha256": "fd0d77b98fc07b44918a91c2a25124eeb42659f31988ada8c6f3b093c0efd3bf",
+  "network_address": "lo               UNKNOWN        127.0.0.1/8 ::1/128 \neth0             UP             \neth1             UP             \neth2             UP             109.123.172.197/23 fe80::5a11:22ff:feac:a431/64 \neth3             UP             \nneko-tun         UNKNOWN        172.19.0.1/28 fe80::ebab:ab7f:2cfa:3ec1/64 \n",
+  "routes": "default via 109.123.172.1 dev eth2 proto dhcp metric 100 \n109.123.172.0/23 dev eth2 proto kernel scope link src 109.123.172.197 metric 100 \n172.19.0.0/28 dev neko-tun proto kernel scope link src 172.19.0.1 \n",
+  "drive_identity_verified": false,
+  "hardware_commands_executed": false,
+  "python": "3.11.11",
+  "pysoem": "1.1.13",
+  "numpy_in_collector_venv": false
+}

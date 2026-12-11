@@ -1,0 +1,658 @@
+{
+  "passed": true,
+  "A_sessions": 45,
+  "B_blocks": 36,
+  "B_pairs": 18,
+  "checked_sample_rows": 48527,
+  "checks": "coverage, unique IDs, pair order, finite fields, integer statusword, acquisition/export timestamps, events, actual SDO counts, communication errors",
+  "sessions": [
+    {
+      "series": "A",
+      "session_id": "D1_CCW_300_NEW_R01_20261120_155751_454594",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "1d01ecc42cff623f3986eab4b9b289e60ae724f0c68911d5c1ed0213678a0528"
+    },
+    {
+      "series": "A",
+      "session_id": "D1_CCW_300_NEW_R02_20261120_155905_679471",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "fec53d3a273f3d05033e96ac53a6c7a1189ae19d33cedb10c66746845ba05046"
+    },
+    {
+      "series": "A",
+      "session_id": "D1_CCW_300_NEW_R03_20261120_160019_913007",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "2981cfc7dcf13d66f68ea5e4e22fbf899e8520bb376ef02d723025122f7ae083"
+    },
+    {
+      "series": "A",
+      "session_id": "D1_CW_300_NEW_R01_20261120_155408_685580",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "6bbb92ad436a6f1aa0f078dd0204f26d9887d38fb63cff3da6bd48eca26458fd"
+    },
+    {
+      "series": "A",
+      "session_id": "D1_CW_300_NEW_R02_20261120_155522_915735",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "9465abb79175e702095f7b40ee15df4ed47a561b4c573fb41733be4298c5ab90"
+    },
+    {
+      "series": "A",
+      "session_id": "D1_CW_300_NEW_R03_20261120_155637_156443",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "223548d98faf85bc00a673c8724830a61e05da5a18d59f3cfad2e001e0dabd08"
+    },
+    {
+      "series": "A",
+      "session_id": "D1_HOLD_ON_NEW_R01_20261120_155057_993457",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "e4ddb426ec31e25c72b7932692f2f9950574b2b0d3c95acdaba9b7361019d0ab"
+    },
+    {
+      "series": "A",
+      "session_id": "D1_HOLD_ON_NEW_R02_20261120_155201_565483",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "d4c9dfb113219a4dc2689cea0534cc812e182de41d479b475c3650c69211f202"
+    },
+    {
+      "series": "A",
+      "session_id": "D1_HOLD_ON_NEW_R03_20261120_155305_129330",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "c863916e012f74795e417da5a5b27ac0d2f9104985dbe88a6adb9605d4b611e7"
+    },
+    {
+      "series": "A",
+      "session_id": "D1_IDLE_OFF_NEW_R01_20261120_153802_425878",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "34aa1dbe3b7672a8ab4f7bdf2b296a89c1d4b8490bf39e65db3c132144c8eca4"
+    },
+    {
+      "series": "A",
+      "session_id": "D1_IDLE_OFF_NEW_R02_20261120_153946_117147",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "345e205f8eaf23ce1e46dd015304a5b1e36292fa6eca1c8270d6206b0a6c9a32"
+    },
+    {
+      "series": "A",
+      "session_id": "D1_IDLE_OFF_NEW_R03_20261120_154957_447824",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "198ea5338b87a48262483eafb45a676275b5af23549810358c5be8b7570f36d6"
+    },
+    {
+      "series": "A",
+      "session_id": "D1_NEW_REV_300_NEW_R01_20261120_160134_149701",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "06223b7e5744ac8924e682841ca516551ebf43022d931cecf633b2d6ec54aaba"
+    },
+    {
+      "series": "A",
+      "session_id": "D1_NEW_REV_300_NEW_R02_20261120_160235_775965",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "8b3933d4ad49f2b5472fb6e517909147a472f276c27645379716c00dcee779e3"
+    },
+    {
+      "series": "A",
+      "session_id": "D1_NEW_REV_300_NEW_R03_20261120_160337_459146",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "de5b75ced61624cbecb98dea43ba1f61fe91c5d538ec9e0ddc2d7ac9b4281f95"
+    },
+    {
+      "series": "A",
+      "session_id": "D2_CCW_300_NEW_R01_20261120_155751_695578",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "429beb3def5197455aa6b67e94621a97a08108314dcfa6cca113ac92cb504930"
+    },
+    {
+      "series": "A",
+      "session_id": "D2_CCW_300_NEW_R02_20261120_155905_927917",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "0d40d22b407fb6bd5db7b3c09d2117eb02a31df99db305d2dfbe65fa52d329ad"
+    },
+    {
+      "series": "A",
+      "session_id": "D2_CCW_300_NEW_R03_20261120_160020_229397",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "685cb7d6aa63f65baa098fbb60dbb58267dffc6fd62c5b0907ae8bcd53d91d7a"
+    },
+    {
+      "series": "A",
+      "session_id": "D2_CW_300_NEW_R01_20261120_155408_895465",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "8b91993e862e2c38da50200fcbc2c1709858bb93edab7563dfa335b805bc3988"
+    },
+    {
+      "series": "A",
+      "session_id": "D2_CW_300_NEW_R02_20261120_155523_183408",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "a2d8ca6cb612cff03f415b4c8c37efd9b61ebd1b5936c4c2d9c09c32ed94b340"
+    },
+    {
+      "series": "A",
+      "session_id": "D2_CW_300_NEW_R03_20261120_155637_456525",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "a0a9d2a1c13c48fd4db5b55bfa2c2a15ef6d34e8abe36b7ca4799096741f4014"
+    },
+    {
+      "series": "A",
+      "session_id": "D2_HOLD_ON_NEW_R01_20261120_155058_091339",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "43d4261c37f39b2b9e40a1b10a659aa0aa85445816f4dc856d230645aca93f5a"
+    },
+    {
+      "series": "A",
+      "session_id": "D2_HOLD_ON_NEW_R02_20261120_155201_702480",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "1bcfa0b6bdb7585619c6e81ce269ea132ae5ed0586e6a9411f2e39fb866f5b59"
+    },
+    {
+      "series": "A",
+      "session_id": "D2_HOLD_ON_NEW_R03_20261120_155305_286130",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "041a1af676426a8fe2ec4c730931ff0c664a9a0c90f15828fd81c85ac9790958"
+    },
+    {
+      "series": "A",
+      "session_id": "D2_IDLE_OFF_NEW_R01_20261120_153946_142668",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "7b67a0604d4c227a7ee2c3185306bf1da6593ca17192634b8d57c7e144117f6b"
+    },
+    {
+      "series": "A",
+      "session_id": "D2_IDLE_OFF_NEW_R02_20261120_154831_768091",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "afacabaca21908f6b532f93856338c9895bdd727373a20432616f9a269a82867"
+    },
+    {
+      "series": "A",
+      "session_id": "D2_IDLE_OFF_NEW_R03_20261120_154957_561829",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "9103530680f7dffaa5fc84ad6482d1ec7adae2d512d8582afc2af21bfe652c6c"
+    },
+    {
+      "series": "A",
+      "session_id": "D2_NEW_REV_300_NEW_R01_20261120_160134_459984",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "e03b6d6a47a43ace1f9cedb21375f98b7f2ee9f60906e3f3fcfd7bfcf0165ff5"
+    },
+    {
+      "series": "A",
+      "session_id": "D2_NEW_REV_300_NEW_R02_20261120_160236_103196",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "cd0e0a79531f0d047afb133ed09307a1c1102775e60ca4bf52f3e0f7a79d6fa5"
+    },
+    {
+      "series": "A",
+      "session_id": "D2_NEW_REV_300_NEW_R03_20261120_160337_759412",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "9982179c13f06486e6fe793ceec7febc796e71aca86dafc109f22e6a9c3c4029"
+    },
+    {
+      "series": "A",
+      "session_id": "D3_CCW_300_NEW_R01_20261120_155852_503351",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "c01c8ca6c8c0687670a693d66382c1c4dea26cb040cb4aa7ff36bf7ff2d5fecd"
+    },
+    {
+      "series": "A",
+      "session_id": "D3_CCW_300_NEW_R02_20261120_160006_844589",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "c7d0d74afb6293e7d7375ffea0d7109ae088694a8a722450bd941877d8962011"
+    },
+    {
+      "series": "A",
+      "session_id": "D3_CCW_300_NEW_R03_20261120_160121_178804",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "e3e83b1415ac7490e636c3b2b3b43c96070c43486978945b8c7225598368f3c0"
+    },
+    {
+      "series": "A",
+      "session_id": "D3_CW_300_NEW_R01_20261120_155509_537636",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "f8b5a2b116222f1de04606dfe3f81bdd14dd4a2f0e6c5e39d0016abbe4a7100c"
+    },
+    {
+      "series": "A",
+      "session_id": "D3_CW_300_NEW_R02_20261120_155623_905921",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "a285ba1e86e6433e56f2b26fae60b598d2ca793023157a4a4f468a4e910bc4de"
+    },
+    {
+      "series": "A",
+      "session_id": "D3_CW_300_NEW_R03_20261120_155738_211213",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "82c3ec85be2829bd4471e91f5bd65989d3fe9e929a4c8b01f14bc200d430a43b"
+    },
+    {
+      "series": "A",
+      "session_id": "D3_HOLD_ON_NEW_R01_20261120_155158_642321",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "b227c12f923e083040021243812b164c0a0fcafebdbdf05dfea692e3347ab48b"
+    },
+    {
+      "series": "A",
+      "session_id": "D3_HOLD_ON_NEW_R02_20261120_155302_265282",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "1efd4b41e5354140bddb74725442d52b5bbbb64243f21a9becb727d3ac93b0c4"
+    },
+    {
+      "series": "A",
+      "session_id": "D3_HOLD_ON_NEW_R03_20261120_155405_920771",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "574fc58ffbe8962e6393766eb6d1750a366f74734740e510601109797a75b56d"
+    },
+    {
+      "series": "A",
+      "session_id": "D3_IDLE_OFF_NEW_R01_20261120_153946_185815",
+      "samples": 598,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "96e2ef66351a3e06285dd649a2dca17172da56d9b6831f762680be2b98d116fe"
+    },
+    {
+      "series": "A",
+      "session_id": "D3_IDLE_OFF_NEW_R02_20261120_154957_449896",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "5f0d5e4026ede4ae71607c1513f573287ddccc45165ba6d3d77026b092d4708d"
+    },
+    {
+      "series": "A",
+      "session_id": "D3_IDLE_OFF_NEW_R03_20261120_155058_058806",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "62bd7f59f1e5aef23d965f5f921a25b81c6bafee24dc8ec2878b15e8d1223e5b"
+    },
+    {
+      "series": "A",
+      "session_id": "D3_NEW_REV_300_NEW_R01_20261120_160235_499120",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "b62baee0ee6911591cbf0cc29a28dacf1f477f5004eaf52eb4ba3ec0d55be275"
+    },
+    {
+      "series": "A",
+      "session_id": "D3_NEW_REV_300_NEW_R02_20261120_160337_199609",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "78dc62b95bc52832a6d7fba1f889d363f75da0a3dd85c9b29be52806f53a3353"
+    },
+    {
+      "series": "A",
+      "session_id": "D3_NEW_REV_300_NEW_R03_20261120_160438_883376",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "5e6ad4bff2e54f7ed178359352292543810687beba513e5f9944f9a316c5a033"
+    },
+    {
+      "series": "B",
+      "session_id": "D1_CCW_300_PAIR01_1_full_20261120_161350_700340",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "75a478a3918fe069dca1dd95b10bf7fa77a5acb9752410fc24f7500691a21c8b"
+    },
+    {
+      "series": "B",
+      "session_id": "D1_CCW_300_PAIR01_2_statusword_velocity_20261120_161504_936229",
+      "samples": 600,
+      "profile": "statusword_velocity",
+      "cycle_objects": 2,
+      "sample_sha256": "0477db99a17652a1d1154cd5334937b1d5126a15db27337b1af4bf835c85792c"
+    },
+    {
+      "series": "B",
+      "session_id": "D1_CCW_300_PAIR02_1_statusword_velocity_20261120_161619_252091",
+      "samples": 600,
+      "profile": "statusword_velocity",
+      "cycle_objects": 2,
+      "sample_sha256": "9dd14a26fb84c68f256b48c37c4443a4ce0ce2bb568b09291ef9d3df617e2c4c"
+    },
+    {
+      "series": "B",
+      "session_id": "D1_CCW_300_PAIR02_2_full_20261120_161733_560363",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "c762c81f7d8e22d04e73b35b60488684ac6233157a12595b31168ff86498b1f4"
+    },
+    {
+      "series": "B",
+      "session_id": "D1_CW_300_PAIR01_1_full_20261120_160853_513105",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "3081c14275da4028383aad8c4928dc36c335e0eaf607dd5ffa8df97aa6818d3f"
+    },
+    {
+      "series": "B",
+      "session_id": "D1_CW_300_PAIR01_2_statusword_velocity_20261120_161007_790356",
+      "samples": 600,
+      "profile": "statusword_velocity",
+      "cycle_objects": 2,
+      "sample_sha256": "3d9cc73eae64df870db1a9794a2a8caf30e5c5229825b414f94e69af29a2e105"
+    },
+    {
+      "series": "B",
+      "session_id": "D1_CW_300_PAIR02_1_statusword_velocity_20261120_161122_117470",
+      "samples": 600,
+      "profile": "statusword_velocity",
+      "cycle_objects": 2,
+      "sample_sha256": "855d69ca9e686ac3f27710fe64720d8fb29127e68411855c613c870f814a7a84"
+    },
+    {
+      "series": "B",
+      "session_id": "D1_CW_300_PAIR02_2_full_20261120_161236_432490",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "aaed66009e4232c068c9610fd3e836fbf16651067cfdf62e3ba60a111548578b"
+    },
+    {
+      "series": "B",
+      "session_id": "D1_HOLD_ON_PAIR01_1_full_20261120_160439_086196",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "fa12e2c0ef8551acfc1532cfb464d4f925e188b73df50c37f5ce7c311002cf9f"
+    },
+    {
+      "series": "B",
+      "session_id": "D1_HOLD_ON_PAIR01_2_statusword_velocity_20261120_160542_706862",
+      "samples": 600,
+      "profile": "statusword_velocity",
+      "cycle_objects": 2,
+      "sample_sha256": "d47500aea809653017d0045cb3f9bb96843772666173436b47e3267d2abc54aa"
+    },
+    {
+      "series": "B",
+      "session_id": "D1_HOLD_ON_PAIR02_1_statusword_velocity_20261120_160646_338137",
+      "samples": 599,
+      "profile": "statusword_velocity",
+      "cycle_objects": 2,
+      "sample_sha256": "aa0acc4771d3ac72bf9ab0bde6d35807f6b0eaf1f0f4c741565864958592cd37"
+    },
+    {
+      "series": "B",
+      "session_id": "D1_HOLD_ON_PAIR02_2_full_20261120_160749_943484",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "adb2108da0c827fa217cb56fdab7d17cc54139b924abe79e01843d2e70c245f8"
+    },
+    {
+      "series": "B",
+      "session_id": "D2_CCW_300_PAIR01_1_full_20261120_161350_948800",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "58d86a632068452c44e49a265ac53bc37779395b950de8e1d71e494465a8ee4d"
+    },
+    {
+      "series": "B",
+      "session_id": "D2_CCW_300_PAIR01_2_statusword_velocity_20261120_161505_180775",
+      "samples": 599,
+      "profile": "statusword_velocity",
+      "cycle_objects": 2,
+      "sample_sha256": "09fd541e716a351c43cfca80eb56351c2879a0e2192ad4e6042c9eb50ebb5a77"
+    },
+    {
+      "series": "B",
+      "session_id": "D2_CCW_300_PAIR02_1_statusword_velocity_20261120_161619_416673",
+      "samples": 599,
+      "profile": "statusword_velocity",
+      "cycle_objects": 2,
+      "sample_sha256": "2e1c0f71f776f33649aea92a1c7575ed9613c893c4a5f3998da65740db13b4e0"
+    },
+    {
+      "series": "B",
+      "session_id": "D2_CCW_300_PAIR02_2_full_20261120_161733_656831",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "b332686da4b290813c3a14db9e8853e61dc7d07934bbdf6a320cdfe61fead699"
+    },
+    {
+      "series": "B",
+      "session_id": "D2_CW_300_PAIR01_1_full_20261120_160853_811367",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "feec0f9f7116692883f668ece17a7d3de28e24cdbd6d7bc87d86f6cb9f7d7f83"
+    },
+    {
+      "series": "B",
+      "session_id": "D2_CW_300_PAIR01_2_statusword_velocity_20261120_161008_063559",
+      "samples": 600,
+      "profile": "statusword_velocity",
+      "cycle_objects": 2,
+      "sample_sha256": "daec6f262ec52e28314f246e6ee74c5fa4cc03253c060e59c10c9b0786e97716"
+    },
+    {
+      "series": "B",
+      "session_id": "D2_CW_300_PAIR02_1_statusword_velocity_20261120_161122_379442",
+      "samples": 600,
+      "profile": "statusword_velocity",
+      "cycle_objects": 2,
+      "sample_sha256": "8a21818010ff18d1ed7eb9c30ea02c28bdbd3251fb12a91a1d343b459cf9cc45"
+    },
+    {
+      "series": "B",
+      "session_id": "D2_CW_300_PAIR02_2_full_20261120_161236_693130",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "ddee04fc7a3b522e41be6a3ed610dc20cedf9b4f4f80570b3f266cc853e33a78"
+    },
+    {
+      "series": "B",
+      "session_id": "D2_HOLD_ON_PAIR01_1_full_20261120_160439_449960",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "4daad3de85a7c9f7709a96f1213e9b2101b4087071e7b262a0032d69a8af902d"
+    },
+    {
+      "series": "B",
+      "session_id": "D2_HOLD_ON_PAIR01_2_statusword_velocity_20261120_160543_027529",
+      "samples": 599,
+      "profile": "statusword_velocity",
+      "cycle_objects": 2,
+      "sample_sha256": "2cd2c42209d1792ba6f5e41025c491f4b9894092468f7a763583229369f94082"
+    },
+    {
+      "series": "B",
+      "session_id": "D2_HOLD_ON_PAIR02_1_statusword_velocity_20261120_160646_570632",
+      "samples": 600,
+      "profile": "statusword_velocity",
+      "cycle_objects": 2,
+      "sample_sha256": "15f2c7c47d7803852dc27cf8d1b855f690efc85f15fba8df7412f67feffe3d8e"
+    },
+    {
+      "series": "B",
+      "session_id": "D2_HOLD_ON_PAIR02_2_full_20261120_160750_242002",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "df5d0939e0918c0cf64b776b7e9f8df7cec655952709473bc02ad4abe36b1ab5"
+    },
+    {
+      "series": "B",
+      "session_id": "D3_CCW_300_PAIR01_1_full_20261120_161452_375908",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "b9a14b2b7ce8d4bcc8379b46ef845b0c2ce1a8748c33d1db8d01d6ee903b1021"
+    },
+    {
+      "series": "B",
+      "session_id": "D3_CCW_300_PAIR01_2_statusword_velocity_20261120_161606_736264",
+      "samples": 599,
+      "profile": "statusword_velocity",
+      "cycle_objects": 2,
+      "sample_sha256": "ab7ed8fecc72af36770f2733f4bb8f08538022297257ee9fb4152ad096dcf5ac"
+    },
+    {
+      "series": "B",
+      "session_id": "D3_CCW_300_PAIR02_1_statusword_velocity_20261120_161721_000199",
+      "samples": 599,
+      "profile": "statusword_velocity",
+      "cycle_objects": 2,
+      "sample_sha256": "1c2cf292c64e7ed708c5dcb1b10edd2102f57218cc4bd43a8d43ee00b884cc59"
+    },
+    {
+      "series": "B",
+      "session_id": "D3_CCW_300_PAIR02_2_full_20261120_161835_274792",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "e48e9faed95d031d23cb8be5eca26b7e03d0c8579d9508cb601987d4d5d34d80"
+    },
+    {
+      "series": "B",
+      "session_id": "D3_CW_300_PAIR01_1_full_20261120_160955_126676",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "435b5467b352bfab7f7017f1a255bf507497e24ba4c1f379ad300be26d49d501"
+    },
+    {
+      "series": "B",
+      "session_id": "D3_CW_300_PAIR01_2_statusword_velocity_20261120_161109_437712",
+      "samples": 599,
+      "profile": "statusword_velocity",
+      "cycle_objects": 2,
+      "sample_sha256": "14beb3a651badd84b57c2fd6ba27ede064870eb736d5f13453ec1227b12cfdfb"
+    },
+    {
+      "series": "B",
+      "session_id": "D3_CW_300_PAIR02_1_statusword_velocity_20261120_161223_747288",
+      "samples": 599,
+      "profile": "statusword_velocity",
+      "cycle_objects": 2,
+      "sample_sha256": "99982766485bd7e115841a5fb095fa04ceb7a578481745fbe6171c188675d72e"
+    },
+    {
+      "series": "B",
+      "session_id": "D3_CW_300_PAIR02_2_full_20261120_161338_039596",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "d76b1394c0dec3acc66ae2db4ed8e246c44ef246cfedb5047561f7ffb305d7b6"
+    },
+    {
+      "series": "B",
+      "session_id": "D3_HOLD_ON_PAIR01_1_full_20261120_160540_625093",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "9ded9f4f88aca081094489004fdb1580f34fe7926ca33eca092e9f285caca050"
+    },
+    {
+      "series": "B",
+      "session_id": "D3_HOLD_ON_PAIR01_2_statusword_velocity_20261120_160644_266169",
+      "samples": 599,
+      "profile": "statusword_velocity",
+      "cycle_objects": 2,
+      "sample_sha256": "aea77b94f798c05d4773e0303b9e56664dd1575be92e8107799c771a54b3075e"
+    },
+    {
+      "series": "B",
+      "session_id": "D3_HOLD_ON_PAIR02_1_statusword_velocity_20261120_160747_842105",
+      "samples": 600,
+      "profile": "statusword_velocity",
+      "cycle_objects": 2,
+      "sample_sha256": "6f765dfa941ab821f1fe35637564ff47790e9b007dfb2380df34e6b198d05d6f"
+    },
+    {
+      "series": "B",
+      "session_id": "D3_HOLD_ON_PAIR02_2_full_20261120_160851_510223",
+      "samples": 599,
+      "profile": "full",
+      "cycle_objects": 12,
+      "sample_sha256": "9415c9c5d693a6e63263d937e6144c069211435e9d067b58c44b30a2ba5660f6"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "interface": "eth0",
+    "name": "ASDA-B3-E CoE Drive",
+    "slave_index": 0,
+    "serial_reported": 0,
+    "error_code": 0,
+    "velocity_raw": 0,
+    "P3_018_X": 0,
+    "acceleration_raw": 200,
+    "deceleration_raw": 200
+  },
+  {
+    "interface": "eth1",
+    "name": "ASDA-B3-E CoE Drive",
+    "slave_index": 0,
+    "serial_reported": 0,
+    "error_code": 0,
+    "velocity_raw": 0,
+    "P3_018_X": 0,
+    "acceleration_raw": 200,
+    "deceleration_raw": 200
+  },
+  {
+    "interface": "eth3",
+    "name": "ASDA-B3-E CoE Drive",
+    "slave_index": 0,
+    "serial_reported": 0,
+    "error_code": 0,
+    "velocity_raw": 0,
+    "P3_018_X": 0,
+    "acceleration_raw": 200,
+    "deceleration_raw": 200
+  }
+]

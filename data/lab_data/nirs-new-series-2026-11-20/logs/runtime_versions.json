@@ -1,0 +1,8 @@
+{
+  "python": "3.11.11 (main, Feb 10 2026, 17:04:50) [GCC 8.3.0]",
+  "executable": "/home/test/Desktops/Desktop1/servo-combined/.venv/bin/python",
+  "platform": "Linux-6.1.161-1-generic-x86_64-with-glibc2.28",
+  "pysoem": "1.1.13",
+  "pytest": "9.1.1",
+  "PyQt6": "6.7.0"
+}

@@ -1,0 +1,19 @@
+{
+  "usable": false,
+  "errors": [
+    "collector returned failure"
+  ],
+  "samples": "D1/exports/telemetry_D1_IDLE_OFF_NEW_R01_20261120_153606_393277.csv",
+  "session_id": "D1_IDLE_OFF_NEW_R01_20261120_153606_393277",
+  "block_id": "D1_IDLE_OFF_NEW_R01_20261120_153606_393277",
+  "drive": "D1",
+  "scenario": "IDLE_OFF",
+  "profile": "full",
+  "pair_id": "",
+  "repeat": 0,
+  "order": 0,
+  "events": "D1/events/D1_IDLE_OFF_NEW_R01_20261120_153606_393277_events.csv",
+  "cycles": "D1/raw/D1_IDLE_OFF_NEW_R01_20261120_153606_393277.cycles.csv",
+  "sample_count": 0,
+  "case_id": "D1_IDLE_OFF_NEW_R01"
+}

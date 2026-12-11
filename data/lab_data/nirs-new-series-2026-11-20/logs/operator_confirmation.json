@@ -1,0 +1,17 @@
+{
+  "recorded_at": "2026-11-20T15:32:58.739383",
+  "operator_confirmation": "Подтверждаю",
+  "confirmed_mapping": {
+    "D1": "eth0",
+    "D2": "eth1",
+    "D3": "eth3"
+  },
+  "allowed_speed_rpm": 300,
+  "allowed_acceleration_rpm_per_s": 300,
+  "allowed_deceleration_rpm_per_s": 300,
+  "normal_stop": "target velocity 0; wait for actual zero; Servo OFF",
+  "load_setup": "same stands as previous work; quantitative description not supplied",
+  "first_recording_authorized": true,
+  "models_available": false,
+  "new_series_role": "held_out"
+}

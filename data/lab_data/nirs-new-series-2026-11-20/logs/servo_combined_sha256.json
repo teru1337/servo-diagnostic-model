@@ -1,0 +1,9 @@
+{
+  "core/ethercat_driver.py": "8d004120264ba313e8017cabbef7ceefe75b2dd11f234cd40f0db9d1406f742e",
+  "core/nirs_commands.py": "426b1d3ae97bae13f6827e6c9808b5cc8c608243f72a0999a175218b4046872b",
+  "core/nirs_telemetry.py": "c6192fd4f45321c47d363a6b23b889940e79753597e82efe94bcc0f87efc2608",
+  "core/telemetry.py": "1def706c45658ce079cbe6ca190aee2fa98080149ed728821ca4658715c40f23",
+  "tools/collect_nirs_sessions.py": "c53b55efb05ff7ea1d49d921349eeb068809f2d75c8cfe3639b23c8e350cdff1",
+  "tools/run_nirs_series.py": "d4fd50ef05db2289411f118eda07f155c713e703d93406caec547f8ec0e497ce",
+  "utils/config.py": "cdfea5ea5452941bac6a20c386a573fb9e415f15abac83054d619264b015c1fc"
+}

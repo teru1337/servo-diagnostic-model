@@ -1,0 +1,497 @@
+[
+  {
+    "session_id": "D2_NEW_REV_300_NEW_R03_20261120_160337_759412",
+    "commands": [
+      {
+        "ts": "1795179817.9391723",
+        "event": "velocity_command",
+        "target_rpm": "300"
+      },
+      {
+        "ts": "1795179827.9412243",
+        "event": "velocity_command",
+        "target_rpm": "-300"
+      },
+      {
+        "ts": "1795179837.9431753",
+        "event": "velocity_command",
+        "target_rpm": "300"
+      },
+      {
+        "ts": "1795179847.9443104",
+        "event": "velocity_command",
+        "target_rpm": "-300"
+      },
+      {
+        "ts": "1795179857.9460897",
+        "event": "velocity_command",
+        "target_rpm": "300"
+      },
+      {
+        "ts": "1795179867.9472823",
+        "event": "velocity_command",
+        "target_rpm": "-300"
+      }
+    ],
+    "command_gaps_s": [
+      10.002052068710327,
+      10.001950979232788,
+      10.001135110855103,
+      10.001779317855835,
+      10.001192569732666
+    ],
+    "stop_events": [
+      {
+        "ts": "1795179879.0441866",
+        "event": "velocity_stop",
+        "target_rpm": "0"
+      },
+      {
+        "ts": "1795179879.0542727",
+        "event": "servo_off",
+        "target_rpm": "0"
+      }
+    ],
+    "sample_count": 599
+  },
+  {
+    "session_id": "D1_NEW_REV_300_NEW_R03_20261120_160337_459146",
+    "commands": [
+      {
+        "ts": "1795179817.6404827",
+        "event": "velocity_command",
+        "target_rpm": "300"
+      },
+      {
+        "ts": "1795179827.6427617",
+        "event": "velocity_command",
+        "target_rpm": "-300"
+      },
+      {
+        "ts": "1795179837.6447215",
+        "event": "velocity_command",
+        "target_rpm": "300"
+      },
+      {
+        "ts": "1795179847.649663",
+        "event": "velocity_command",
+        "target_rpm": "-300"
+      },
+      {
+        "ts": "1795179857.659913",
+        "event": "velocity_command",
+        "target_rpm": "300"
+      },
+      {
+        "ts": "1795179867.668643",
+        "event": "velocity_command",
+        "target_rpm": "-300"
+      }
+    ],
+    "command_gaps_s": [
+      10.002279043197632,
+      10.001959800720215,
+      10.004941463470459,
+      10.010250091552734,
+      10.008729934692383
+    ],
+    "stop_events": [
+      {
+        "ts": "1795179878.7066553",
+        "event": "velocity_stop",
+        "target_rpm": "0"
+      },
+      {
+        "ts": "1795179878.716746",
+        "event": "servo_off",
+        "target_rpm": "0"
+      }
+    ],
+    "sample_count": 599
+  },
+  {
+    "session_id": "D3_NEW_REV_300_NEW_R03_20261120_160438_883376",
+    "commands": [
+      {
+        "ts": "1795179879.0902388",
+        "event": "velocity_command",
+        "target_rpm": "300"
+      },
+      {
+        "ts": "1795179889.0930617",
+        "event": "velocity_command",
+        "target_rpm": "-300"
+      },
+      {
+        "ts": "1795179899.0953147",
+        "event": "velocity_command",
+        "target_rpm": "300"
+      },
+      {
+        "ts": "1795179909.097429",
+        "event": "velocity_command",
+        "target_rpm": "-300"
+      },
+      {
+        "ts": "1795179919.0996895",
+        "event": "velocity_command",
+        "target_rpm": "300"
+      },
+      {
+        "ts": "1795179929.101242",
+        "event": "velocity_command",
+        "target_rpm": "-300"
+      }
+    ],
+    "command_gaps_s": [
+      10.002822875976562,
+      10.00225305557251,
+      10.002114295959473,
+      10.002260446548462,
+      10.00155258178711
+    ],
+    "stop_events": [
+      {
+        "ts": "1795179940.2165043",
+        "event": "velocity_stop",
+        "target_rpm": "0"
+      },
+      {
+        "ts": "1795179940.2266471",
+        "event": "servo_off",
+        "target_rpm": "0"
+      }
+    ],
+    "sample_count": 599
+  },
+  {
+    "session_id": "D1_NEW_REV_300_NEW_R02_20261120_160235_775965",
+    "commands": [
+      {
+        "ts": "1795179755.9606404",
+        "event": "velocity_command",
+        "target_rpm": "300"
+      },
+      {
+        "ts": "1795179765.9624689",
+        "event": "velocity_command",
+        "target_rpm": "-300"
+      },
+      {
+        "ts": "1795179775.9640493",
+        "event": "velocity_command",
+        "target_rpm": "300"
+      },
+      {
+        "ts": "1795179785.965785",
+        "event": "velocity_command",
+        "target_rpm": "-300"
+      },
+      {
+        "ts": "1795179795.9676416",
+        "event": "velocity_command",
+        "target_rpm": "300"
+      },
+      {
+        "ts": "1795179805.968831",
+        "event": "velocity_command",
+        "target_rpm": "-300"
+      }
+    ],
+    "command_gaps_s": [
+      10.00182843208313,
+      10.001580476760864,
+      10.00173568725586,
+      10.001856565475464,
+      10.001189470291138
+    ],
+    "stop_events": [
+      {
+        "ts": "1795179817.0627038",
+        "event": "velocity_stop",
+        "target_rpm": "0"
+      },
+      {
+        "ts": "1795179817.0727847",
+        "event": "servo_off",
+        "target_rpm": "0"
+      }
+    ],
+    "sample_count": 599
+  },
+  {
+    "session_id": "D2_NEW_REV_300_NEW_R01_20261120_160134_459984",
+    "commands": [
+      {
+        "ts": "1795179694.6523092",
+        "event": "velocity_command",
+        "target_rpm": "300"
+      },
+      {
+        "ts": "1795179704.6541243",
+        "event": "velocity_command",
+        "target_rpm": "-300"
+      },
+      {
+        "ts": "1795179714.6560528",
+        "event": "velocity_command",
+        "target_rpm": "300"
+      },
+      {
+        "ts": "1795179724.658923",
+        "event": "velocity_command",
+        "target_rpm": "-300"
+      },
+      {
+        "ts": "1795179734.6642032",
+        "event": "velocity_command",
+        "target_rpm": "300"
+      },
+      {
+        "ts": "1795179744.6701515",
+        "event": "velocity_command",
+        "target_rpm": "-300"
+      }
+    ],
+    "command_gaps_s": [
+      10.0018150806427,
+      10.001928567886353,
+      10.002870082855225,
+      10.005280256271362,
+      10.005948305130005
+    ],
+    "stop_events": [
+      {
+        "ts": "1795179755.713339",
+        "event": "velocity_stop",
+        "target_rpm": "0"
+      },
+      {
+        "ts": "1795179755.7234204",
+        "event": "servo_off",
+        "target_rpm": "0"
+      }
+    ],
+    "sample_count": 599
+  },
+  {
+    "session_id": "D3_NEW_REV_300_NEW_R02_20261120_160337_199609",
+    "commands": [
+      {
+        "ts": "1795179817.4000106",
+        "event": "velocity_command",
+        "target_rpm": "300"
+      },
+      {
+        "ts": "1795179827.4028075",
+        "event": "velocity_command",
+        "target_rpm": "-300"
+      },
+      {
+        "ts": "1795179837.4049695",
+        "event": "velocity_command",
+        "target_rpm": "300"
+      },
+      {
+        "ts": "1795179847.4072073",
+        "event": "velocity_command",
+        "target_rpm": "-300"
+      },
+      {
+        "ts": "1795179857.4092503",
+        "event": "velocity_command",
+        "target_rpm": "300"
+      },
+      {
+        "ts": "1795179867.410875",
+        "event": "velocity_command",
+        "target_rpm": "-300"
+      }
+    ],
+    "command_gaps_s": [
+      10.00279688835144,
+      10.002161979675293,
+      10.002237796783447,
+      10.002043008804321,
+      10.001624822616577
+    ],
+    "stop_events": [
+      {
+        "ts": "1795179878.5211518",
+        "event": "velocity_stop",
+        "target_rpm": "0"
+      },
+      {
+        "ts": "1795179878.5312443",
+        "event": "servo_off",
+        "target_rpm": "0"
+      }
+    ],
+    "sample_count": 599
+  },
+  {
+    "session_id": "D1_NEW_REV_300_NEW_R01_20261120_160134_149701",
+    "commands": [
+      {
+        "ts": "1795179694.3347902",
+        "event": "velocity_command",
+        "target_rpm": "300"
+      },
+      {
+        "ts": "1795179704.3367696",
+        "event": "velocity_command",
+        "target_rpm": "-300"
+      },
+      {
+        "ts": "1795179714.3385186",
+        "event": "velocity_command",
+        "target_rpm": "300"
+      },
+      {
+        "ts": "1795179724.3416502",
+        "event": "velocity_command",
+        "target_rpm": "-300"
+      },
+      {
+        "ts": "1795179734.3535225",
+        "event": "velocity_command",
+        "target_rpm": "300"
+      },
+      {
+        "ts": "1795179744.3598425",
+        "event": "velocity_command",
+        "target_rpm": "-300"
+      }
+    ],
+    "command_gaps_s": [
+      10.001979351043701,
+      10.001749038696289,
+      10.003131628036499,
+      10.011872291564941,
+      10.006319999694824
+    ],
+    "stop_events": [
+      {
+        "ts": "1795179755.4067152",
+        "event": "velocity_stop",
+        "target_rpm": "0"
+      },
+      {
+        "ts": "1795179755.4167998",
+        "event": "servo_off",
+        "target_rpm": "0"
+      }
+    ],
+    "sample_count": 599
+  },
+  {
+    "session_id": "D3_NEW_REV_300_NEW_R01_20261120_160235_499120",
+    "commands": [
+      {
+        "ts": "1795179755.7053561",
+        "event": "velocity_command",
+        "target_rpm": "300"
+      },
+      {
+        "ts": "1795179765.7155895",
+        "event": "velocity_command",
+        "target_rpm": "-300"
+      },
+      {
+        "ts": "1795179775.7247484",
+        "event": "velocity_command",
+        "target_rpm": "300"
+      },
+      {
+        "ts": "1795179785.7294888",
+        "event": "velocity_command",
+        "target_rpm": "-300"
+      },
+      {
+        "ts": "1795179795.7318904",
+        "event": "velocity_command",
+        "target_rpm": "300"
+      },
+      {
+        "ts": "1795179805.7341032",
+        "event": "velocity_command",
+        "target_rpm": "-300"
+      }
+    ],
+    "command_gaps_s": [
+      10.010233402252197,
+      10.009158849716187,
+      10.004740476608276,
+      10.00240159034729,
+      10.002212762832642
+    ],
+    "stop_events": [
+      {
+        "ts": "1795179816.8302257",
+        "event": "velocity_stop",
+        "target_rpm": "0"
+      },
+      {
+        "ts": "1795179816.840302",
+        "event": "servo_off",
+        "target_rpm": "0"
+      }
+    ],
+    "sample_count": 599
+  },
+  {
+    "session_id": "D2_NEW_REV_300_NEW_R02_20261120_160236_103196",
+    "commands": [
+      {
+        "ts": "1795179756.2881293",
+        "event": "velocity_command",
+        "target_rpm": "300"
+      },
+      {
+        "ts": "1795179766.2909565",
+        "event": "velocity_command",
+        "target_rpm": "-300"
+      },
+      {
+        "ts": "1795179776.2960222",
+        "event": "velocity_command",
+        "target_rpm": "300"
+      },
+      {
+        "ts": "1795179786.3092377",
+        "event": "velocity_command",
+        "target_rpm": "-300"
+      },
+      {
+        "ts": "1795179796.3160095",
+        "event": "velocity_command",
+        "target_rpm": "300"
+      },
+      {
+        "ts": "1795179806.3220096",
+        "event": "velocity_command",
+        "target_rpm": "-300"
+      }
+    ],
+    "command_gaps_s": [
+      10.002827167510986,
+      10.005065679550171,
+      10.0132155418396,
+      10.006771802902222,
+      10.00600004196167
+    ],
+    "stop_events": [
+      {
+        "ts": "1795179817.3641899",
+        "event": "velocity_stop",
+        "target_rpm": "0"
+      },
+      {
+        "ts": "1795179817.3742986",
+        "event": "servo_off",
+        "target_rpm": "0"
+      }
+    ],
+    "sample_count": 599
+  }
+]

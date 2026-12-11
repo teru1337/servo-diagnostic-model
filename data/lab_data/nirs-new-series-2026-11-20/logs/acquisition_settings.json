@@ -1,0 +1,63 @@
+{
+  "series_A": {
+    "sessions": 45,
+    "samples_profile": "full",
+    "role": "held_out",
+    "window_samples_for_later_evaluation": 20
+  },
+  "series_B": {
+    "pairs": 18,
+    "blocks": 36,
+    "profiles": [
+      "full",
+      "statusword_velocity"
+    ],
+    "order_repeat_1": [
+      "full",
+      "statusword_velocity"
+    ],
+    "order_repeat_2": [
+      "statusword_velocity",
+      "full"
+    ]
+  },
+  "duration_s": 60,
+  "poll_period_s": 0.1,
+  "actual_full_sdo_objects": 12,
+  "full_extra_objects": [
+    "rated_current",
+    "rated_torque",
+    "max_motor_speed"
+  ],
+  "actual_pair_sdo_objects": 2,
+  "ongoing_service_traffic": {
+    "PDO": "unchanged source pump, sleep 0.002 s; sends controlword/target position and receives statusword/position",
+    "health": "uses PDO statusword; no extra cyclic SDO in health check",
+    "startup": "identity/type, P3.018.X, error_code, profile writes, probe; monitor setup/readback in full profile",
+    "stop": "SDO zero velocity and actual speed checks then Servo OFF, outside recording"
+  },
+  "application_read_retries": 0,
+  "underlying_stack_retries": "not exposed by pysoem; not asserted zero",
+  "cycle_clock": "perf_counter_ns; first SDO request call through serialized access to last parsed value, includes waiting for PDO lock",
+  "sample_event_clock": "time.time, Unix seconds; strict increasing sample times checked after each session",
+  "units": {
+    "statusword": "uint16 mask",
+    "mode_display": "signed code",
+    "error_code": "uint16 code",
+    "position": "raw 6064h; PUU physical scale unconfirmed",
+    "velocity": "606Ch / 10 RPM, P3.018.X must be 0",
+    "current": "raw 6078h; 0.1% of rated by project documentation",
+    "torque": "raw 6077h; 0.1% of rated by project documentation",
+    "dc_bus_voltage": "raw P0-09, monitor14, V by project documentation; independent calibration unavailable",
+    "drive_temp": "raw P0-10, monitor16, deg C by project documentation; independent calibration unavailable"
+  },
+  "load": "same stands confirmed by user; quantitative load not supplied",
+  "serial_numbers": "1018:04=0 on all; mapping confirmed by user",
+  "models": "not found; no inference or decision latency; acquisition only",
+  "preconfigured_6083_6084_raw": 200,
+  "motion_6083_6084_raw_for_confirmed_300_rpm_per_s": 10000,
+  "initialization_source_defaults_6083_6084_raw": 500,
+  "note": "Current and torque physical-unit derivatives preserve historical formulas; nominal-current unit ambiguity remains. Raw columns retained.",
+  "canonical_project": "/home/test/Desktops/Desktop1/servo-combined",
+  "SDO_PDO_serialization": "one shared reentrant lock per EtherCAT master; mailbox reads/writes use controller.slave proxy"
+}

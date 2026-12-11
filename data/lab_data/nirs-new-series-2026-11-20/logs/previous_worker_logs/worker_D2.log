@@ -1,0 +1,46 @@
+[D2_IDLE_OFF_NEW_R01] подключение eth1, режим pp
+Slaves found: 1
+[0] name=ASDA-B3-E CoE Drive, man=0x1dd, id=0x6080
+[ethercat] slave 0: MoO set to 1
+EtherCAT OP reached, PDO pump started.
+[telemetry] started, db=/home/test/Документы/ChatGPT/Статья по предективке привода/nirs-new-series-2026-11-20/A/D2/raw/D2_IDLE_OFF_NEW_R01_20261120_153946_142668.sqlite3, period=0.1s
+[telemetry] monitor 0x2011 <- 14
+[telemetry] monitor 0x2012 <- 16
+[telemetry] tracking 12 signals: ['statusword', 'mode_display', 'position', 'velocity', 'torque', 'current', 'error_code', 'rated_current', 'rated_torque', 'max_motor_speed', 'dc_bus_voltage', 'drive_temp']
+[telemetry] stopped
+[ethercat] adapter released (waited 322 ms)
+[D2_IDLE_OFF_NEW_R01] CSV: /home/test/Документы/ChatGPT/Статья по предективке привода/nirs-new-series-2026-11-20/A/D2/exports/telemetry_D2_IDLE_OFF_NEW_R01_20261120_153946_142668.csv (599 строк)
+[D2_IDLE_OFF_NEW_R01] статус=ok, журнал=/home/test/Документы/ChatGPT/Статья по предективке привода/nirs-new-series-2026-11-20/A/D2/experiments.csv
+[D2_IDLE_OFF_NEW_R02] подключение eth1, режим pp
+Slaves found: 1
+[0] name=ASDA-B3-E CoE Drive, man=0x1dd, id=0x6080
+[ethercat] slave 0: MoO set to 1
+EtherCAT OP reached, PDO pump started.
+[telemetry] started, db=/home/test/Документы/ChatGPT/Статья по предективке привода/nirs-new-series-2026-11-20/A/D2/raw/D2_IDLE_OFF_NEW_R02_20261120_154046_804340.sqlite3, period=0.1s
+[telemetry] monitor 0x2011 <- 14
+[telemetry] monitor 0x2012 <- 16
+[telemetry] tracking 12 signals: ['statusword', 'mode_display', 'position', 'velocity', 'torque', 'current', 'error_code', 'rated_current', 'rated_torque', 'max_motor_speed', 'dc_bus_voltage', 'drive_temp']
+[telemetry] error: SDO read failed: [{'object': '0x200a', 'channel': 'drive_temp', 'error': 'WkcError()'}]
+Traceback (most recent call last):
+  File "/home/test/Документы/ChatGPT/Статья по предективке привода/nirs-new-series-2026-11-20/collector/tools/collect_three_drive_sessions.py", line 267, in run_case
+    _wait(case.duration_s, ctrl, logger)
+  File "/home/test/Документы/ChatGPT/Статья по предективке привода/nirs-new-series-2026-11-20/collector/tools/collect_three_drive_sessions.py", line 147, in _wait
+    _check_health(controller, logger)
+  File "/home/test/Документы/ChatGPT/Статья по предективке привода/nirs-new-series-2026-11-20/collector/tools/collect_three_drive_sessions.py", line 136, in _check_health
+    raise RuntimeError(f"Ошибка логгера: {logger.error}")
+RuntimeError: Ошибка логгера: SDO read failed: [{'object': '0x200a', 'channel': 'drive_temp', 'error': 'WkcError()'}]
+[D2_IDLE_OFF_NEW_R02] ошибка: Ошибка логгера: SDO read failed: [{'object': '0x200a', 'channel': 'drive_temp', 'error': 'WkcError()'}]
+[telemetry] stopped
+[ethercat] adapter released (waited 322 ms)
+[D2_IDLE_OFF_NEW_R02] статус=error:logger:RuntimeError("SDO read failed: [{'object': '0x200a', 'channel': 'drive_temp', 'error': 'WkcError()'}]"), журнал=/home/test/Документы/ChatGPT/Статья по предективке привода/nirs-new-series-2026-11-20/A/D2/experiments.csv
+Traceback (most recent call last):
+  File "/home/test/Документы/ChatGPT/Статья по предективке привода/nirs-new-series-2026-11-20/collector/run_new_series.py", line 181, in <module>
+    elif args.worker:worker(args.worker)
+                     ^^^^^^^^^^^^^^^^^^^
+  File "/home/test/Документы/ChatGPT/Статья по предективке привода/nirs-new-series-2026-11-20/collector/run_new_series.py", line 136, in worker
+    for case in cases: record(case,'A',drive)
+                       ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/test/Документы/ChatGPT/Статья по предективке привода/nirs-new-series-2026-11-20/collector/run_new_series.py", line 117, in record
+    if not report['usable']:raise RuntimeError(f'Quality failure: {report["errors"]}')
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Quality failure: ['collector returned failure']
