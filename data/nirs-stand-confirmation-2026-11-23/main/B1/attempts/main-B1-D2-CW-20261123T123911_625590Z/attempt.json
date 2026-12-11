@@ -1,0 +1,19 @@
+{
+  "trial": {
+    "trial_id": "main-B1-D2-CW",
+    "phase": "main",
+    "series": "B1",
+    "drive": "D2",
+    "port": "eth1",
+    "scenario": "REV_300",
+    "shift": "timing",
+    "profile": "V",
+    "planned_cycles": 600,
+    "target_rpm": 300,
+    "matched_group": "main-B1-D2-CW",
+    "order": 1
+  },
+  "setup_id": "setup-94c3f1cf7de3dfa9",
+  "operator": "Оператор стенда",
+  "started_utc": "20261123T123911_625590Z"
+}
