@@ -1,0 +1,13 @@
+{
+  "trial_id": "main-1-08",
+  "block": "main-1",
+  "operator": "test",
+  "target_phase_ms": 725,
+  "physical_label": "D1 по схеме подключения, eth0; физическая маркировка не подтверждена",
+  "load": "Фактическая нагрузка и оснастка не установлены",
+  "metadata_evidence": {
+    "operator": "login",
+    "physical_label": "interface_map",
+    "load": "unknown"
+  }
+}
